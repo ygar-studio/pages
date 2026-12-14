@@ -15,10 +15,10 @@ sitemap:
   Basketball identity: see basketball/index.html. The URL is /basketball/privacy-policy.html (not the siblings'
   /privacy-policy/) because that is the address declared in the app's Play Console forms
   (docs/legal/play-forms.md in the app repo).
-  Content checked against the app repo on 2026-11-04: AndroidManifest.xml and the merged release
+  Content checked against the app repo on 2026-12-14: AndroidManifest.xml and the merged release
   manifest (no permission besides AndroidX's internal DYNAMIC_RECEIVER_NOT_EXPORTED one, no
   INTERNET), app/build.gradle.kts (AndroidX + Godot only: no ads, billing, analytics or sign-in),
-  game code (no HTTP/socket calls, no save file; allowBackup=false). Update it when the app gains
+  game code (no HTTP/socket calls, settings and story saves kept on the device; allowBackup=false). Update it when the app gains
   a service, a save or a permission. Shared text comes from solitaire_privacy (same offline case).
 {% endcomment %}
 <style>
