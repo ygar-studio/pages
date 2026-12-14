@@ -230,6 +230,12 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
 - Sitemap: submitted as `sitemap.xml` (one URL per indexed page and language; hidden games are `noindex` and absent).
   Re-submit is not needed after content changes: Google re-reads it. Right after the first submit (2026-12-04) the status read "Couldn't fetch" although the file answers 200
   `application/xml` (normal for a fresh property): check Sitemaps > status again after a day or two.
+  2026-12-14: still "Couldn't fetch" (0 discovered), yet URL Inspection > Test live URL on `sitemap.xml`
+  says "URL is available to Google": the file is fine. Removed a stray `/sitemap` entry (keep only
+  `sitemap.xml`), resubmitted, requested indexing of the home page (already indexed; 9 pages indexed).
+  Chrome renders this sitemap as flat text (the `xhtml:link` namespace), not as an XML tree: expected.
+  Automation: the agent tab is backgrounded, so Playwright `click()` fails; dispatch mouse events from
+  `page.evaluate`. The sitemap field is `input[aria-label="Enter sitemap URL"]`.
 - How it was done (debug-chrome Playwright, `context.newPage()`, DOM `evaluate` clicks, no screenshots
   needed): welcome page > "Add a website" > URL prefix > Enter URL; copy the file name from "Verify
   ownership"; commit that file at the repo root and push; reopen the same flow, it reports "Ownership
