@@ -27,7 +27,7 @@ igi:
 citytransport:
   name: "City Transport"
   package: com.ygar.app.citytransport
-  published: false
+  published: true
   image: /assets/og/citytransport.png
   image_size: 512
   currency: EUR

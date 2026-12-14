@@ -35,8 +35,8 @@ Static GitHub Pages site for **Ygar Studio**, an independent Android game studio
   alternates, `lastmod` from git via `_plugins/seo.rb`); `sitemap: false` = noindex (404).
   **`hidden: true`** (owner ruling 2026-12-04: a game in closed test or not public must not be
   discoverable) goes on the app page AND its privacy page: `noindex,nofollow`, out of the sitemap,
-  no canonical/hreflang/JSON-LD, share tags kept, URL unchanged. Today: Burn!, Basketball, Titan
-  Defense, City Transport, Ygar Solitaire. Remove it (and set `published: true`) at public launch.
+  no canonical/hreflang/JSON-LD, share tags kept, URL unchanged. Today: Basketball and Titan
+  Defense (owner 2026-12-14: Burn!, City Transport and Ygar Solitaire are indexed and listed). Remove it (and set `published: true`) at public launch.
   One `<h1>` per page, `<main>` comes from the layout, every `<img>` has `alt`, `width`, `height`.
   New game: add it to `_data/apps.yml` with a square PNG share image (`assets/og/`, 512 px).
 - The **studio shell is shared and constant**: `_layouts/default.html` nav + footer use the dark-lapis studio chrome and the gold Macondo "Ygar" wordmark on every page.
@@ -227,7 +227,7 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
   account index 4 in the debug profile: `https://search.google.com/u/4/search-console/...`).
 - Ownership: HTML-file method. `google4a2e5300c22e7923.html` at the repo root must **never be removed**
   (content `google-site-verification: google4a2e5300c22e7923.html`).
-- Sitemap: submitted as `sitemap.xml` (95 URLs, public games only; hidden games are `noindex` and absent).
+- Sitemap: submitted as `sitemap.xml` (one URL per indexed page and language; hidden games are `noindex` and absent).
   Re-submit is not needed after content changes: Google re-reads it. Right after the first submit (2026-12-04) the status read "Couldn't fetch" although the file answers 200
   `application/xml` (normal for a fresh property): check Sitemaps > status again after a day or two.
 - How it was done (debug-chrome Playwright, `context.newPage()`, DOM `evaluate` clicks, no screenshots
