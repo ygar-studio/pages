@@ -356,8 +356,10 @@ burn:
 burn_privacy:
   label: "法律信息"
   title: "隐私政策"
-  meta: "Burn! — Ygar Studio — 最后更新：2026 年 10 月 22 日"
-  intro: "Burn! 是一款单人游戏。它没有账号，没有分析工具，您的进度仅保存在您的设备上。它会与 Google Play 通信，以销售其唯一的可选扩展包并下载游戏内容。封闭测试结束后，它还将通过 Google AdMob 提供可选的激励广告——这是游戏中唯一可能收集设备标识符的部分。"
+  meta: "Burn! — Ygar Studio — 最后更新：2026 年 12 月 21 日"
+  intro: >
+    Burn! 是一款单人游戏。它没有账号，没有分析工具，您的进度仅保存在您的设备上。它会与 Google Play 通信，以销售其可选商品并下载游戏内容。它还通过 Google AdMob
+    提供可选的激励广告——这是游戏中唯一可能收集设备标识符的部分。
   s1_title: "1. 我们是谁"
   s1_body: "Burn! (com.ygar.app.burn) 由独立开发者 Ygar Studio 发布。如有任何与隐私相关的问题，请通过以下邮箱联系我们："
   s2_title: "2. 我们不收集的数据"
@@ -370,10 +372,20 @@ burn_privacy:
   s3_title: "3. 存储在您设备上的数据"
   s3_body: "您的进度——宝藏、已通过的关卡和任务、强化、终极技能、统计数据、最佳生存纪录——您的设置（语言、音频、画质），以及您是否拥有扩展包，都保存在同一个文件中，<strong>仅保存在您的设备上</strong>，位于应用的私有存储中。如果您启用了 Android <strong>自动备份</strong>，Android 可能会将该文件复制到您自己的 Google 账号，以便在重新安装后恢复——这由 Android 按照您自己的账号设置处理，开发者从不接收或访问该文件。"
   s4_title: "4. 应用内购买"
-  s4_body: "可选扩展包<strong>魔王国</strong>是一项一次性购买，<strong>完全由 Google Play Billing 处理</strong>：由 Google 处理付款，您的支付信息发送给 Google，从不发送给我们。应用只接收授权状态——即您的 Google 账号是否拥有该扩展包——并在启动时从 Google Play 重新读取，因此在重新安装后或在另一台设备上都能恢复。除 Play 自身的汇总销售报告外，我们不会从 Google 接收任何支付信息或个人数据。在封闭测试期间，游戏完全不会连接商店。"
-  s5_title: "5. 广告（封闭测试结束后）"
-  s5_body1: "封闭测试结束后，Burn! 将使用 <strong>Google AdMob</strong> 展示<strong>激励广告</strong>，且仅在您输掉一关后主动选择观看时才会展示（用于从倒下的地方继续）。没有横幅广告，也没有您未主动请求的广告。为了投放这些广告，AdMob 可能会收集并处理来自您设备的信息，包括<strong>设备标识符，例如 Android 广告 ID</strong>、您的 IP 地址（可据此推断大致位置）、设备和应用信息，以及您与广告的互动。Google 会按照其自身政策的说明，将这些信息用于广告投放、效果衡量、欺诈防范，并在法律允许且您同意的情况下用于广告个性化。"
-  s5_body2: "在法律要求的地区（例如欧洲经济区、英国和瑞士），应用会在展示任何个性化广告之前征求您的同意，您之后也可以更改该选择。您可以在 Android 设置中重置或删除您的广告 ID，或选择退出个性化广告。Ygar Studio 不会收到有关您的这些数据；我们只能看到 AdMob 的汇总报告（例如展示了多少次广告）。"
+  s4_body: >
+    可选商品包括扩展包<strong>魔王国</strong>、可选的龙外观以及<strong>完整礼包</strong>，均为一次性购买，<strong>完全由 Google Play
+    Billing 处理</strong>：由 Google 处理付款，您的支付信息发送给 Google，从不发送给我们。应用只接收授权状态——即您的 Google
+    账号是否拥有某件商品——并在启动时从 Google Play 重新读取，因此在重新安装后或在另一台设备上都能恢复。除 Play 自身的汇总销售报告外，我们不会从 Google
+    接收任何支付信息或个人数据。
+  s5_title: "5. 广告"
+  s5_body1: >
+    Burn! 使用 <strong>Google AdMob</strong>
+    展示<strong>激励广告</strong>，且仅在您主动选择观看时才会展示：输掉一关后从倒下的地方继续，或解锁部分龙的颜色。没有横幅广告，也没有您未主动请求的广告。为了投放这些广告，AdMob
+    可能会收集并处理来自您设备的信息，包括<strong>设备标识符，例如 Android 广告 ID</strong>、您的 IP
+    地址（可据此推断大致位置）、设备和应用信息，以及您与广告的互动。Google 会按照其自身政策的说明，将这些信息用于广告投放、效果衡量、欺诈防范，并在法律允许且您同意的情况下用于广告个性化。
+  s5_body2: >
+    在法律要求的地区（例如欧洲经济区、英国和瑞士），应用会在展示任何个性化广告之前征求您的同意。您可以随时在游戏的“设置”中的“隐私选择”里更改该选择。您可以在 Android
+    设置中重置或删除您的广告 ID，或选择退出个性化广告。Ygar Studio 不会收到有关您的这些数据；我们只能看到 AdMob 的汇总报告（例如展示了多少次广告）。
   s5_links: "了解更多："
   link_google_privacy: "Google 隐私权政策"
   link_partner_sites: "Google 如何使用使用其服务的应用中的信息"
@@ -382,11 +394,17 @@ burn_privacy:
   s6_title: "6. 网络访问"
   s6_body: "除上述购买和广告外，游戏不会通过网络发送任何内容。部分游戏内容由 <strong>Google Play Asset Delivery</strong> 提供：与应用本身一样，由 Google Play 在安装后下载。任何游戏数据、分析数据和个人数据都不会被发送给我们。"
   s7_title: "7. 权限"
-  s7_body: "应用本身声明一项权限：<strong>Vibrate</strong>，用于游戏内撞击时的触觉反馈。Google Play Billing 库会添加 <strong>com.android.vending.BILLING</strong>、<strong>Internet</strong> 和 <strong>Network state</strong>，这些是连接 Google Play 所必需的。加入广告后，AdMob SDK 还会添加<strong>广告 ID</strong>权限（com.google.android.gms.permission.AD_ID）。游戏不会申请位置、存储、相机、麦克风或联系人权限。"
+  s7_body: >
+    应用本身声明一项权限：<strong>Vibrate</strong>，用于游戏内撞击时的触觉反馈。Google Play Billing 库会添加
+    <strong>com.android.vending.BILLING</strong>、<strong>Internet</strong> 和 <strong>Network
+    state</strong>，这些是连接 Google Play 所必需的。AdMob SDK 还会添加<strong>广告
+    ID</strong>权限（com.google.android.gms.permission.AD_ID）。游戏不会申请位置、存储、相机、麦克风或联系人权限。
   s8_title: "8. 儿童隐私"
   s8_body: "Burn! 不会有意收集 13 岁以下儿童的个人数据。它没有账号、聊天或用户生成内容。购买通过 Google Play 及其家长控制功能进行，激励广告仅在玩家主动选择观看时才会展示。"
   s9_title: "9. 第三方服务"
-  s9_body: "Google Play Billing（购买）、Google Play Asset Delivery（游戏内容），以及封闭测试结束后的 Google AdMob（激励广告）——均由 Google LLC 提供。本游戏未嵌入任何分析 SDK、崩溃报告服务或云存档。"
+  s9_body: >
+    Google Play Billing（购买）、Google Play Asset Delivery（游戏内容），以及 Google AdMob（激励广告）——均由 Google LLC
+    提供。本游戏未嵌入任何分析 SDK、崩溃报告服务或云存档。
   s10_title: "10. 数据删除与变更"
   s10_body: "卸载应用或清除其数据会清除您的存档；我们这边没有保存任何数据，因此也没有需要请求删除的内容。由 Google 处理的数据受 Google 自身的管理工具约束（见上方链接）。如果未来版本更改了上述任何内容，本政策将先行更新，并在应用的发行说明中注明该变更。"
   s11_title: "11. 联系我们"

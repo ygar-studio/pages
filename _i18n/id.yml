@@ -356,8 +356,13 @@ burn:
 burn_privacy:
   label: "Hukum"
   title: "Kebijakan Privasi"
-  meta: "Burn! — Ygar Studio — Terakhir diperbarui: 22 Oktober 2026"
-  intro: "Burn! adalah game pemain tunggal. Game ini tidak memiliki akun dan tidak memiliki analitik, dan progres Anda disimpan hanya di perangkat Anda. Game ini berhubungan dengan Google Play untuk menjual satu ekstensi opsionalnya dan mengunduh konten game. Setelah uji tertutup, game ini juga akan menawarkan iklan berhadiah opsional melalui Google AdMob — satu-satunya bagian game yang dapat mengumpulkan pengenal perangkat."
+  meta: "Burn! — Ygar Studio — Terakhir diperbarui: 21 Desember 2026"
+  intro: >
+    Burn! adalah game pemain tunggal. Game ini tidak memiliki akun dan tidak memiliki analitik, dan
+    progres Anda disimpan hanya di perangkat Anda. Game ini berhubungan dengan Google Play untuk
+    menjual item opsionalnya dan mengunduh konten game. Game ini juga menawarkan iklan berhadiah
+    opsional melalui Google AdMob — satu-satunya bagian game yang dapat mengumpulkan pengenal
+    perangkat.
   s1_title: "1. Siapa kami"
   s1_body: "Burn! (com.ygar.app.burn) diterbitkan oleh Ygar Studio, pengembang independen. Untuk pertanyaan apa pun terkait privasi, hubungi kami di"
   s2_title: "2. Data yang tidak kami kumpulkan"
@@ -370,10 +375,33 @@ burn_privacy:
   s3_title: "3. Data yang disimpan di perangkat Anda"
   s3_body: "Progres Anda — harta, level dan misi yang dimenangkan, augment, ultimate, statistik, hasil terbaik mode Bertahan — pengaturan Anda (bahasa, audio, grafik), serta apakah Anda memiliki ekstensi, disimpan dalam satu file, <strong>hanya di perangkat Anda</strong>, di penyimpanan pribadi aplikasi. Jika Anda mengaktifkan <strong>Auto Backup</strong> Android, Android dapat menyalin file itu ke akun Google Anda sendiri agar dapat dipulihkan setelah pemasangan ulang — hal itu ditangani oleh Android berdasarkan pengaturan akun Anda sendiri, dan pengembang tidak pernah menerima maupun mengaksesnya."
   s4_title: "4. Pembelian dalam aplikasi"
-  s4_body: "Ekstensi opsional <strong>Kerajaan Iblis</strong> adalah pembelian sekali bayar yang ditangani <strong>sepenuhnya oleh Google Play Billing</strong>: Google memproses pembayaran dan detail pembayaran Anda diberikan kepada Google, tidak pernah kepada kami. Aplikasi hanya menerima hak akses — apakah akun Google Anda memiliki ekstensi tersebut — dan membacanya ulang dari Google Play saat dimulai, sehingga dipulihkan setelah pemasangan ulang atau di perangkat lain. Kami tidak menerima informasi pembayaran maupun data pribadi dari Google selain laporan penjualan agregat milik Play sendiri. Selama uji tertutup, toko tidak dihubungi sama sekali."
-  s5_title: "5. Iklan (setelah uji tertutup)"
-  s5_body1: "Setelah uji tertutup berakhir, Burn! akan menggunakan <strong>Google AdMob</strong> untuk menampilkan <strong>iklan berhadiah</strong>, hanya saat Anda memilih untuk menontonnya setelah kehilangan sebuah level (untuk melanjutkan di tempat Anda jatuh). Tanpa banner, tanpa iklan yang tidak Anda minta. Untuk menayangkan iklan tersebut, AdMob dapat mengumpulkan dan memproses informasi dari perangkat Anda, termasuk <strong>pengenal perangkat seperti ID iklan Android</strong>, alamat IP Anda (yang darinya perkiraan lokasi dapat diturunkan), informasi perangkat dan aplikasi, serta interaksi Anda dengan iklan. Google menggunakannya untuk penayangan iklan, pengukuran, pencegahan penipuan, dan — jika diizinkan dan jika Anda menyetujui — personalisasi iklan, sebagaimana dijelaskan dalam kebijakan Google sendiri."
-  s5_body2: "Jika diwajibkan oleh hukum (misalnya di EEA, Inggris, dan Swiss), aplikasi akan meminta persetujuan Anda sebelum iklan yang dipersonalisasi ditampilkan, dan Anda dapat mengubah pilihan itu kemudian. Anda dapat mereset atau menghapus ID iklan Anda, atau memilih keluar dari iklan yang dipersonalisasi, di pengaturan Android Anda. Ygar Studio tidak menerima data ini tentang Anda; kami hanya melihat laporan agregat AdMob (seperti jumlah iklan yang ditampilkan)."
+  s4_body: >
+    Item opsionalnya adalah ekstensi <strong>Kerajaan Iblis</strong>, tampilan naga opsional, dan
+    <strong>paket lengkap</strong>, semuanya pembelian sekali bayar yang ditangani
+    <strong>sepenuhnya oleh Google Play Billing</strong>: Google memproses pembayaran dan detail
+    pembayaran Anda diberikan kepada Google, tidak pernah kepada kami. Aplikasi hanya menerima hak
+    akses — apakah akun Google Anda memiliki suatu item — dan membacanya ulang dari Google Play saat
+    dimulai, sehingga dipulihkan setelah pemasangan ulang atau di perangkat lain. Kami tidak
+    menerima informasi pembayaran maupun data pribadi dari Google selain laporan penjualan agregat
+    milik Play sendiri.
+  s5_title: "5. Iklan"
+  s5_body1: >
+    Burn! menggunakan <strong>Google AdMob</strong> untuk menampilkan <strong>iklan
+    berhadiah</strong>, hanya saat Anda memilih untuk menontonnya: setelah kehilangan sebuah level
+    untuk melanjutkan di tempat Anda jatuh, atau untuk membuka beberapa warna naga. Tanpa banner,
+    tanpa iklan yang tidak Anda minta. Untuk menayangkan iklan tersebut, AdMob dapat mengumpulkan
+    dan memproses informasi dari perangkat Anda, termasuk <strong>pengenal perangkat seperti ID
+    iklan Android</strong>, alamat IP Anda (yang darinya perkiraan lokasi dapat diturunkan),
+    informasi perangkat dan aplikasi, serta interaksi Anda dengan iklan. Google menggunakannya untuk
+    penayangan iklan, pengukuran, pencegahan penipuan, dan — jika diizinkan dan jika Anda menyetujui
+    — personalisasi iklan, sebagaimana dijelaskan dalam kebijakan Google sendiri.
+  s5_body2: >
+    Jika diwajibkan oleh hukum (misalnya di EEA, Inggris, dan Swiss), aplikasi meminta persetujuan
+    Anda sebelum iklan yang dipersonalisasi ditampilkan. Anda dapat mengubah pilihan itu kapan saja
+    di Pengaturan game, pada “Privacy choices”. Anda dapat mereset atau menghapus ID iklan Anda,
+    atau memilih keluar dari iklan yang dipersonalisasi, di pengaturan Android Anda. Ygar Studio
+    tidak menerima data ini tentang Anda; kami hanya melihat laporan agregat AdMob (seperti jumlah
+    iklan yang ditampilkan).
   s5_links: "Pelajari lebih lanjut:"
   link_google_privacy: "Kebijakan Privasi Google"
   link_partner_sites: "Cara Google menggunakan informasi dari aplikasi yang memakai layanannya"
@@ -382,11 +410,20 @@ burn_privacy:
   s6_title: "6. Akses jaringan"
   s6_body: "Selain pembelian dan iklan di atas, game tidak mengirim apa pun melalui jaringan. Sebagian konten game dikirimkan oleh <strong>Google Play Asset Delivery</strong>: Google Play mengunduhnya setelah pemasangan, seperti halnya aplikasi itu sendiri. Tidak ada data permainan, analitik, maupun data pribadi yang pernah dikirim kepada kami."
   s7_title: "7. Izin"
-  s7_body: "Aplikasi itu sendiri mendeklarasikan satu izin: <strong>Vibrate</strong>, untuk umpan balik haptik pada benturan dalam game. Pustaka Google Play Billing menambahkan <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong>, dan <strong>Network state</strong>, yang diperlukan untuk menjangkau Google Play. Setelah iklan ditambahkan, SDK AdMob juga akan menambahkan izin <strong>Advertising ID</strong> (com.google.android.gms.permission.AD_ID). Game tidak meminta izin lokasi, penyimpanan, kamera, mikrofon, maupun kontak."
+  s7_body: >
+    Aplikasi itu sendiri mendeklarasikan satu izin: <strong>Vibrate</strong>, untuk umpan balik
+    haptik pada benturan dalam game. Pustaka Google Play Billing menambahkan
+    <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong>, dan <strong>Network
+    state</strong>, yang diperlukan untuk menjangkau Google Play. SDK AdMob juga menambahkan izin
+    <strong>Advertising ID</strong> (com.google.android.gms.permission.AD_ID). Game tidak meminta
+    izin lokasi, penyimpanan, kamera, mikrofon, maupun kontak.
   s8_title: "8. Privasi anak-anak"
   s8_body: "Burn! tidak dengan sengaja mengumpulkan data pribadi dari anak di bawah usia 13 tahun. Game ini tidak memiliki akun, obrolan, maupun konten buatan pengguna. Pembelian dilakukan melalui Google Play dan kontrol orang tuanya, dan iklan berhadiah hanya ditampilkan saat pemain memilih untuk menontonnya."
   s9_title: "9. Layanan pihak ketiga"
-  s9_body: "Google Play Billing (pembelian), Google Play Asset Delivery (konten game) dan, setelah uji tertutup, Google AdMob (iklan berhadiah) — semuanya disediakan oleh Google LLC. Game tidak menyematkan SDK analitik, layanan pelaporan error, maupun penyimpanan cloud."
+  s9_body: >
+    Google Play Billing (pembelian), Google Play Asset Delivery (konten game) dan Google AdMob
+    (iklan berhadiah) — semuanya disediakan oleh Google LLC. Game tidak menyematkan SDK analitik,
+    layanan pelaporan error, maupun penyimpanan cloud.
   s10_title: "10. Penghapusan data dan perubahan"
   s10_body: "Mencopot pemasangan aplikasi atau menghapus datanya menghapus simpanan Anda; tidak ada yang disimpan di pihak kami, jadi tidak ada yang perlu dimintakan penghapusannya. Data yang diproses oleh Google diatur oleh kontrol Google sendiri (ditautkan di atas). Jika versi mendatang mengubah salah satu hal di atas, kebijakan ini akan diperbarui terlebih dahulu dan perubahannya dicatat dalam catatan rilis aplikasi."
   s11_title: "11. Kontak"

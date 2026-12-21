@@ -13,10 +13,11 @@ sitemap:
 {% comment %}
   Burn! identity (app game/scripts/ui/ui_kit.gd): wine-black page, bone ink, ember for the
   eyebrow, ember gold only as rule/accent and for links. Titles in Kurale, the game's UI face.
-  Content checked against the app repo (D:\dev\burn): AndroidManifest.xml (VIBRATE only, Godot
-  plugins BurnBilling + BurnPacks), app/build.gradle.kts (Play Billing 8, Play Asset Delivery),
-  the save at user://burn.save, docs/spec/monetization.md (one paid extension; AdMob rewarded
-  ads planned after the closed test). Update it when the app gains or drops a service.
+  Content checked against the app repo (D:\dev\burn): AndroidManifest.xml (VIBRATE only, plus
+  AD_ID from the AdMob SDK; Godot plugins BurnBilling + BurnAds + BurnPacks), app/build.gradle.kts
+  (Play Billing 8, AdMob, Play Asset Delivery), the save at user://burn.save, docs/spec/monetization.md
+  (paid extension, dragon looks and full pack; AdMob rewarded ads, live since the 0.3.0 production
+  release, consent via UMP / Settings "Privacy choices"). Update it when the app gains or drops a service.
 {% endcomment %}
 <link href="https://fonts.googleapis.com/css2?family=Kurale&display=swap" rel="stylesheet"/>
 <style>

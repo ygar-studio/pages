@@ -356,8 +356,12 @@ burn:
 burn_privacy:
   label: "Yasal"
   title: "Gizlilik Politikası"
-  meta: "Burn! — Ygar Studio — Son güncelleme: 22 Ekim 2026"
-  intro: "Burn! tek oyunculu bir oyundur. Hesap ve analiz yoktur; ilerlemeniz yalnızca cihazınızda kaydedilir. Tek isteğe bağlı genişlemesini satmak ve oyun içeriğini indirmek için Google Play ile iletişim kurar. Kapalı testten sonra, Google AdMob aracılığıyla isteğe bağlı ödüllü reklamlar da sunacaktır — oyunun cihaz tanımlayıcıları toplayabilecek tek bölümü budur."
+  meta: "Burn! — Ygar Studio — Son güncelleme: 21 Aralık 2026"
+  intro: >
+    Burn! tek oyunculu bir oyundur. Hesap ve analiz yoktur; ilerlemeniz yalnızca cihazınızda
+    kaydedilir. İsteğe bağlı öğelerini satmak ve oyun içeriğini indirmek için Google Play ile
+    iletişim kurar. Ayrıca Google AdMob aracılığıyla isteğe bağlı ödüllü reklamlar da sunar — oyunun
+    cihaz tanımlayıcıları toplayabilecek tek bölümü budur.
   s1_title: "1. Biz kimiz"
   s1_body: "Burn! (com.ygar.app.burn), bağımsız bir geliştirici olan Ygar Studio tarafından yayımlanmaktadır. Gizlilikle ilgili her türlü soru için bize şu adresten ulaşabilirsiniz:"
   s2_title: "2. Toplamadığımız veriler"
@@ -370,10 +374,32 @@ burn_privacy:
   s3_title: "3. Cihazınızda saklanan veriler"
   s3_body: "İlerlemeniz — hazine, kazanılan seviyeler ve görevler, geliştirmeler, ultimate'lar, istatistikler, en iyi Hayatta Kalma denemeleri — ayarlarınız (dil, ses, grafik) ve genişlemeye sahip olup olmadığınız, uygulamanın özel depolama alanında tek bir dosyada, <strong>yalnızca cihazınızda</strong> kaydedilir. Android <strong>Auto Backup</strong> özelliği etkinse Android bu dosyayı, yeniden yüklemeden sonra geri yüklenebilmesi için kendi Google hesabınıza kopyalayabilir — bu işlem, kendi hesap ayarlarınız kapsamında Android tarafından yürütülür ve geliştirici bunu asla almaz veya ona erişmez."
   s4_title: "4. Uygulama içi satın alma"
-  s4_body: "İsteğe bağlı <strong>İblis Krallığı</strong> genişlemesi, <strong>tamamen Google Play Billing tarafından</strong> yürütülen tek seferlik bir satın almadır: ödemeyi Google işler ve ödeme bilgileriniz Google'a gider, asla bize gelmez. Uygulama yalnızca hak bilgisini — Google hesabınızın genişlemeye sahip olup olmadığını — alır ve bunu açılışta Google Play'den yeniden okur; böylece yeniden yüklemeden sonra veya başka bir cihazda geri yüklenir. Google'dan, Play'in kendi toplu satış raporları dışında hiçbir ödeme bilgisi ve kişisel veri almayız. Kapalı test sırasında mağazayla hiç iletişim kurulmaz."
-  s5_title: "5. Reklamlar (kapalı testten sonra)"
-  s5_body1: "Kapalı test sona erdiğinde Burn!, yalnızca bir seviyeyi kaybettikten sonra (düştüğünüz yerden devam etmek için) birini izlemeyi seçtiğinizde <strong>ödüllü reklamlar</strong> göstermek için <strong>Google AdMob</strong> kullanacaktır. Banner yok, sizin istemediğiniz hiçbir reklam yok. Bu reklamları sunmak için AdMob, cihazınızdan <strong>Android reklam kimliği gibi cihaz tanımlayıcıları</strong>, IP adresiniz (yaklaşık bir konum buradan türetilebilir), cihaz ve uygulama bilgileri ile reklamlarla etkileşimleriniz dahil bilgileri toplayabilir ve işleyebilir. Google bunları, Google'ın kendi politikalarında açıklandığı şekilde reklam sunumu, ölçüm, sahtekârlığın önlenmesi ve — izin verilen ve rıza gösterdiğiniz durumlarda — reklam kişiselleştirme için kullanır."
-  s5_body2: "Yasanın gerektirdiği durumlarda (örneğin AEA, Birleşik Krallık ve İsviçre'de), uygulama kişiselleştirilmiş reklamlar gösterilmeden önce rızanızı isteyecek ve bu tercihinizi daha sonra değiştirebileceksiniz. Reklam kimliğinizi Android ayarlarınızdan sıfırlayabilir veya silebilir ya da kişiselleştirilmiş reklamları devre dışı bırakabilirsiniz. Ygar Studio bu verileri sizinle ilgili olarak almaz; yalnızca AdMob'un toplu raporlarını (örneğin kaç reklam gösterildiği gibi) görürüz."
+  s4_body: >
+    İsteğe bağlı öğeler, <strong>İblis Krallığı</strong> genişlemesi, isteğe bağlı ejderha
+    görünümleri ve bir <strong>tam pakettir</strong>; hepsi <strong>tamamen Google Play Billing
+    tarafından</strong> yürütülen tek seferlik satın almalardır: ödemeyi Google işler ve ödeme
+    bilgileriniz Google'a gider, asla bize gelmez. Uygulama yalnızca hak bilgisini — Google
+    hesabınızın bir öğeye sahip olup olmadığını — alır ve bunu açılışta Google Play'den yeniden
+    okur; böylece yeniden yüklemeden sonra veya başka bir cihazda geri yüklenir. Google'dan, Play'in
+    kendi toplu satış raporları dışında hiçbir ödeme bilgisi ve kişisel veri almayız.
+  s5_title: "5. Reklamlar"
+  s5_body1: >
+    Burn!, yalnızca izlemeyi seçtiğinizde <strong>ödüllü reklamlar</strong> göstermek için
+    <strong>Google AdMob</strong> kullanır: bir seviyeyi kaybettikten sonra düştüğünüz yerden devam
+    etmek için veya bazı ejderha renklerinin kilidini açmak için. Banner yok, sizin istemediğiniz
+    hiçbir reklam yok. Bu reklamları sunmak için AdMob, cihazınızdan <strong>Android reklam kimliği
+    gibi cihaz tanımlayıcıları</strong>, IP adresiniz (yaklaşık bir konum buradan türetilebilir),
+    cihaz ve uygulama bilgileri ile reklamlarla etkileşimleriniz dahil bilgileri toplayabilir ve
+    işleyebilir. Google bunları, Google'ın kendi politikalarında açıklandığı şekilde reklam sunumu,
+    ölçüm, sahtekârlığın önlenmesi ve — izin verilen ve rıza gösterdiğiniz durumlarda — reklam
+    kişiselleştirme için kullanır.
+  s5_body2: >
+    Yasanın gerektirdiği durumlarda (örneğin AEA, Birleşik Krallık ve İsviçre'de), uygulama
+    kişiselleştirilmiş reklamlar gösterilmeden önce rızanızı ister. Bu tercihinizi istediğiniz zaman
+    oyunun Ayarlar bölümünde “Privacy choices” altından değiştirebilirsiniz. Reklam kimliğinizi
+    Android ayarlarınızdan sıfırlayabilir veya silebilir ya da kişiselleştirilmiş reklamları devre
+    dışı bırakabilirsiniz. Ygar Studio bu verileri sizinle ilgili olarak almaz; yalnızca AdMob'un
+    toplu raporlarını (örneğin kaç reklam gösterildiği gibi) görürüz.
   s5_links: "Daha fazla bilgi:"
   link_google_privacy: "Google Gizlilik Politikası"
   link_partner_sites: "Google, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullanır"
@@ -382,11 +408,20 @@ burn_privacy:
   s6_title: "6. Ağ erişimi"
   s6_body: "Yukarıdaki satın alma ve reklamlar dışında oyun ağ üzerinden hiçbir şey göndermez. Oyun içeriğinin bir kısmı <strong>Google Play Asset Delivery</strong> ile sunulur: Google Play bunu, uygulamanın kendisini indirdiği gibi, kurulumdan sonra indirir. Hiçbir oynanış verisi, analiz veya kişisel veri bize gönderilmez."
   s7_title: "7. İzinler"
-  s7_body: "Uygulamanın kendisi tek bir izin bildirir: oyun içi darbelerde dokunsal geri bildirim için <strong>Vibrate</strong>. Google Play Billing kitaplığı, Google Play'e ulaşmak için gerekli olan <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong> ve <strong>Network state</strong> izinlerini ekler. Reklamlar eklendiğinde AdMob SDK'sı ayrıca <strong>Advertising ID</strong> iznini (com.google.android.gms.permission.AD_ID) ekleyecektir. Oyun; konum, depolama, kamera, mikrofon veya kişiler izni istemez."
+  s7_body: >
+    Uygulamanın kendisi tek bir izin bildirir: oyun içi darbelerde dokunsal geri bildirim için
+    <strong>Vibrate</strong>. Google Play Billing kitaplığı, Google Play'e ulaşmak için gerekli olan
+    <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong> ve <strong>Network
+    state</strong> izinlerini ekler. AdMob SDK'sı ayrıca <strong>Advertising ID</strong> iznini
+    (com.google.android.gms.permission.AD_ID) ekler. Oyun; konum, depolama, kamera, mikrofon veya
+    kişiler izni istemez.
   s8_title: "8. Çocukların gizliliği"
   s8_body: "Burn!, 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz. Hesap, sohbet ve kullanıcı tarafından oluşturulan içerik yoktur. Satın almalar Google Play ve onun ebeveyn denetimleri üzerinden yapılır; ödüllü reklamlar ise yalnızca oyuncu birini izlemeyi seçtiğinde gösterilir."
   s9_title: "9. Üçüncü taraf hizmetleri"
-  s9_body: "Google Play Billing (satın alma), Google Play Asset Delivery (oyun içeriği) ve kapalı testten sonra Google AdMob (ödüllü reklamlar) — hepsi Google LLC tarafından sağlanır. Oyuna hiçbir analiz SDK'sı, çökme raporlama hizmeti veya bulut kaydı gömülü değildir."
+  s9_body: >
+    Google Play Billing (satın alma), Google Play Asset Delivery (oyun içeriği) ve Google AdMob
+    (ödüllü reklamlar) — hepsi Google LLC tarafından sağlanır. Oyuna hiçbir analiz SDK'sı, çökme
+    raporlama hizmeti veya bulut kaydı gömülü değildir.
   s10_title: "10. Verilerin silinmesi ve değişiklikler"
   s10_body: "Uygulamayı kaldırmak veya verilerini temizlemek kaydınızı siler; bizim tarafımızda hiçbir şey tutulmaz, dolayısıyla silinmesini talep edebileceğiniz bir şey yoktur. Google tarafından işlenen veriler, Google'ın kendi denetimlerine tabidir (yukarıda bağlantısı verilmiştir). Gelecekteki bir sürüm yukarıdakilerden herhangi birini değiştirirse, bu politika önce güncellenecek ve değişiklik uygulamanın sürüm notlarında belirtilecektir."
   s11_title: "11. İletişim"

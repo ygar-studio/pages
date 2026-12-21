@@ -356,8 +356,12 @@ burn:
 burn_privacy:
   label: "Informacje prawne"
   title: "Polityka prywatności"
-  meta: "Burn! — Ygar Studio — Ostatnia aktualizacja: 22 października 2026"
-  intro: "Burn! to gra jednoosobowa. Nie ma konta ani analityki, a Twoje postępy są zapisywane wyłącznie na Twoim urządzeniu. Łączy się z Google Play, aby sprzedawać swoje jedno opcjonalne rozszerzenie i pobierać zawartość gry. Po zamkniętych testach będzie też oferować opcjonalne reklamy z nagrodą za pośrednictwem Google AdMob — jedyną część gry, która może zbierać identyfikatory urządzenia."
+  meta: "Burn! — Ygar Studio — Ostatnia aktualizacja: 21 grudnia 2026"
+  intro: >
+    Burn! to gra jednoosobowa. Nie ma konta ani analityki, a Twoje postępy są zapisywane wyłącznie
+    na Twoim urządzeniu. Łączy się z Google Play, aby sprzedawać swoje opcjonalne przedmioty i
+    pobierać zawartość gry. Oferuje też opcjonalne reklamy z nagrodą za pośrednictwem Google AdMob —
+    jedyną część gry, która może zbierać identyfikatory urządzenia.
   s1_title: "1. Kim jesteśmy"
   s1_body: "Burn! (com.ygar.app.burn) jest publikowane przez Ygar Studio, niezależnego twórcę. W sprawach dotyczących prywatności prosimy o kontakt pod adresem"
   s2_title: "2. Dane, których nie zbieramy"
@@ -370,10 +374,33 @@ burn_privacy:
   s3_title: "3. Dane przechowywane na Twoim urządzeniu"
   s3_body: "Twoje postępy — skarb, wygrane poziomy i misje, ulepszenia, ultimate, statystyki, najlepsze rozgrywki w trybie Przetrwania — Twoje ustawienia (język, dźwięk, grafika) oraz informacja, czy posiadasz rozszerzenie, są zapisywane w jednym pliku, <strong>wyłącznie na Twoim urządzeniu</strong>, w prywatnej pamięci aplikacji. Jeśli masz włączoną funkcję Androida <strong>Auto Backup</strong>, Android może skopiować ten plik na Twoje własne konto Google, aby można go było przywrócić po ponownej instalacji — odbywa się to przez Androida, zgodnie z ustawieniami Twojego konta, a twórca nigdy go nie otrzymuje ani nie ma do niego dostępu."
   s4_title: "4. Zakup w aplikacji"
-  s4_body: "Opcjonalne rozszerzenie <strong>Królestwo Demonów</strong> jest jednorazowym zakupem obsługiwanym <strong>w całości przez Google Play Billing</strong>: Google przetwarza płatność, a Twoje dane płatnicze trafiają do Google, nigdy do nas. Aplikacja otrzymuje wyłącznie uprawnienie — informację, czy Twoje konto Google posiada rozszerzenie — i odczytuje je ponownie z Google Play przy uruchomieniu, dzięki czemu jest przywracane po ponownej instalacji lub na innym urządzeniu. Nie otrzymujemy od Google żadnych informacji o płatnościach ani danych osobowych, poza zbiorczymi raportami sprzedaży udostępnianymi przez Play. Podczas zamkniętych testów sklep w ogóle nie jest kontaktowany."
-  s5_title: "5. Reklamy (po zamkniętych testach)"
-  s5_body1: "Po zakończeniu zamkniętych testów Burn! będzie korzystać z <strong>Google AdMob</strong>, aby wyświetlać <strong>reklamy z nagrodą</strong>, wyłącznie gdy zdecydujesz się obejrzeć jedną po przegranym poziomie (aby kontynuować w miejscu upadku). Bez banerów, bez reklam, o które nie prosiłeś. Aby wyświetlać te reklamy, AdMob może zbierać i przetwarzać informacje z Twojego urządzenia, w tym <strong>identyfikatory urządzenia, takie jak reklamowy identyfikator Androida</strong>, Twój adres IP (z którego można określić przybliżoną lokalizację), informacje o urządzeniu i aplikacji oraz Twoje interakcje z reklamami. Google wykorzystuje je do dostarczania reklam, pomiarów, zapobiegania nadużyciom oraz — tam, gdzie jest to dozwolone i gdzie wyrazisz zgodę — personalizacji reklam, zgodnie z własnymi zasadami Google."
-  s5_body2: "Tam, gdzie wymaga tego prawo (na przykład w EOG, Wielkiej Brytanii i Szwajcarii), aplikacja poprosi o Twoją zgodę przed wyświetleniem jakichkolwiek spersonalizowanych reklam, a swój wybór możesz później zmienić. Możesz zresetować lub usunąć swój identyfikator reklamowy albo zrezygnować ze spersonalizowanych reklam w ustawieniach Androida. Ygar Studio nie otrzymuje tych danych na Twój temat; widzimy wyłącznie zbiorcze raporty AdMob (na przykład ile reklam zostało wyświetlonych)."
+  s4_body: >
+    Opcjonalne przedmioty to rozszerzenie <strong>Królestwo Demonów</strong>, opcjonalne wyglądy
+    smoków i <strong>pełny pakiet</strong> — wszystkie to zakupy jednorazowe obsługiwane <strong>w
+    całości przez Google Play Billing</strong>: Google przetwarza płatność, a Twoje dane płatnicze
+    trafiają do Google, nigdy do nas. Aplikacja otrzymuje wyłącznie uprawnienie — informację, czy
+    Twoje konto Google posiada dany przedmiot — i odczytuje je ponownie z Google Play przy
+    uruchomieniu, dzięki czemu jest przywracane po ponownej instalacji lub na innym urządzeniu. Nie
+    otrzymujemy od Google żadnych informacji o płatnościach ani danych osobowych, poza zbiorczymi
+    raportami sprzedaży udostępnianymi przez Play.
+  s5_title: "5. Reklamy"
+  s5_body1: >
+    Burn! korzysta z <strong>Google AdMob</strong>, aby wyświetlać <strong>reklamy z
+    nagrodą</strong>, wyłącznie gdy zdecydujesz się obejrzeć jedną: po przegranym poziomie, aby
+    kontynuować w miejscu upadku, lub aby odblokować niektóre kolory smoków. Bez banerów, bez
+    reklam, o które nie prosiłeś. Aby wyświetlać te reklamy, AdMob może zbierać i przetwarzać
+    informacje z Twojego urządzenia, w tym <strong>identyfikatory urządzenia, takie jak reklamowy
+    identyfikator Androida</strong>, Twój adres IP (z którego można określić przybliżoną
+    lokalizację), informacje o urządzeniu i aplikacji oraz Twoje interakcje z reklamami. Google
+    wykorzystuje je do dostarczania reklam, pomiarów, zapobiegania nadużyciom oraz — tam, gdzie jest
+    to dozwolone i gdzie wyrazisz zgodę — personalizacji reklam, zgodnie z własnymi zasadami Google.
+  s5_body2: >
+    Tam, gdzie wymaga tego prawo (na przykład w EOG, Wielkiej Brytanii i Szwajcarii), aplikacja
+    prosi o Twoją zgodę przed wyświetleniem spersonalizowanych reklam. Swój wybór możesz w każdej
+    chwili zmienić w Ustawieniach gry, w sekcji „Privacy choices”. Możesz zresetować lub usunąć swój
+    identyfikator reklamowy albo zrezygnować ze spersonalizowanych reklam w ustawieniach Androida.
+    Ygar Studio nie otrzymuje tych danych na Twój temat; widzimy wyłącznie zbiorcze raporty AdMob
+    (na przykład ile reklam zostało wyświetlonych).
   s5_links: "Dowiedz się więcej:"
   link_google_privacy: "Polityka prywatności Google"
   link_partner_sites: "Jak Google wykorzystuje informacje z aplikacji korzystających z jego usług"
@@ -382,11 +409,20 @@ burn_privacy:
   s6_title: "6. Dostęp do sieci"
   s6_body: "Poza zakupem i reklamami opisanymi powyżej gra nie wysyła niczego przez sieć. Część zawartości gry jest dostarczana przez <strong>Google Play Asset Delivery</strong>: Google Play pobiera ją po instalacji, tak jak samą aplikację. Żadne dane rozgrywki, analityczne ani osobowe nie są nigdy wysyłane do nas."
   s7_title: "7. Uprawnienia"
-  s7_body: "Sama aplikacja deklaruje jedno uprawnienie: <strong>Vibrate</strong>, do wibracji przy uderzeniach w grze. Biblioteka Google Play Billing dodaje <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong> i <strong>Network state</strong>, potrzebne do połączenia z Google Play. Gdy zostaną dodane reklamy, pakiet AdMob SDK doda także uprawnienie <strong>Advertising ID</strong> (com.google.android.gms.permission.AD_ID). Gra nie żąda uprawnień do lokalizacji, pamięci, aparatu, mikrofonu ani kontaktów."
+  s7_body: >
+    Sama aplikacja deklaruje jedno uprawnienie: <strong>Vibrate</strong>, do wibracji przy
+    uderzeniach w grze. Biblioteka Google Play Billing dodaje
+    <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong> i <strong>Network
+    state</strong>, potrzebne do połączenia z Google Play. Pakiet AdMob SDK dodaje także uprawnienie
+    <strong>Advertising ID</strong> (com.google.android.gms.permission.AD_ID). Gra nie żąda
+    uprawnień do lokalizacji, pamięci, aparatu, mikrofonu ani kontaktów.
   s8_title: "8. Prywatność dzieci"
   s8_body: "Burn! świadomie nie zbiera danych osobowych od dzieci poniżej 13. roku życia. Nie ma konta, czatu ani treści tworzonych przez użytkowników. Zakupy odbywają się przez Google Play i jego kontrolę rodzicielską, a reklamy z nagrodą są wyświetlane wyłącznie wtedy, gdy gracz zdecyduje się obejrzeć jedną z nich."
   s9_title: "9. Usługi stron trzecich"
-  s9_body: "Google Play Billing (zakup), Google Play Asset Delivery (zawartość gry) oraz, po zamkniętych testach, Google AdMob (reklamy z nagrodą) — wszystkie świadczone przez Google LLC. Gra nie zawiera żadnego pakietu SDK do analityki, usługi raportowania awarii ani zapisu w chmurze."
+  s9_body: >
+    Google Play Billing (zakup), Google Play Asset Delivery (zawartość gry) oraz Google AdMob
+    (reklamy z nagrodą) — wszystkie świadczone przez Google LLC. Gra nie zawiera żadnego pakietu SDK
+    do analityki, usługi raportowania awarii ani zapisu w chmurze.
   s10_title: "10. Usuwanie danych i zmiany"
   s10_body: "Odinstalowanie aplikacji lub wyczyszczenie jej danych usuwa Twój zapis; po naszej stronie nic nie jest przechowywane, więc nie ma czego usuwać na żądanie. Dane przetwarzane przez Google podlegają własnym mechanizmom kontroli Google (wskazanym powyżej). Jeśli przyszła wersja zmieni cokolwiek z powyższego, niniejsza polityka zostanie najpierw zaktualizowana, a zmiana zostanie odnotowana w informacjach o wydaniu aplikacji."
   s11_title: "11. Kontakt"

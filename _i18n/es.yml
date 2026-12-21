@@ -472,12 +472,12 @@ burn:
 burn_privacy:
   label: "Aviso legal"
   title: "Política de privacidad"
-  meta: "Burn! — Ygar Studio — Última actualización: 22 de octubre de 2026"
+  meta: "Burn! — Ygar Studio — Última actualización: 21 de diciembre de 2026"
   intro: >
     Burn! es un juego para un solo jugador. No tiene cuenta ni analíticas, y su progreso se guarda
-    únicamente en su dispositivo. Se comunica con Google Play para vender su única ampliación opcional y para
-    descargar contenido del juego. Tras la prueba cerrada, también ofrecerá anuncios con recompensa opcionales a través de
-    Google AdMob — la única parte del juego que puede recopilar identificadores del dispositivo.
+    únicamente en su dispositivo. Se comunica con Google Play para vender sus artículos opcionales y
+    para descargar contenido del juego. También ofrece anuncios con recompensa opcionales a través
+    de Google AdMob — la única parte del juego que puede recopilar identificadores del dispositivo.
   s1_title: "1. Quiénes somos"
   s1_body: >
     Burn! (com.ygar.app.burn) es publicado por Ygar Studio, un desarrollador independiente.
@@ -499,27 +499,32 @@ burn_privacy:
     propia cuenta, y el desarrollador nunca lo recibe ni accede a ello.
   s4_title: "4. Compra dentro de la aplicación"
   s4_body: >
-    La ampliación opcional <strong>Reino Demoníaco</strong> es una compra única gestionada
-    <strong>íntegramente a través de Google Play Billing</strong>: Google procesa el pago y sus datos de pago
-    van a Google, nunca a nosotros. La aplicación solo recibe el derecho de uso — si su cuenta de Google
-    posee la ampliación — y lo vuelve a leer de Google Play al iniciarse, de modo que se restaura
-    tras una reinstalación o en otro dispositivo. No recibimos información de pago ni datos personales
-    de Google más allá de los informes de ventas agregados del propio Play. Durante la prueba cerrada no se contacta
-    con la tienda en absoluto.
-  s5_title: "5. Publicidad (tras la prueba cerrada)"
+    Los artículos opcionales son la ampliación <strong>Reino Demoníaco</strong>, aspectos de dragón
+    opcionales y un <strong>pack completo</strong>, todos ellos compras únicas gestionadas
+    <strong>íntegramente a través de Google Play Billing</strong>: Google procesa el pago y sus
+    datos de pago van a Google, nunca a nosotros. La aplicación solo recibe el derecho de uso — si
+    su cuenta de Google posee un artículo — y lo vuelve a leer de Google Play al iniciarse, de modo
+    que se restaura tras una reinstalación o en otro dispositivo. No recibimos información de pago
+    ni datos personales de Google más allá de los informes de ventas agregados del propio Play.
+  s5_title: "5. Publicidad"
   s5_body1: >
-    Cuando termine la prueba cerrada, Burn! usará <strong>Google AdMob</strong> para mostrar
-    <strong>anuncios con recompensa</strong>, solo cuando usted decida ver uno tras perder un nivel (para
-    continuar donde cayó). Sin banners, sin anuncios que usted no haya pedido. Para servir esos anuncios, AdMob puede
-    recopilar y tratar información de su dispositivo, incluidos <strong>identificadores del dispositivo como
-    el ID de publicidad de Android</strong>, su dirección IP (a partir de la cual puede deducirse una ubicación aproximada), información del dispositivo y de la aplicación, y sus interacciones con los anuncios. Google la usa para la entrega de anuncios,
-    la medición, la prevención del fraude y, cuando esté permitido y usted lo consienta, la personalización
-    de anuncios, tal como se describe en las propias políticas de Google.
+    Burn! usa <strong>Google AdMob</strong> para mostrar <strong>anuncios con recompensa</strong>,
+    solo cuando usted decide ver uno: tras perder un nivel, para continuar donde cayó, o para
+    desbloquear algunos colores de dragón. Sin banners, sin anuncios que usted no haya pedido. Para
+    servir esos anuncios, AdMob puede recopilar y tratar información de su dispositivo, incluidos
+    <strong>identificadores del dispositivo como el ID de publicidad de Android</strong>, su
+    dirección IP (a partir de la cual puede deducirse una ubicación aproximada), información del
+    dispositivo y de la aplicación, y sus interacciones con los anuncios. Google la usa para la
+    entrega de anuncios, la medición, la prevención del fraude y, cuando esté permitido y usted lo
+    consienta, la personalización de anuncios, tal como se describe en las propias políticas de
+    Google.
   s5_body2: >
-    Cuando la ley lo exija (por ejemplo, en el EEE, el Reino Unido y Suiza), la aplicación le pedirá
-    su consentimiento antes de mostrar anuncios personalizados, y podrá cambiar esa elección más adelante.
-    Puede restablecer o eliminar su ID de publicidad, o desactivar los anuncios personalizados, en los ajustes de Android. Ygar Studio no recibe estos datos sobre usted; solo vemos los informes agregados
-    de AdMob (como cuántos anuncios se mostraron).
+    Cuando la ley lo exija (por ejemplo, en el EEE, el Reino Unido y Suiza), la aplicación le pide
+    su consentimiento antes de mostrar anuncios personalizados. Puede cambiar esa elección en
+    cualquier momento en los Ajustes del juego, en «Opciones de privacidad». Puede restablecer o
+    eliminar su ID de publicidad, o desactivar los anuncios personalizados, en los ajustes de
+    Android. Ygar Studio no recibe estos datos sobre usted; solo vemos los informes agregados de
+    AdMob (como cuántos anuncios se mostraron).
   s5_links: "Más información:"
   link_google_privacy: "Política de Privacidad de Google"
   link_partner_sites: "Cómo usa Google la información de las aplicaciones que utilizan sus servicios"
@@ -532,12 +537,12 @@ burn_privacy:
     tras la instalación, igual que hace con la propia aplicación. Nunca se nos envía ningún dato de juego, ninguna analítica ni ningún dato personal.
   s7_title: "7. Permisos"
   s7_body: >
-    La propia aplicación declara un permiso: <strong>Vibración</strong>, para la respuesta háptica en los
-    impactos durante el juego. La biblioteca de Google Play Billing añade <strong>com.android.vending.BILLING</strong>,
-    <strong>Internet</strong> y <strong>Estado de la red</strong>, necesarios para acceder a Google Play. Cuando se
-    añadan los anuncios, el SDK de AdMob añadirá además el permiso de <strong>ID de publicidad</strong>
-    (com.google.android.gms.permission.AD_ID). El juego no solicita ningún permiso de ubicación, almacenamiento, cámara,
-    micrófono ni contactos.
+    La propia aplicación declara un permiso: <strong>Vibración</strong>, para la respuesta háptica
+    en los impactos durante el juego. La biblioteca de Google Play Billing añade
+    <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong> y <strong>Estado de la
+    red</strong>, necesarios para acceder a Google Play. El SDK de AdMob añade además el permiso de
+    <strong>ID de publicidad</strong> (com.google.android.gms.permission.AD_ID). El juego no
+    solicita ningún permiso de ubicación, almacenamiento, cámara, micrófono ni contactos.
   s8_title: "8. Privacidad de los menores"
   s8_body: >
     Burn! no recopila a sabiendas datos personales de menores de 13 años. No tiene cuenta, ni
@@ -545,9 +550,9 @@ burn_privacy:
     los anuncios con recompensa solo se muestran cuando el jugador decide ver uno.
   s9_title: "9. Servicios de terceros"
   s9_body: >
-    Google Play Billing (compra), Google Play Asset Delivery (contenido del juego) y, tras la prueba
-    cerrada, Google AdMob (anuncios con recompensa) — todos proporcionados por Google LLC. El juego no incorpora ningún SDK de analíticas,
-    servicio de informes de fallos ni guardado en la nube.
+    Google Play Billing (compra), Google Play Asset Delivery (contenido del juego) y Google AdMob
+    (anuncios con recompensa) — todos proporcionados por Google LLC. El juego no incorpora ningún
+    SDK de analíticas, servicio de informes de fallos ni guardado en la nube.
   s10_title: "10. Eliminación de datos y cambios"
   s10_body: >
     Desinstalar la aplicación o borrar sus datos elimina su guardado; no hay nada almacenado de nuestra parte, así que

@@ -356,8 +356,12 @@ burn:
 burn_privacy:
   label: "Pháp lý"
   title: "Chính sách quyền riêng tư"
-  meta: "Burn! — Ygar Studio — Cập nhật lần cuối: 22 tháng 10 năm 2026"
-  intro: "Burn! là trò chơi một người chơi. Trò chơi không có tài khoản và không có công cụ phân tích, và tiến trình của bạn chỉ được lưu trên thiết bị của bạn. Trò chơi kết nối với Google Play để bán bản mở rộng tùy chọn duy nhất và tải nội dung trò chơi. Sau đợt thử nghiệm kín, trò chơi cũng sẽ cung cấp quảng cáo có thưởng tùy chọn thông qua Google AdMob — phần duy nhất của trò chơi có thể thu thập mã định danh thiết bị."
+  meta: "Burn! — Ygar Studio — Cập nhật lần cuối: 21 tháng 12 năm 2026"
+  intro: >
+    Burn! là trò chơi một người chơi. Trò chơi không có tài khoản và không có công cụ phân tích, và
+    tiến trình của bạn chỉ được lưu trên thiết bị của bạn. Trò chơi kết nối với Google Play để bán
+    các vật phẩm tùy chọn và tải nội dung trò chơi. Trò chơi cũng cung cấp quảng cáo có thưởng tùy
+    chọn thông qua Google AdMob — phần duy nhất của trò chơi có thể thu thập mã định danh thiết bị.
   s1_title: "1. Chúng tôi là ai"
   s1_body: "Burn! (com.ygar.app.burn) được phát hành bởi Ygar Studio, một nhà phát triển độc lập. Với bất kỳ câu hỏi nào liên quan đến quyền riêng tư, vui lòng liên hệ với chúng tôi tại"
   s2_title: "2. Dữ liệu chúng tôi không thu thập"
@@ -370,10 +374,33 @@ burn_privacy:
   s3_title: "3. Dữ liệu lưu trên thiết bị của bạn"
   s3_body: "Tiến trình của bạn — kho báu, các màn và nhiệm vụ đã thắng, cường hóa, tuyệt kỹ, thống kê, các lượt Sinh tồn tốt nhất — cài đặt của bạn (ngôn ngữ, âm thanh, đồ họa) và việc bạn có sở hữu bản mở rộng hay không được lưu trong một tệp, <strong>chỉ trên thiết bị của bạn</strong>, trong bộ nhớ riêng của ứng dụng. Nếu bạn đã bật <strong>Sao lưu tự động</strong> (Auto Backup) của Android, Android có thể sao chép tệp đó vào tài khoản Google của chính bạn để khôi phục sau khi cài đặt lại — việc này do Android xử lý theo cài đặt tài khoản của chính bạn, và nhà phát triển không bao giờ nhận hay truy cập tệp đó."
   s4_title: "4. Mua hàng trong ứng dụng"
-  s4_body: "Bản mở rộng tùy chọn <strong>Vương quốc Quỷ</strong> là giao dịch mua một lần được xử lý <strong>hoàn toàn bởi Google Play Billing</strong>: Google xử lý thanh toán và thông tin thanh toán của bạn được gửi đến Google, không bao giờ đến chúng tôi. Ứng dụng chỉ nhận quyền sở hữu — tức tài khoản Google của bạn có sở hữu bản mở rộng hay không — và đọc lại từ Google Play khi khởi động, nhờ đó nó được khôi phục sau khi cài đặt lại hoặc trên thiết bị khác. Chúng tôi không nhận thông tin thanh toán và không nhận dữ liệu cá nhân nào từ Google, ngoài các báo cáo doanh số tổng hợp của chính Play. Trong đợt thử nghiệm kín, cửa hàng hoàn toàn không được liên hệ."
-  s5_title: "5. Quảng cáo (sau đợt thử nghiệm kín)"
-  s5_body1: "Khi đợt thử nghiệm kín kết thúc, Burn! sẽ dùng <strong>Google AdMob</strong> để hiển thị <strong>quảng cáo có thưởng</strong>, chỉ khi bạn chọn xem một quảng cáo sau khi thua một màn (để tiếp tục tại chỗ bạn ngã). Không có biểu ngữ, không có quảng cáo nào bạn không yêu cầu. Để phân phát các quảng cáo đó, AdMob có thể thu thập và xử lý thông tin từ thiết bị của bạn, bao gồm <strong>mã định danh thiết bị như mã định danh quảng cáo Android</strong>, địa chỉ IP của bạn (từ đó có thể suy ra vị trí gần đúng), thông tin thiết bị và ứng dụng, và các tương tác của bạn với quảng cáo. Google dùng thông tin này để phân phát quảng cáo, đo lường, ngăn chặn gian lận và — khi được phép và khi bạn đồng ý — cá nhân hóa quảng cáo, như được mô tả trong các chính sách của chính Google."
-  s5_body2: "Khi pháp luật yêu cầu (ví dụ ở EEA, Vương quốc Anh và Thụy Sĩ), ứng dụng sẽ xin sự đồng ý của bạn trước khi hiển thị bất kỳ quảng cáo cá nhân hóa nào, và bạn có thể thay đổi lựa chọn đó sau này. Bạn có thể đặt lại hoặc xóa mã định danh quảng cáo của mình, hoặc từ chối quảng cáo cá nhân hóa, trong cài đặt Android. Ygar Studio không nhận dữ liệu này về bạn; chúng tôi chỉ thấy các báo cáo tổng hợp của AdMob (chẳng hạn số lần quảng cáo đã được hiển thị)."
+  s4_body: >
+    Các vật phẩm tùy chọn gồm bản mở rộng <strong>Vương quốc Quỷ</strong>, các diện mạo rồng tùy
+    chọn và một <strong>gói đầy đủ</strong>, tất cả đều là giao dịch mua một lần được xử lý
+    <strong>hoàn toàn bởi Google Play Billing</strong>: Google xử lý thanh toán và thông tin thanh
+    toán của bạn được gửi đến Google, không bao giờ đến chúng tôi. Ứng dụng chỉ nhận quyền sở hữu —
+    tức tài khoản Google của bạn có sở hữu một vật phẩm hay không — và đọc lại từ Google Play khi
+    khởi động, nhờ đó nó được khôi phục sau khi cài đặt lại hoặc trên thiết bị khác. Chúng tôi không
+    nhận thông tin thanh toán và không nhận dữ liệu cá nhân nào từ Google, ngoài các báo cáo doanh
+    số tổng hợp của chính Play.
+  s5_title: "5. Quảng cáo"
+  s5_body1: >
+    Burn! dùng <strong>Google AdMob</strong> để hiển thị <strong>quảng cáo có thưởng</strong>, chỉ
+    khi bạn chọn xem một quảng cáo: sau khi thua một màn để tiếp tục tại chỗ bạn ngã, hoặc để mở
+    khóa một số màu rồng. Không có biểu ngữ, không có quảng cáo nào bạn không yêu cầu. Để phân phát
+    các quảng cáo đó, AdMob có thể thu thập và xử lý thông tin từ thiết bị của bạn, bao gồm
+    <strong>mã định danh thiết bị như mã định danh quảng cáo Android</strong>, địa chỉ IP của bạn
+    (từ đó có thể suy ra vị trí gần đúng), thông tin thiết bị và ứng dụng, và các tương tác của bạn
+    với quảng cáo. Google dùng thông tin này để phân phát quảng cáo, đo lường, ngăn chặn gian lận và
+    — khi được phép và khi bạn đồng ý — cá nhân hóa quảng cáo, như được mô tả trong các chính sách
+    của chính Google.
+  s5_body2: >
+    Khi pháp luật yêu cầu (ví dụ ở EEA, Vương quốc Anh và Thụy Sĩ), ứng dụng xin sự đồng ý của bạn
+    trước khi hiển thị bất kỳ quảng cáo cá nhân hóa nào. Bạn có thể thay đổi lựa chọn đó bất cứ lúc
+    nào trong phần Cài đặt của trò chơi, mục “Privacy choices”. Bạn có thể đặt lại hoặc xóa mã định
+    danh quảng cáo của mình, hoặc từ chối quảng cáo cá nhân hóa, trong cài đặt Android. Ygar Studio
+    không nhận dữ liệu này về bạn; chúng tôi chỉ thấy các báo cáo tổng hợp của AdMob (chẳng hạn số
+    lần quảng cáo đã được hiển thị).
   s5_links: "Tìm hiểu thêm:"
   link_google_privacy: "Chính sách quyền riêng tư của Google"
   link_partner_sites: "Cách Google sử dụng thông tin từ các ứng dụng dùng dịch vụ của Google"
@@ -382,11 +409,20 @@ burn_privacy:
   s6_title: "6. Truy cập mạng"
   s6_body: "Ngoài giao dịch mua và quảng cáo nêu trên, trò chơi không gửi gì qua mạng. Một phần nội dung trò chơi được phân phối bởi <strong>Google Play Asset Delivery</strong>: Google Play tải nó xuống sau khi cài đặt, giống như cách tải chính ứng dụng. Không có dữ liệu chơi, số liệu phân tích hay dữ liệu cá nhân nào từng được gửi cho chúng tôi."
   s7_title: "7. Quyền"
-  s7_body: "Bản thân ứng dụng khai báo một quyền: <strong>Rung</strong>, cho phản hồi xúc giác khi có va chạm trong trò chơi. Thư viện Google Play Billing thêm <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong> và <strong>Trạng thái mạng</strong>, cần thiết để kết nối với Google Play. Khi quảng cáo được thêm vào, SDK AdMob cũng sẽ thêm quyền <strong>Mã định danh quảng cáo</strong> (com.google.android.gms.permission.AD_ID). Trò chơi không yêu cầu quyền vị trí, bộ nhớ, máy ảnh, micrô hay danh bạ."
+  s7_body: >
+    Bản thân ứng dụng khai báo một quyền: <strong>Rung</strong>, cho phản hồi xúc giác khi có va
+    chạm trong trò chơi. Thư viện Google Play Billing thêm
+    <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong> và <strong>Trạng thái
+    mạng</strong>, cần thiết để kết nối với Google Play. SDK AdMob cũng thêm quyền <strong>Mã định
+    danh quảng cáo</strong> (com.google.android.gms.permission.AD_ID). Trò chơi không yêu cầu quyền
+    vị trí, bộ nhớ, máy ảnh, micrô hay danh bạ.
   s8_title: "8. Quyền riêng tư của trẻ em"
   s8_body: "Burn! không cố ý thu thập dữ liệu cá nhân từ trẻ em dưới 13 tuổi. Trò chơi không có tài khoản, không trò chuyện và không có nội dung do người dùng tạo. Giao dịch mua đi qua Google Play và các tính năng kiểm soát của phụ huynh, còn quảng cáo có thưởng chỉ hiển thị khi người chơi chọn xem."
   s9_title: "9. Dịch vụ của bên thứ ba"
-  s9_body: "Google Play Billing (mua hàng), Google Play Asset Delivery (nội dung trò chơi) và, sau đợt thử nghiệm kín, Google AdMob (quảng cáo có thưởng) — tất cả đều do Google LLC cung cấp. Trò chơi không nhúng SDK phân tích, dịch vụ báo cáo sự cố hay lưu trữ đám mây nào."
+  s9_body: >
+    Google Play Billing (mua hàng), Google Play Asset Delivery (nội dung trò chơi) và Google AdMob
+    (quảng cáo có thưởng) — tất cả đều do Google LLC cung cấp. Trò chơi không nhúng SDK phân tích,
+    dịch vụ báo cáo sự cố hay lưu trữ đám mây nào.
   s10_title: "10. Xóa dữ liệu và thay đổi"
   s10_body: "Gỡ cài đặt ứng dụng hoặc xóa dữ liệu của ứng dụng sẽ xóa bản lưu của bạn; không có gì được lưu giữ ở phía chúng tôi, nên không có gì để yêu cầu xóa. Dữ liệu do Google xử lý được điều chỉnh bởi các công cụ kiểm soát của chính Google (có liên kết ở trên). Nếu một phiên bản trong tương lai thay đổi bất kỳ nội dung nào ở trên, chính sách này sẽ được cập nhật trước và thay đổi sẽ được nêu trong ghi chú phát hành của ứng dụng."
   s11_title: "11. Liên hệ"

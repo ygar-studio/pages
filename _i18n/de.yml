@@ -472,12 +472,13 @@ burn:
 burn_privacy:
   label: "Rechtliches"
   title: "Datenschutzerklärung"
-  meta: "Burn! — Ygar Studio — Zuletzt aktualisiert: 22. Oktober 2026"
+  meta: "Burn! — Ygar Studio — Zuletzt aktualisiert: 21. Dezember 2026"
   intro: >
-    Burn! ist ein Einzelspielerspiel. Es hat kein Konto und keine Analysedienste, und Ihr Fortschritt wird
-    nur auf Ihrem Gerät gespeichert. Es kommuniziert mit Google Play, um seine einzige optionale Erweiterung zu verkaufen und
-    Spielinhalte herunterzuladen. Nach der geschlossenen Testphase bietet es zudem optionale Belohnungswerbung über
-    Google AdMob an — der einzige Teil des Spiels, der Geräte-Kennungen erheben kann.
+    Burn! ist ein Einzelspielerspiel. Es hat kein Konto und keine Analysedienste, und Ihr
+    Fortschritt wird nur auf Ihrem Gerät gespeichert. Es kommuniziert mit Google Play, um seine
+    optionalen Artikel zu verkaufen und Spielinhalte herunterzuladen. Außerdem bietet es optionale
+    Belohnungswerbung über Google AdMob an — der einzige Teil des Spiels, der Geräte-Kennungen
+    erheben kann.
   s1_title: "1. Wer wir sind"
   s1_body: >
     Burn! (com.ygar.app.burn) wird von Ygar Studio veröffentlicht, einem unabhängigen Entwickler.
@@ -499,27 +500,33 @@ burn_privacy:
     Einstellungen Ihres eigenen Kontos abgewickelt, und der Entwickler erhält oder sieht diese Daten zu keinem Zeitpunkt.
   s4_title: "4. In-App-Kauf"
   s4_body: >
-    Die optionale Erweiterung <strong>Dämonenreich</strong> ist ein Einmalkauf, der
-    <strong>vollständig über Google Play Billing</strong> abgewickelt wird: Google verarbeitet die Zahlung, und Ihre Zahlungsdaten
-    gehen an Google, nie an uns. Die App erhält nur die Berechtigung — ob Ihr Google-Konto
-    die Erweiterung besitzt — und liest sie beim Start erneut von Google Play aus, sodass sie nach einer Neuinstallation
-    oder auf einem anderen Gerät wiederhergestellt wird. Wir erhalten von Google weder Zahlungsinformationen noch personenbezogene Daten,
-    abgesehen von den aggregierten Verkaufsberichten von Play selbst. Während der geschlossenen Testphase wird der Store
-    überhaupt nicht kontaktiert.
-  s5_title: "5. Werbung (nach der geschlossenen Testphase)"
+    Die optionalen Artikel sind die Erweiterung <strong>Dämonenreich</strong>, optionale
+    <strong>Drachen-Looks</strong> und ein <strong>Komplettpaket</strong>, jeweils Einmalkäufe, die
+    <strong>vollständig über Google Play Billing</strong> abgewickelt werden: Google verarbeitet die
+    Zahlung, und Ihre Zahlungsdaten gehen an Google, nie an uns. Die App erhält nur die Berechtigung
+    — ob Ihr Google-Konto einen Artikel besitzt — und liest sie beim Start erneut von Google Play
+    aus, sodass sie nach einer Neuinstallation oder auf einem anderen Gerät wiederhergestellt wird.
+    Wir erhalten von Google weder Zahlungsinformationen noch personenbezogene Daten, abgesehen von
+    den aggregierten Verkaufsberichten von Play selbst.
+  s5_title: "5. Werbung"
   s5_body1: >
-    Nach dem Ende der geschlossenen Testphase verwendet Burn! <strong>Google AdMob</strong>, um
-    <strong>Belohnungswerbung</strong> anzuzeigen, und zwar nur, wenn Sie sich nach dem Verlust eines Levels dafür entscheiden, eine anzusehen (um
-    dort weiterzumachen, wo Sie gefallen sind). Keine Banner, keine Werbung, um die Sie nicht gebeten haben. Um diese Werbung auszuliefern, kann AdMob
-    Informationen von Ihrem Gerät erheben und verarbeiten, darunter <strong>Geräte-Kennungen wie
-    die Android-Werbe-ID</strong>, Ihre IP-Adresse (aus der sich ein ungefährer Standort ableiten lässt), Geräte- und App-Informationen sowie Ihre Interaktionen mit Werbung. Google verwendet sie für die Auslieferung von Werbung,
-    die Messung, die Betrugsprävention und — soweit zulässig und mit Ihrer Einwilligung — die Personalisierung von Werbung,
-    wie in den eigenen Richtlinien von Google beschrieben.
+    Burn! verwendet <strong>Google AdMob</strong>, um <strong>Belohnungswerbung</strong> anzuzeigen,
+    und zwar nur, wenn Sie sich dafür entscheiden, eine anzusehen: nach dem Verlust eines Levels, um
+    dort weiterzumachen, wo Sie gefallen sind, oder um einige Drachenfarben freizuschalten. Keine
+    Banner, keine Werbung, um die Sie nicht gebeten haben. Um diese Werbung auszuliefern, kann AdMob
+    Informationen von Ihrem Gerät erheben und verarbeiten, darunter <strong>Geräte-Kennungen wie die
+    Android-Werbe-ID</strong>, Ihre IP-Adresse (aus der sich ein ungefährer Standort ableiten
+    lässt), Geräte- und App-Informationen sowie Ihre Interaktionen mit Werbung. Google verwendet sie
+    für die Auslieferung von Werbung, die Messung, die Betrugsprävention und — soweit zulässig und
+    mit Ihrer Einwilligung — die Personalisierung von Werbung, wie in den eigenen Richtlinien von
+    Google beschrieben.
   s5_body2: >
-    Wo das Gesetz es verlangt (zum Beispiel im EWR, im Vereinigten Königreich und in der Schweiz), fragt die App
-    vor der Anzeige personalisierter Werbung nach Ihrer Einwilligung, und Sie können diese Entscheidung später ändern.
-    Sie können Ihre Werbe-ID in Ihren Android-Einstellungen zurücksetzen oder löschen oder personalisierter Werbung widersprechen. Ygar Studio erhält diese Daten über Sie nicht; wir sehen nur die aggregierten
-    Berichte von AdMob (zum Beispiel, wie oft Werbung angezeigt wurde).
+    Wo das Gesetz es verlangt (zum Beispiel im EWR, im Vereinigten Königreich und in der Schweiz),
+    fragt die App vor der Anzeige personalisierter Werbung nach Ihrer Einwilligung. Sie können diese
+    Entscheidung jederzeit in den Einstellungen des Spiels unter „Datenschutzoptionen“ ändern. Sie
+    können Ihre Werbe-ID in Ihren Android-Einstellungen zurücksetzen oder löschen oder
+    personalisierter Werbung widersprechen. Ygar Studio erhält diese Daten über Sie nicht; wir sehen
+    nur die aggregierten Berichte von AdMob (zum Beispiel, wie oft Werbung angezeigt wurde).
   s5_links: "Weitere Informationen:"
   link_google_privacy: "Datenschutzerklärung von Google"
   link_partner_sites: "Wie Google Informationen aus Apps verwendet, die seine Dienste nutzen"
@@ -533,12 +540,13 @@ burn_privacy:
     gesendet.
   s7_title: "7. Berechtigungen"
   s7_body: >
-    Die App selbst deklariert eine Berechtigung: <strong>Vibration</strong> für haptisches Feedback bei
-    Einschlägen im Spiel. Die Google-Play-Billing-Bibliothek fügt <strong>com.android.vending.BILLING</strong>,
-    <strong>Internet</strong> und <strong>Netzwerkstatus</strong> hinzu, die für den Zugriff auf Google Play nötig sind. Sobald
-    Werbung hinzugefügt wird, fügt das AdMob-SDK außerdem die Berechtigung <strong>Werbe-ID</strong>
-    (com.google.android.gms.permission.AD_ID) hinzu. Das Spiel fordert keine Berechtigung für Standort, Speicher, Kamera,
-    Mikrofon oder Kontakte an.
+    Die App selbst deklariert eine Berechtigung: <strong>Vibration</strong> für haptisches Feedback
+    bei Einschlägen im Spiel. Die Google-Play-Billing-Bibliothek fügt
+    <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong> und
+    <strong>Netzwerkstatus</strong> hinzu, die für den Zugriff auf Google Play nötig sind. Das
+    AdMob-SDK fügt außerdem die Berechtigung <strong>Werbe-ID</strong>
+    (com.google.android.gms.permission.AD_ID) hinzu. Das Spiel fordert keine Berechtigung für
+    Standort, Speicher, Kamera, Mikrofon oder Kontakte an.
   s8_title: "8. Datenschutz bei Kindern"
   s8_body: >
     Burn! erhebt nicht wissentlich personenbezogene Daten von Kindern unter 13 Jahren. Es hat kein Konto, keinen
@@ -546,8 +554,8 @@ burn_privacy:
     Belohnungswerbung wird nur angezeigt, wenn der Spieler sich dafür entscheidet, eine anzusehen.
   s9_title: "9. Dienste von Drittanbietern"
   s9_body: >
-    Google Play Billing (Kauf), Google Play Asset Delivery (Spielinhalte) und, nach der geschlossenen
-    Testphase, Google AdMob (Belohnungswerbung) — alle bereitgestellt von Google LLC. Das Spiel bindet kein Analyse-SDK,
+    Google Play Billing (Kauf), Google Play Asset Delivery (Spielinhalte) und Google AdMob
+    (Belohnungswerbung) — alle bereitgestellt von Google LLC. Das Spiel bindet kein Analyse-SDK,
     keinen Dienst zur Absturzberichterstattung und keine Cloud-Speicherung ein.
   s10_title: "10. Datenlöschung und Änderungen"
   s10_body: >

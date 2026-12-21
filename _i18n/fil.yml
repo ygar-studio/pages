@@ -356,8 +356,13 @@ burn:
 burn_privacy:
   label: "Legal"
   title: "Patakaran sa Privacy"
-  meta: "Burn! — Ygar Studio — Huling na-update: 22 Oktubre 2026"
-  intro: "Ang Burn! ay isang single-player na laro. Wala itong account at walang analytics, at ang iyong progreso ay nase-save sa iyong device lamang. Nakikipag-ugnayan ito sa Google Play para ibenta ang nag-iisa nitong opsyonal na extension at para mag-download ng nilalaman ng laro. Pagkatapos ng closed test, mag-aalok din ito ng opsyonal na rewarded ads sa pamamagitan ng Google AdMob — ang tanging bahagi ng laro na maaaring mangolekta ng mga identifier ng device."
+  meta: "Burn! — Ygar Studio — Huling na-update: 21 Disyembre 2026"
+  intro: >
+    Ang Burn! ay isang single-player na laro. Wala itong account at walang analytics, at ang iyong
+    progreso ay nase-save sa iyong device lamang. Nakikipag-ugnayan ito sa Google Play para ibenta
+    ang mga opsyonal nitong item at para mag-download ng nilalaman ng laro. Nag-aalok din ito ng
+    opsyonal na rewarded ads sa pamamagitan ng Google AdMob — ang tanging bahagi ng laro na maaaring
+    mangolekta ng mga identifier ng device.
   s1_title: "1. Sino kami"
   s1_body: "Inilathala ang Burn! (com.ygar.app.burn) ng Ygar Studio, isang independiyenteng developer. Para sa anumang tanong tungkol sa privacy, makipag-ugnayan sa amin sa"
   s2_title: "2. Mga data na hindi namin kinokolekta"
@@ -370,10 +375,35 @@ burn_privacy:
   s3_title: "3. Mga data na nakaimbak sa iyong device"
   s3_body: "Ang iyong progresyon — kayamanan, mga level at misyong napanalunan, mga augment, ultimate, estadistika, pinakamahuhusay na takbo sa Survival — ang iyong mga setting (wika, audio, graphics), at kung pagmamay-ari mo ang extension ay nase-save sa iisang file, <strong>sa iyong device lamang</strong>, sa pribadong storage ng app. Kung naka-enable ang <strong>Auto Backup</strong> ng Android, maaaring kopyahin ng Android ang file na iyon sa sarili mong Google account para maibalik ito pagkatapos ng reinstall — pinangangasiwaan iyon ng Android alinsunod sa mga setting ng sarili mong account, at hindi ito kailanman natatanggap o naa-access ng developer."
   s4_title: "4. In-app purchase"
-  s4_body: "Ang opsyonal na extension na <strong>Ang Kaharian ng mga Demonyo</strong> ay isang minsanang pagbili na pinangangasiwaan <strong>ganap ng Google Play Billing</strong>: pinoproseso ng Google ang bayad at sa Google napupunta ang iyong mga detalye sa pagbabayad, hindi kailanman sa amin. Ang entitlement lamang ang natatanggap ng app — kung pagmamay-ari ng iyong Google account ang extension — at binabasa itong muli mula sa Google Play sa pagsisimula, kaya naibabalik ito pagkatapos ng reinstall o sa ibang device. Wala kaming natatanggap na impormasyon sa pagbabayad o personal na data mula sa Google maliban sa pinagsama-samang ulat ng benta ng Play mismo. Habang nasa closed test, hindi talaga kinokontak ang store."
-  s5_title: "5. Advertising (pagkatapos ng closed test)"
-  s5_body1: "Kapag natapos ang closed test, gagamit ang Burn! ng <strong>Google AdMob</strong> para magpakita ng <strong>rewarded ads</strong>, tuwing pipiliin mo lamang na manood ng isa matapos matalo sa isang level (para magpatuloy kung saan ka bumagsak). Walang banner, walang ad na hindi mo hiniling. Para maipakita ang mga ad na iyon, maaaring mangolekta at magproseso ang AdMob ng impormasyon mula sa iyong device, kabilang ang <strong>mga identifier ng device gaya ng Android advertising ID</strong>, ang iyong IP address (na maaaring pagkunan ng tinatayang lokasyon), impormasyon ng device at app, at ang iyong mga pakikipag-ugnayan sa mga ad. Ginagamit ito ng Google para sa paghahatid ng ad, pagsukat, pag-iwas sa pandaraya, at — kung pinapayagan at kung pumayag ka — pag-personalize ng ad, ayon sa inilalarawan sa sarili nitong mga patakaran."
-  s5_body2: "Kung hinihingi ito ng batas (halimbawa sa EEA, UK, at Switzerland), hihingin ng app ang iyong pahintulot bago magpakita ng anumang personalized na ad, at maaari mong baguhin ang pasyang iyon sa ibang pagkakataon. Maaari mong i-reset o burahin ang iyong advertising ID, o mag-opt out sa mga personalized na ad, sa mga setting ng iyong Android. Hindi natatanggap ng Ygar Studio ang data na ito tungkol sa iyo; ang pinagsama-samang ulat lamang ng AdMob ang nakikita namin (gaya ng kung ilang ad ang naipakita)."
+  s4_body: >
+    Ang mga opsyonal na item ay ang extension na <strong>Ang Kaharian ng mga Demonyo</strong>, mga
+    opsyonal na <strong>hitsura ng dragon</strong>, at isang <strong>buong pack</strong>, na lahat
+    ay minsanang pagbili na pinangangasiwaan <strong>ganap ng Google Play Billing</strong>:
+    pinoproseso ng Google ang bayad at sa Google napupunta ang iyong mga detalye sa pagbabayad,
+    hindi kailanman sa amin. Ang entitlement lamang ang natatanggap ng app — kung pagmamay-ari ng
+    iyong Google account ang isang item — at binabasa itong muli mula sa Google Play sa pagsisimula,
+    kaya naibabalik ito pagkatapos ng reinstall o sa ibang device. Wala kaming natatanggap na
+    impormasyon sa pagbabayad o personal na data mula sa Google maliban sa pinagsama-samang ulat ng
+    benta ng Play mismo.
+  s5_title: "5. Advertising"
+  s5_body1: >
+    Gumagamit ang Burn! ng <strong>Google AdMob</strong> para magpakita ng <strong>rewarded
+    ads</strong>, tuwing pipiliin mo lamang na manood ng isa: pagkatapos matalo sa isang level para
+    magpatuloy kung saan ka bumagsak, o para i-unlock ang ilang kulay ng dragon. Walang banner,
+    walang ad na hindi mo hiniling. Para maipakita ang mga ad na iyon, maaaring mangolekta at
+    magproseso ang AdMob ng impormasyon mula sa iyong device, kabilang ang <strong>mga identifier ng
+    device gaya ng Android advertising ID</strong>, ang iyong IP address (na maaaring pagkunan ng
+    tinatayang lokasyon), impormasyon ng device at app, at ang iyong mga pakikipag-ugnayan sa mga
+    ad. Ginagamit ito ng Google para sa paghahatid ng ad, pagsukat, pag-iwas sa pandaraya, at — kung
+    pinapayagan at kung pumayag ka — pag-personalize ng ad, ayon sa inilalarawan sa sarili nitong
+    mga patakaran.
+  s5_body2: >
+    Kung hinihingi ito ng batas (halimbawa sa EEA, UK, at Switzerland), humihingi ang app ng iyong
+    pahintulot bago magpakita ng anumang personalized na ad. Maaari mong baguhin ang pasyang iyon
+    anumang oras sa Settings ng laro, sa ilalim ng “Privacy choices”. Maaari mong i-reset o burahin
+    ang iyong advertising ID, o mag-opt out sa mga personalized na ad, sa mga setting ng iyong
+    Android. Hindi natatanggap ng Ygar Studio ang data na ito tungkol sa iyo; ang pinagsama-samang
+    ulat lamang ng AdMob ang nakikita namin (gaya ng kung ilang ad ang naipakita).
   s5_links: "Alamin pa:"
   link_google_privacy: "Patakaran sa Privacy ng Google"
   link_partner_sites: "Paano ginagamit ng Google ang impormasyon mula sa mga app na gumagamit ng mga serbisyo nito"
@@ -382,11 +412,20 @@ burn_privacy:
   s6_title: "6. Access sa network"
   s6_body: "Bukod sa pagbili at sa mga ad na nabanggit sa itaas, walang ipinapadala ang laro sa network. Ang ilang nilalaman ng laro ay inihahatid ng <strong>Google Play Asset Delivery</strong>: dina-download ito ng Google Play pagkatapos ng pag-install, gaya ng ginagawa nito sa mismong app. Walang gameplay data, walang analytics, at walang personal na data ang kailanman ipinapadala sa amin."
   s7_title: "7. Mga pahintulot"
-  s7_body: "Isang pahintulot ang idinedeklara ng app mismo: <strong>Vibrate</strong>, para sa haptic feedback sa mga banggaan sa laro. Idinadagdag ng Google Play Billing library ang <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong>, at <strong>Network state</strong>, na kailangan para maabot ang Google Play. Kapag naidagdag na ang mga ad, idaragdag din ng AdMob SDK ang pahintulot na <strong>Advertising ID</strong> (com.google.android.gms.permission.AD_ID). Hindi humihingi ang laro ng pahintulot sa lokasyon, storage, camera, mikropono, o mga contact."
+  s7_body: >
+    Isang pahintulot ang idinedeklara ng app mismo: <strong>Vibrate</strong>, para sa haptic
+    feedback sa mga banggaan sa laro. Idinadagdag ng Google Play Billing library ang
+    <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong>, at <strong>Network
+    state</strong>, na kailangan para maabot ang Google Play. Idinadagdag din ng AdMob SDK ang
+    pahintulot na <strong>Advertising ID</strong> (com.google.android.gms.permission.AD_ID). Hindi
+    humihingi ang laro ng pahintulot sa lokasyon, storage, camera, mikropono, o mga contact.
   s8_title: "8. Privacy ng mga bata"
   s8_body: "Hindi sinasadyang nangongolekta ang Burn! ng personal na data mula sa mga batang wala pang 13 taong gulang. Wala itong account, chat, o nilalamang gawa ng user. Dumadaan ang mga pagbili sa Google Play at sa mga parental control nito, at ipinapakita lamang ang rewarded ads kapag pinili ng manlalaro na manood ng isa."
   s9_title: "9. Mga serbisyo ng third party"
-  s9_body: "Google Play Billing (pagbili), Google Play Asset Delivery (nilalaman ng laro) at, pagkatapos ng closed test, Google AdMob (rewarded ads) — lahat ay ibinibigay ng Google LLC. Walang naka-embed sa laro na analytics SDK, serbisyo sa pag-uulat ng crash, o cloud save."
+  s9_body: >
+    Google Play Billing (pagbili), Google Play Asset Delivery (nilalaman ng laro) at Google AdMob
+    (rewarded ads) — lahat ay ibinibigay ng Google LLC. Walang naka-embed sa laro na analytics SDK,
+    serbisyo sa pag-uulat ng crash, o cloud save.
   s10_title: "10. Pagbura ng data at mga pagbabago"
   s10_body: "Binubura ng pag-uninstall ng app o paglilinis ng data nito ang iyong save; walang nakaimbak sa panig namin, kaya walang maaaring hilingin na burahin. Ang data na pinoproseso ng Google ay sakop ng sarili nitong mga kontrol ng Google (naka-link sa itaas). Kung babaguhin ng isang susunod na bersyon ang anuman sa nabanggit, ia-update muna ang patakarang ito at itatala ang pagbabago sa release notes ng app."
   s11_title: "11. Makipag-ugnayan"

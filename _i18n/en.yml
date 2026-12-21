@@ -472,12 +472,12 @@ burn:
 burn_privacy:
   label: "Legal"
   title: "Privacy Policy"
-  meta: "Burn! — Ygar Studio — Last updated: 22 October 2026"
+  meta: "Burn! — Ygar Studio — Last updated: 21 December 2026"
   intro: >
     Burn! is a single-player game. It has no account and no analytics, and your progress is saved
-    only on your device. It talks to Google Play to sell its one optional extension and to
-    download game content. After the closed test it will also offer optional rewarded ads through
-    Google AdMob — the only part of the game that may collect device identifiers.
+    only on your device. It talks to Google Play to sell its optional items and to download game
+    content. It also offers optional rewarded ads through Google AdMob — the only part of the game
+    that may collect device identifiers.
   s1_title: "1. Who we are"
   s1_body: >
     Burn! (com.ygar.app.burn) is published by Ygar Studio, an independent developer.
@@ -499,29 +499,29 @@ burn_privacy:
     own account settings, and the developer never receives or accesses it.
   s4_title: "4. In-app purchase"
   s4_body: >
-    The optional extension <strong>The Demon Kingdom</strong> is a one-time purchase handled
-    <strong>entirely by Google Play Billing</strong>: Google processes the payment and your payment
-    details go to Google, never to us. The app only receives the entitlement — whether your Google
-    account owns the extension — and re-reads it from Google Play at start-up, so it is restored
-    after a reinstall or on another device. We receive no payment information and no personal data
-    from Google beyond Play's own aggregated sales reports. During the closed test the store is
-    not contacted at all.
-  s5_title: "5. Advertising (after the closed test)"
+    The optional items are the extension <strong>The Demon Kingdom</strong>, optional <strong>dragon
+    looks</strong> and a <strong>full pack</strong>, all one-time purchases handled <strong>entirely
+    by Google Play Billing</strong>: Google processes the payment and your payment details go to
+    Google, never to us. The app only receives the entitlement — whether your Google account owns an
+    item — and re-reads it from Google Play at start-up, so it is restored after a reinstall or on
+    another device. We receive no payment information and no personal data from Google beyond Play's
+    own aggregated sales reports.
+  s5_title: "5. Advertising"
   s5_body1: >
-    Once the closed test ends, Burn! will use <strong>Google AdMob</strong> to show
-    <strong>rewarded ads</strong>, only when you choose to watch one after losing a level (to
-    continue where you fell). No banner, no ad you did not ask for. To serve those ads, AdMob may
-    collect and process information from your device, including <strong>device identifiers such
-    as the Android advertising ID</strong>, your IP address (from which an approximate location can
-    be derived), device and app information, and your interactions with ads. Google uses it for ad
-    delivery, measurement, fraud prevention and, where allowed and where you consent, ad
-    personalisation, as described in Google's own policies.
+    Burn! uses <strong>Google AdMob</strong> to show <strong>rewarded ads</strong>, only when you
+    choose to watch one: after losing a level, to continue where you fell, or to unlock some dragon
+    colours. No banner, no ad you did not ask for. To serve those ads, AdMob may collect and process
+    information from your device, including <strong>device identifiers such as the Android
+    advertising ID</strong>, your IP address (from which an approximate location can be derived),
+    device and app information, and your interactions with ads. Google uses it for ad delivery,
+    measurement, fraud prevention and, where allowed and where you consent, ad personalisation, as
+    described in Google's own policies.
   s5_body2: >
-    Where the law requires it (for example in the EEA, the UK and Switzerland), the app will ask
-    for your consent before any personalised ads are shown, and you can change that choice later.
-    You can reset or delete your advertising ID, or opt out of personalised ads, in your Android
-    settings. Ygar Studio does not receive this data about you; we only see AdMob's aggregated
-    reports (such as how many ads were shown).
+    Where the law requires it (for example in the EEA, the UK and Switzerland), the app asks for
+    your consent before any personalised ads are shown. You can change that choice at any time in
+    the game's Settings, under “Privacy choices”. You can reset or delete your advertising ID, or
+    opt out of personalised ads, in your Android settings. Ygar Studio does not receive this data
+    about you; we only see AdMob's aggregated reports (such as how many ads were shown).
   s5_links: "Learn more:"
   link_google_privacy: "Google Privacy Policy"
   link_partner_sites: "How Google uses information from apps that use its services"
@@ -535,10 +535,10 @@ burn_privacy:
     is ever sent to us.
   s7_title: "7. Permissions"
   s7_body: >
-    The app itself declares one permission: <strong>Vibrate</strong>, for haptic feedback on
-    in-game impacts. The Google Play Billing library adds <strong>com.android.vending.BILLING</strong>,
-    <strong>Internet</strong> and <strong>Network state</strong>, needed to reach Google Play. Once
-    ads are added, the AdMob SDK will also add the <strong>Advertising ID</strong> permission
+    The app itself declares one permission: <strong>Vibrate</strong>, for haptic feedback on in-game
+    impacts. The Google Play Billing library adds <strong>com.android.vending.BILLING</strong>,
+    <strong>Internet</strong> and <strong>Network state</strong>, needed to reach Google Play. The
+    AdMob SDK also adds the <strong>Advertising ID</strong> permission
     (com.google.android.gms.permission.AD_ID). The game requests no location, storage, camera,
     microphone or contacts permission.
   s8_title: "8. Children's privacy"
@@ -548,9 +548,9 @@ burn_privacy:
     controls, and rewarded ads are only shown when the player chooses to watch one.
   s9_title: "9. Third-party services"
   s9_body: >
-    Google Play Billing (purchase), Google Play Asset Delivery (game content) and, after the closed
-    test, Google AdMob (rewarded ads) — all provided by Google LLC. The game embeds no analytics
-    SDK, crash-reporting service or cloud save.
+    Google Play Billing (purchase), Google Play Asset Delivery (game content) and Google AdMob
+    (rewarded ads) — all provided by Google LLC. The game embeds no analytics SDK, crash-reporting
+    service or cloud save.
   s10_title: "10. Data deletion and changes"
   s10_body: >
     Uninstalling the app or clearing its data erases your save; nothing is held on our side, so

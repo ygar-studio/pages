@@ -472,12 +472,12 @@ burn:
 burn_privacy:
   label: "Juridisch"
   title: "Privacybeleid"
-  meta: "Burn! — Ygar Studio — Laatst bijgewerkt: 22 oktober 2026"
+  meta: "Burn! — Ygar Studio — Laatst bijgewerkt: 21 december 2026"
   intro: >
     Burn! is een singleplayergame. Het heeft geen account en geen analyses, en uw voortgang wordt
-    alleen op uw apparaat opgeslagen. Het communiceert met Google Play om zijn ene optionele uitbreiding te verkopen en om
-    spelinhoud te downloaden. Na de gesloten test biedt het daarnaast optionele beloningsadvertenties aan via
-    Google AdMob — het enige onderdeel van de game dat apparaat-ID's kan verzamelen.
+    alleen op uw apparaat opgeslagen. Het communiceert met Google Play om zijn optionele items te
+    verkopen en om spelinhoud te downloaden. Daarnaast biedt het optionele beloningsadvertenties aan
+    via Google AdMob — het enige onderdeel van de game dat apparaat-ID's kan verzamelen.
   s1_title: "1. Wie wij zijn"
   s1_body: >
     Burn! (com.ygar.app.burn) wordt uitgegeven door Ygar Studio, een onafhankelijke ontwikkelaar.
@@ -499,27 +499,32 @@ burn_privacy:
     instellingen van uw eigen account, en de ontwikkelaar ontvangt of raadpleegt dit nooit.
   s4_title: "4. Aankoop in de app"
   s4_body: >
-    De optionele uitbreiding <strong>Demonenrijk</strong> is een eenmalige aankoop die
-    <strong>volledig wordt afgehandeld door Google Play Billing</strong>: Google verwerkt de betaling en uw betaalgegevens
-    gaan naar Google, nooit naar ons. De app ontvangt alleen het gebruiksrecht — of uw Google-account
-    de uitbreiding bezit — en leest het bij het opstarten opnieuw uit bij Google Play, zodat het wordt hersteld
-    na een herinstallatie of op een ander apparaat. Wij ontvangen geen betaalgegevens en geen persoonsgegevens
-    van Google buiten de geaggregeerde verkooprapporten van Play zelf. Tijdens de gesloten test wordt er helemaal geen
-    contact met de winkel gelegd.
-  s5_title: "5. Advertenties (na de gesloten test)"
+    De optionele items zijn de uitbreiding <strong>Demonenrijk</strong>, optionele drakenlooks en
+    een <strong>volledig pakket</strong>, allemaal eenmalige aankopen die <strong>volledig worden
+    afgehandeld door Google Play Billing</strong>: Google verwerkt de betaling en uw betaalgegevens
+    gaan naar Google, nooit naar ons. De app ontvangt alleen het gebruiksrecht — of uw
+    Google-account een item bezit — en leest het bij het opstarten opnieuw uit bij Google Play,
+    zodat het wordt hersteld na een herinstallatie of op een ander apparaat. Wij ontvangen geen
+    betaalgegevens en geen persoonsgegevens van Google buiten de geaggregeerde verkooprapporten van
+    Play zelf.
+  s5_title: "5. Advertenties"
   s5_body1: >
-    Zodra de gesloten test eindigt, gebruikt Burn! <strong>Google AdMob</strong> om
-    <strong>beloningsadvertenties</strong> te tonen, alleen wanneer u ervoor kiest er een te bekijken na het verliezen van een level (om
-    verder te gaan waar u viel). Geen banners, geen advertenties waar u niet om hebt gevraagd. Om die advertenties te tonen kan AdMob
-    informatie van uw apparaat verzamelen en verwerken, waaronder <strong>apparaat-ID's zoals
-    de Android-advertentie-ID</strong>, uw IP-adres (waaruit een bij benadering locatie kan worden afgeleid), apparaat- en app-informatie en uw interacties met advertenties. Google gebruikt deze voor het weergeven van advertenties,
-    meting, fraudepreventie en — waar toegestaan en met uw toestemming — het personaliseren van advertenties,
-    zoals beschreven in Googles eigen beleid.
+    Burn! gebruikt <strong>Google AdMob</strong> om <strong>beloningsadvertenties</strong> te tonen,
+    alleen wanneer u ervoor kiest er een te bekijken: na het verliezen van een level om verder te
+    gaan waar u viel, of om enkele drakenkleuren te ontgrendelen. Geen banners, geen advertenties
+    waar u niet om hebt gevraagd. Om die advertenties te tonen kan AdMob informatie van uw apparaat
+    verzamelen en verwerken, waaronder <strong>apparaat-ID's zoals de
+    Android-advertentie-ID</strong>, uw IP-adres (waaruit een bij benadering locatie kan worden
+    afgeleid), apparaat- en app-informatie en uw interacties met advertenties. Google gebruikt deze
+    voor het weergeven van advertenties, meting, fraudepreventie en — waar toegestaan en met uw
+    toestemming — het personaliseren van advertenties, zoals beschreven in Googles eigen beleid.
   s5_body2: >
-    Waar de wet dit vereist (bijvoorbeeld in de EER, het Verenigd Koninkrijk en Zwitserland), vraagt de app
-    om uw toestemming voordat er gepersonaliseerde advertenties worden getoond, en kunt u die keuze later wijzigen.
-    U kunt uw advertentie-ID resetten of verwijderen, of u afmelden voor gepersonaliseerde advertenties, in uw Android-instellingen. Ygar Studio ontvangt deze gegevens over u niet; wij zien alleen de geaggregeerde
-    rapporten van AdMob (zoals hoeveel advertenties zijn getoond).
+    Waar de wet dit vereist (bijvoorbeeld in de EER, het Verenigd Koninkrijk en Zwitserland), vraagt
+    de app om uw toestemming voordat er gepersonaliseerde advertenties worden getoond. U kunt die
+    keuze op elk moment wijzigen in de Instellingen van de game, onder “Privacy choices”. U kunt uw
+    advertentie-ID resetten of verwijderen, of u afmelden voor gepersonaliseerde advertenties, in uw
+    Android-instellingen. Ygar Studio ontvangt deze gegevens over u niet; wij zien alleen de
+    geaggregeerde rapporten van AdMob (zoals hoeveel advertenties zijn getoond).
   s5_links: "Meer informatie:"
   link_google_privacy: "Privacybeleid van Google"
   link_partner_sites: "Hoe Google informatie gebruikt van apps die de diensten van Google gebruiken"
@@ -534,11 +539,12 @@ burn_privacy:
   s7_title: "7. Machtigingen"
   s7_body: >
     De app zelf declareert één machtiging: <strong>Trillen</strong>, voor haptische feedback bij
-    inslagen in het spel. De bibliotheek van Google Play Billing voegt <strong>com.android.vending.BILLING</strong>,
-    <strong>Internet</strong> en <strong>Netwerkstatus</strong> toe, die nodig zijn om Google Play te bereiken. Zodra
-    er advertenties worden toegevoegd, voegt de AdMob-SDK ook de machtiging <strong>Advertentie-ID</strong> toe
-    (com.google.android.gms.permission.AD_ID). De game vraagt geen machtiging aan voor locatie, opslag, camera,
-    microfoon of contacten.
+    inslagen in het spel. De bibliotheek van Google Play Billing voegt
+    <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong> en
+    <strong>Netwerkstatus</strong> toe, die nodig zijn om Google Play te bereiken. De AdMob-SDK
+    voegt ook de machtiging <strong>Advertentie-ID</strong> toe
+    (com.google.android.gms.permission.AD_ID). De game vraagt geen machtiging aan voor locatie,
+    opslag, camera, microfoon of contacten.
   s8_title: "8. Privacy van kinderen"
   s8_body: >
     Burn! verzamelt niet bewust persoonsgegevens van kinderen onder de 13 jaar. Het heeft geen account, geen
@@ -546,9 +552,9 @@ burn_privacy:
     toezicht, en beloningsadvertenties worden alleen getoond wanneer de speler ervoor kiest er een te bekijken.
   s9_title: "9. Diensten van derden"
   s9_body: >
-    Google Play Billing (aankoop), Google Play Asset Delivery (spelinhoud) en, na de gesloten
-    test, Google AdMob (beloningsadvertenties) — allemaal geleverd door Google LLC. De game bevat geen ingebouwde analyse-SDK,
-    crashrapportagedienst of cloudopslag.
+    Google Play Billing (aankoop), Google Play Asset Delivery (spelinhoud) en Google AdMob
+    (beloningsadvertenties) — allemaal geleverd door Google LLC. De game bevat geen ingebouwde
+    analyse-SDK, crashrapportagedienst of cloudopslag.
   s10_title: "10. Verwijdering van gegevens en wijzigingen"
   s10_body: >
     Het verwijderen van de app of het wissen van de gegevens ervan wist uw opgeslagen voortgang; aan onze kant wordt niets bewaard, dus

@@ -356,8 +356,10 @@ burn:
 burn_privacy:
   label: "법적 고지"
   title: "개인정보 처리방침"
-  meta: "Burn! — Ygar Studio — 최종 업데이트: 2026년 10월 22일"
-  intro: "Burn!은 싱글 플레이어 게임입니다. 계정도 분석도 없으며, 진행 상황은 이용자의 기기에만 저장됩니다. 유일한 선택 확장을 판매하고 게임 콘텐츠를 내려받기 위해 Google Play와 통신합니다. 비공개 테스트가 끝난 뒤에는 Google AdMob을 통한 선택형 보상형 광고도 제공합니다. 이는 기기 식별자를 수집할 수 있는 게임 내 유일한 부분입니다."
+  meta: "Burn! — Ygar Studio — 최종 업데이트: 2026년 12월 21일"
+  intro: >
+    Burn!은 싱글 플레이어 게임입니다. 계정도 분석도 없으며, 진행 상황은 이용자의 기기에만 저장됩니다. 선택 아이템을 판매하고 게임 콘텐츠를 내려받기 위해 Google
+    Play와 통신합니다. 또한 Google AdMob을 통한 선택형 보상형 광고도 제공합니다. 이는 기기 식별자를 수집할 수 있는 게임 내 유일한 부분입니다.
   s1_title: "1. 운영자 소개"
   s1_body: "Burn!(com.ygar.app.burn)은 독립 개발자인 Ygar Studio에서 배포합니다. 개인정보와 관련한 문의는 다음 주소로 연락해 주십시오:"
   s2_title: "2. 수집하지 않는 데이터"
@@ -370,10 +372,22 @@ burn_privacy:
   s3_title: "3. 기기에 저장되는 데이터"
   s3_body: "진행 상황(보물, 클리어한 레벨과 미션, 강화, 궁극기, 통계, 서바이벌 최고 기록), 설정(언어, 오디오, 그래픽), 그리고 확장 보유 여부는 앱의 비공개 저장소 내 하나의 파일에 <strong>이용자의 기기에만</strong> 저장됩니다. Android <strong>자동 백업</strong>을 켜 두셨다면, 재설치 후 복원할 수 있도록 Android가 이 파일을 이용자 본인의 Google 계정에 복사할 수 있습니다. 이는 이용자 본인의 계정 설정에 따라 Android가 처리하는 것이며, 개발자는 이를 수신하거나 접근하지 않습니다."
   s4_title: "4. 앱 내 구매"
-  s4_body: "선택 확장 <strong>악마의 왕국</strong>은 <strong>전적으로 Google Play Billing에서 처리</strong>되는 일회성 구매입니다. Google이 결제를 처리하며, 결제 정보는 Google로 전달되고 당사로는 전달되지 않습니다. 앱은 이용자의 Google 계정이 확장을 보유하고 있는지 여부라는 사용 권한 정보만 받으며, 시작할 때 Google Play에서 이를 다시 읽어 오므로 재설치 후나 다른 기기에서도 복원됩니다. 당사는 Play 자체의 집계된 판매 보고서를 제외하고, Google로부터 결제 정보나 개인 데이터를 일절 받지 않습니다. 비공개 테스트 중에는 스토어에 전혀 접속하지 않습니다."
-  s5_title: "5. 광고(비공개 테스트 종료 후)"
-  s5_body1: "비공개 테스트가 끝나면 Burn!은 <strong>Google AdMob</strong>을 사용하여 <strong>보상형 광고</strong>를 표시합니다. 레벨에서 패배한 뒤(쓰러진 곳에서 이어서 하기 위해) 이용자가 직접 시청하기로 선택한 경우에만 표시됩니다. 배너 광고도, 요청하지 않은 광고도 없습니다. 이러한 광고를 제공하기 위해 AdMob은 <strong>Android 광고 ID와 같은 기기 식별자</strong>, IP 주소(이를 통해 대략적인 위치를 추정할 수 있음), 기기 및 앱 정보, 광고와의 상호작용을 포함하여 이용자의 기기에서 정보를 수집하고 처리할 수 있습니다. Google은 Google 자체 정책에 설명된 대로 이를 광고 게재, 측정, 부정 행위 방지를 위해, 그리고 허용되고 이용자가 동의한 경우에는 광고 맞춤 설정을 위해 사용합니다."
-  s5_body2: "법률이 요구하는 경우(예: EEA, 영국, 스위스) 앱은 맞춤 광고가 표시되기 전에 이용자의 동의를 요청하며, 이 선택은 나중에 변경할 수 있습니다. 광고 ID를 재설정하거나 삭제하거나 맞춤 광고를 거부하는 것은 Android 설정에서 할 수 있습니다. Ygar Studio는 이용자에 대한 이 데이터를 수신하지 않으며, AdMob의 집계된 보고서(예: 광고가 표시된 횟수)만 확인합니다."
+  s4_body: >
+    선택 아이템은 확장 <strong>악마의 왕국</strong>, 선택형 드래곤 외형, 그리고 <strong>전체 팩</strong>이며, 모두 <strong>전적으로
+    Google Play Billing에서 처리</strong>되는 일회성 구매입니다. Google이 결제를 처리하며, 결제 정보는 Google로 전달되고 당사로는 전달되지
+    않습니다. 앱은 이용자의 Google 계정이 아이템을 보유하고 있는지 여부라는 사용 권한 정보만 받으며, 시작할 때 Google Play에서 이를 다시 읽어 오므로 재설치
+    후나 다른 기기에서도 복원됩니다. 당사는 Play 자체의 집계된 판매 보고서를 제외하고, Google로부터 결제 정보나 개인 데이터를 일절 받지 않습니다.
+  s5_title: "5. 광고"
+  s5_body1: >
+    Burn!은 <strong>Google AdMob</strong>을 사용하여 <strong>보상형 광고</strong>를 표시합니다. 이용자가 직접 시청하기로 선택한
+    경우에만 표시되며, 레벨에서 패배한 뒤 쓰러진 곳에서 이어서 하거나 일부 드래곤 색상을 잠금 해제할 때입니다. 배너 광고도, 요청하지 않은 광고도 없습니다. 배너 광고도,
+    요청하지 않은 광고도 없습니다. 이러한 광고를 제공하기 위해 AdMob은 <strong>Android 광고 ID와 같은 기기 식별자</strong>, IP 주소(이를 통해
+    대략적인 위치를 추정할 수 있음), 기기 및 앱 정보, 광고와의 상호작용을 포함하여 이용자의 기기에서 정보를 수집하고 처리할 수 있습니다. Google은 Google 자체
+    정책에 설명된 대로 이를 광고 게재, 측정, 부정 행위 방지를 위해, 그리고 허용되고 이용자가 동의한 경우에는 광고 맞춤 설정을 위해 사용합니다.
+  s5_body2: >
+    법률이 요구하는 경우(예: EEA, 영국, 스위스) 앱은 맞춤 광고가 표시되기 전에 이용자의 동의를 요청합니다. 이 선택은 게임 설정의 “개인정보 보호 선택”에서 언제든지
+    변경할 수 있습니다. 광고 ID를 재설정하거나 삭제하거나 맞춤 광고를 거부하는 것은 Android 설정에서 할 수 있습니다. Ygar Studio는 이용자에 대한 이
+    데이터를 수신하지 않으며, AdMob의 집계된 보고서(예: 광고가 표시된 횟수)만 확인합니다.
   s5_links: "자세히 알아보기:"
   link_google_privacy: "Google 개인정보처리방침"
   link_partner_sites: "Google 서비스를 사용하는 앱의 정보를 Google이 사용하는 방법"
@@ -382,11 +396,18 @@ burn_privacy:
   s6_title: "6. 네트워크 접근"
   s6_body: "위의 구매와 광고를 제외하면 게임은 네트워크로 아무것도 전송하지 않습니다. 일부 게임 콘텐츠는 <strong>Google Play Asset Delivery</strong>로 제공됩니다. 앱 자체와 마찬가지로 설치 후 Google Play가 내려받습니다. 게임 플레이 데이터, 분석 데이터, 개인 데이터는 당사로 전송되지 않습니다."
   s7_title: "7. 권한"
-  s7_body: "앱 자체는 하나의 권한을 선언합니다. 게임 내 충돌 시의 햅틱 피드백을 위한 <strong>Vibrate</strong>입니다. Google Play Billing 라이브러리는 Google Play에 접속하는 데 필요한 <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong>, <strong>Network state</strong>를 추가합니다. 광고가 추가되면 AdMob SDK가 <strong>광고 ID</strong> 권한(com.google.android.gms.permission.AD_ID)도 추가합니다. 게임은 위치, 저장소, 카메라, 마이크, 연락처 권한을 요청하지 않습니다."
+  s7_body: >
+    앱 자체는 하나의 권한을 선언합니다. 게임 내 충돌 시의 햅틱 피드백을 위한 <strong>Vibrate</strong>입니다. Google Play Billing
+    라이브러리는 Google Play에 접속하는 데 필요한 <strong>com.android.vending.BILLING</strong>,
+    <strong>Internet</strong>, <strong>Network state</strong>를 추가합니다. AdMob SDK는 <strong>광고
+    ID</strong> 권한(com.google.android.gms.permission.AD_ID)도 추가합니다. 게임은 위치, 저장소, 카메라, 마이크, 연락처 권한을
+    요청하지 않습니다.
   s8_title: "8. 아동의 개인정보"
   s8_body: "Burn!은 만 13세 미만 아동의 개인 데이터를 의도적으로 수집하지 않습니다. 계정, 채팅, 사용자 제작 콘텐츠가 없습니다. 구매는 Google Play와 그 보호자 관리 기능을 통해 이루어지며, 보상형 광고는 플레이어가 시청하기로 선택한 경우에만 표시됩니다."
   s9_title: "9. 제3자 서비스"
-  s9_body: "Google Play Billing(구매), Google Play Asset Delivery(게임 콘텐츠), 그리고 비공개 테스트 종료 후에는 Google AdMob(보상형 광고) — 모두 Google LLC에서 제공합니다. 이 게임에는 분석 SDK, 충돌 보고 서비스, 클라우드 저장이 포함되어 있지 않습니다."
+  s9_body: >
+    Google Play Billing(구매), Google Play Asset Delivery(게임 콘텐츠), 그리고 Google AdMob(보상형 광고) — 모두
+    Google LLC에서 제공합니다. 이 게임에는 분석 SDK, 충돌 보고 서비스, 클라우드 저장이 포함되어 있지 않습니다.
   s10_title: "10. 데이터 삭제 및 변경"
   s10_body: "앱을 삭제하거나 앱 데이터를 지우면 저장 데이터가 삭제됩니다. 당사 측에는 보관된 것이 없으므로 삭제를 요청할 대상도 없습니다. Google이 처리하는 데이터는 Google 자체 관리 도구(위에 링크됨)의 적용을 받습니다. 향후 버전에서 위 내용 중 어느 하나라도 변경되는 경우, 본 방침을 먼저 업데이트하고 그 변경 사항을 앱의 출시 노트에 기재하겠습니다."
   s11_title: "11. 문의"
