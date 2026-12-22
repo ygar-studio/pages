@@ -43,7 +43,7 @@ solitaire:
 burn:
   name: "Burn!"
   package: com.ygar.app.burn
-  published: false
+  published: true
   image: /assets/burn-icon.png
   image_size: 192
   currency: EUR

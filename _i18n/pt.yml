@@ -225,7 +225,6 @@ citytransport:
   shot3_alt: "Roma — um centro denso resolvido com três hubs de integração."
   shot4_alt: "A lista da campanha — sete cidades concluídas, a próxima aberta, as demais ainda bloqueadas."
   shot5_alt: "Pacotes de Mapas — Brasil e Itália gratuitos desde o início, os demais a um toque de serem desbloqueados."
-  store_status: "Em teste fechado — a página no Play será aberta para todos assim que a análise for concluída."
 citytransport_privacy:
   label: "Aviso legal"
   title: "Política de Privacidade"
@@ -409,7 +408,6 @@ burn:
     Você pilota um dragão vermelho a partir do seu covil na Ilha Brasa. Mergulhe para ganhar velocidade, cuspa fogo e golpeie
     com as garras: cada investida queima uma frota, uma cidade ou um exército, e cada vitória aumenta um tesouro
     que nunca diminui.
-  store_status: "Em teste fechado — ainda não está no Google Play para todos; a página será aberta no lançamento."
   kingdoms_label: "Os reinos"
   kingdoms_title: "Quatro reinos cobiçam o seu tesouro"
   kaldor_name: "Kaldor"
@@ -465,7 +463,7 @@ burn:
     Reino Demoníaco, adiciona um novo país, mais fases bônus, dois chefes e
     visuais alternativos para o dragão — comprada uma vez pelo Google Play, sem nada para renovar.
   cost_body2: >
-    Depois do teste fechado, perder uma fase oferecerá um anúncio recompensado opcional para continuar de onde
+    Ao perder uma fase, o jogo oferece um anúncio recompensado opcional para continuar de onde
     você caiu, com um terço da sua vida, até duas vezes por tentativa. Você nunca precisa assistir a um. Sem
     conta, sem login: o seu progresso fica no seu dispositivo.
 

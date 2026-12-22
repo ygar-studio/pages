@@ -184,7 +184,6 @@ citytransport:
   shot3_alt: "Roma — pusat kota yang padat dikerjakan lewat tiga hub transit."
   shot4_alt: "Daftar kampanye — tujuh kota selesai, berikutnya terbuka, sisanya masih terkunci."
   shot5_alt: "Paket Maps — Brasil dan Italia gratis sejak awal, sisanya tinggal satu ketukan lagi untuk dibuka."
-  store_status: "Dalam pengujian tertutup — halaman Play akan dibuka untuk semua orang setelah peninjauan selesai."
 citytransport_privacy:
   label: "Hukum"
   title: "Kebijakan Privasi"
@@ -312,7 +311,6 @@ burn:
   tagline2: "Armada, kota, dan pasukan, satu serbuan demi satu serbuan."
   cta: "Dapatkan di Google Play"
   hero_note: "Anda menerbangkan naga merah dari sarangnya di Pulau Bara. Menukiklah untuk mendapat kecepatan, semburkan api, dan serang dengan cakar: setiap serbuan membakar sebuah armada, kota, atau pasukan, dan setiap kemenangan menambah harta yang tak pernah menyusut."
-  store_status: "Dalam uji tertutup — belum ada di Google Play untuk semua orang; halamannya dibuka saat peluncuran."
   kingdoms_label: "Kerajaan"
   kingdoms_title: "Empat kerajaan mengincar harta Anda"
   kaldor_name: "Kaldor"
@@ -351,7 +349,7 @@ burn:
   cost_label: "Biayanya"
   cost_title: "Gratis untuk terbang, satu ekstensi opsional"
   cost_body1: "Kampanye, level bonus, dan mode khusus gratis. Satu pembelian sekali bayar yang opsional, Kerajaan Iblis, menambahkan negeri baru, lebih banyak level bonus, dua bos, dan skin naga alternatif — dibeli sekali lewat Google Play, tanpa perpanjangan."
-  cost_body2: "Setelah uji tertutup, kehilangan sebuah level akan menawarkan iklan berhadiah opsional untuk melanjutkan di tempat Anda jatuh, dengan sepertiga nyawa, hingga dua kali per percobaan. Anda tidak pernah harus menontonnya. Tanpa akun, tanpa masuk: progres Anda tetap di perangkat Anda."
+  cost_body2: "Kehilangan sebuah level menawarkan iklan berhadiah opsional untuk melanjutkan di tempat Anda jatuh, dengan sepertiga nyawa, hingga dua kali per percobaan. Anda tidak pernah harus menontonnya. Tanpa akun, tanpa masuk: progres Anda tetap di perangkat Anda."
 
 burn_privacy:
   label: "Hukum"

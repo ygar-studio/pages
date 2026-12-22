@@ -184,7 +184,6 @@ citytransport:
   shot3_alt: "Rzym — gęste centrum obsłużone przez trzy węzły przesiadkowe."
   shot4_alt: "Lista kampanii — siedem miast ukończonych, następne otwarte, reszta wciąż zablokowana."
   shot5_alt: "Pakiety Maps — Brazylia i Włochy bezpłatne od początku, reszta o jedno dotknięcie od odblokowania."
-  store_status: "W zamkniętych testach — oferta w Google Play otworzy się dla wszystkich po zakończeniu weryfikacji."
 citytransport_privacy:
   label: "Informacje prawne"
   title: "Polityka prywatności"
@@ -312,7 +311,6 @@ burn:
   tagline2: "Floty, miasta i armie, jeden nalot na raz."
   cta: "Pobierz w Google Play"
   hero_note: "Lecisz czerwonym smokiem ze swojego legowiska na Wyspie Żaru. Nurkuj, by nabrać prędkości, zioń ogniem i uderzaj pazurami: każdy nalot pali flotę, miasto lub armię, a każde zwycięstwo powiększa skarb, który nigdy się nie kurczy."
-  store_status: "W zamkniętych testach — jeszcze nie ma w Google Play dla wszystkich; oferta otworzy się w dniu premiery."
   kingdoms_label: "Królestwa"
   kingdoms_title: "Cztery królestwa pożądają twojego skarbu"
   kaldor_name: "Kaldor"
@@ -351,7 +349,7 @@ burn:
   cost_label: "Ile to kosztuje"
   cost_title: "Latanie za darmo, jedno opcjonalne rozszerzenie"
   cost_body1: "Kampania, poziomy bonusowe i tryby specjalne są bezpłatne. Jeden opcjonalny jednorazowy zakup, Królestwo Demonów, dodaje nowy kraj, więcej poziomów bonusowych, dwóch bossów i alternatywne skórki smoka — kupowany raz w Google Play, bez odnawiania."
-  cost_body2: "Po zamkniętych testach przegranie poziomu zaoferuje opcjonalną reklamę z nagrodą, by kontynuować w miejscu upadku, z jedną trzecią życia, do dwóch razy na podejście. Nigdy nie musisz jej oglądać. Bez konta, bez logowania: twoje postępy zostają na twoim urządzeniu."
+  cost_body2: "Po przegraniu poziomu gra oferuje opcjonalną reklamę z nagrodą, by kontynuować w miejscu upadku, z jedną trzecią życia, do dwóch razy na podejście. Nigdy nie musisz jej oglądać. Bez konta, bez logowania: twoje postępy zostają na twoim urządzeniu."
 
 burn_privacy:
   label: "Informacje prawne"

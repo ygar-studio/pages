@@ -1,0 +1,12 @@
+{% comment %}The studio's other public games, at the foot of a game page (called by the layout). Param: app (the page's own game).{% endcomment %}
+{% assign mg_ids = "burn,citytransport,enko,solitaire,igi" | split: "," %}
+<section class="more-games">
+  <h2>{% t home.games_label %}</h2>
+  <ul>
+    {% for id in mg_ids %}{% if id != include.app and site.listed_games contains id %}
+    {% capture mg_url %}{{ lp }}/{{ id }}/{% endcapture %}
+    {% if id == "burn" %}{% assign mg_icon = "/assets/burn-icon.png" %}{% else %}{% capture mg_icon %}/assets/{{ id }}-icon.svg{% endcapture %}{% endif %}
+    <li><a href="{{ mg_url | relative_url }}"><img src="{{ mg_icon | relative_url }}" alt="" width="64" height="64" loading="lazy" decoding="async"/><span><bdi dir="ltr">{{ site.data.apps[id].name }}</bdi></span></a></li>
+    {% endif %}{% endfor %}
+  </ul>
+</section>

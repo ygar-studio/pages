@@ -225,7 +225,6 @@ citytransport:
   shot3_alt: "Rom — ein dichtes Zentrum, bewältigt über drei Umsteigeknoten."
   shot4_alt: "Die Kampagnenliste — sieben Städte abgeschlossen, die nächste offen, der Rest noch gesperrt."
   shot5_alt: "Karten-Pakete — Brasilien und Italien von Anfang an kostenlos, die übrigen nur einen Fingertipp von der Freischaltung entfernt."
-  store_status: "In der geschlossenen Testphase — der Play-Eintrag wird für alle sichtbar, sobald die Prüfung abgeschlossen ist."
 citytransport_privacy:
   label: "Rechtliches"
   title: "Datenschutzerklärung"
@@ -409,7 +408,6 @@ burn:
     Du fliegst einen roten Drachen von seinem Hort auf der Glutinsel aus. Stürze dich für mehr Tempo hinab, speie Feuer und schlage
     mit deinen Klauen zu: Jeder Raubzug brennt eine Flotte, eine Stadt oder ein Heer nieder, und jeder Sieg lässt einen Schatz anwachsen,
     der nie schrumpft.
-  store_status: "In der geschlossenen Testphase — noch nicht für alle bei Google Play; der Eintrag geht zum Start live."
   kingdoms_label: "Die Königreiche"
   kingdoms_title: "Vier Königreiche begehren deinen Hort"
   kaldor_name: "Kaldor"
@@ -465,7 +463,7 @@ burn:
     Dämonenreich, fügt ein neues Land, weitere Bonus-Level, zwei Bosse und
     alternative Drachen-Skins hinzu — einmal über Google Play gekauft, nichts zu verlängern.
   cost_body2: >
-    Nach der geschlossenen Testphase bietet dir der Verlust eines Levels eine optionale Belohnungswerbung an, um dort weiterzumachen, wo du
+    Verlierst du ein Level, bietet dir das Spiel eine optionale Belohnungswerbung an, um dort weiterzumachen, wo du
     gefallen bist, mit einem Drittel deiner Lebenskraft, bis zu zweimal pro Versuch. Du musst nie eine ansehen. Kein
     Konto, keine Anmeldung: Dein Fortschritt bleibt auf deinem Gerät.
 

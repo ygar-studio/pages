@@ -184,7 +184,6 @@ citytransport:
   shot3_alt: "Rome — siksik na sentro na pinagsilbihan ng tatlong hub ng lipatan."
   shot4_alt: "Ang listahan ng campaign — pitong lungsod ang tapos na, bukas ang susunod, naka-lock pa ang iba."
   shot5_alt: "Mga Maps pack — libre mula pa sa simula ang Brazil at Italy, isang tap na lang ang pag-unlock ng iba."
-  store_status: "Nasa closed testing — magbubukas ang Play listing para sa lahat kapag natapos ang review."
 citytransport_privacy:
   label: "Legal"
   title: "Patakaran sa Privacy"
@@ -312,7 +311,6 @@ burn:
   tagline2: "Mga armada, bayan, at hukbo, isang pagsalakay bawat pagkakataon."
   cta: "Kunin sa Google Play"
   hero_note: "Pinalilipad mo ang pulang dragon mula sa lungga nito sa Isla ng Baga. Sumisid para sa bilis, bumugang ng apoy, at humataw gamit ang mga kuko: bawat pagsalakay ay nagsusunog ng armada, bayan, o hukbo, at bawat panalo ay nagpapalaki sa kayamanang hindi kailanman lumiliit."
-  store_status: "Nasa closed test — wala pa sa Google Play para sa lahat; magbubukas ang listing sa paglulunsad."
   kingdoms_label: "Ang mga kaharian"
   kingdoms_title: "Apat na kaharian ang naghahangad sa iyong kayamanan"
   kaldor_name: "Kaldor"
@@ -351,7 +349,7 @@ burn:
   cost_label: "Magkano ito"
   cost_title: "Libreng lumipad, isang opsyonal na extension"
   cost_body1: "Libre ang campaign, ang mga bonus level, at ang mga espesyal na mode. Ang isang opsyonal na minsanang pagbili, ang Kaharian ng mga Demonyo, ay nagdaragdag ng bagong bansa, mas maraming bonus level, dalawang boss, at mga alternatibong skin ng dragon — binibili nang isang beses sa Google Play, walang kailangang i-renew."
-  cost_body2: "Pagkatapos ng closed test, ang pagkatalo sa isang level ay mag-aalok ng opsyonal na rewarded ad para magpatuloy kung saan ka bumagsak, na may isang katlo ng iyong buhay, hanggang dalawang beses bawat pagsubok. Hindi mo kailanman kailangang manood nito. Walang account, walang sign-in: nananatili sa iyong device ang iyong progreso."
+  cost_body2: "Ang pagkatalo sa isang level ay nag-aalok ng opsyonal na rewarded ad para magpatuloy kung saan ka bumagsak, na may isang katlo ng iyong buhay, hanggang dalawang beses bawat pagsubok. Hindi mo kailanman kailangang manood nito. Walang account, walang sign-in: nananatili sa iyong device ang iyong progreso."
 
 burn_privacy:
   label: "Legal"

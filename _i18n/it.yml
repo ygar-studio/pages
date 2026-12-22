@@ -225,7 +225,6 @@ citytransport:
   shot3_alt: "Roma — un centro denso risolto con tre nodi di interscambio."
   shot4_alt: "L'elenco della campagna — sette città completate, la successiva aperta, le altre ancora bloccate."
   shot5_alt: "Pacchetti Mappe — Brasile e Italia gratuiti fin dall'inizio, gli altri a un tocco dallo sblocco."
-  store_status: "In test chiuso — la scheda su Play si aprirà a tutti una volta superata la revisione."
 citytransport_privacy:
   label: "Note legali"
   title: "Informativa sulla privacy"
@@ -409,7 +408,6 @@ burn:
     Pilota un drago rosso dalla sua tana sull'Isola Brace. Picchia per prendere velocità, soffia fuoco e colpisci
     con gli artigli: ogni incursione brucia una flotta, una città o un esercito, e ogni vittoria accresce un tesoro
     che non diminuisce mai.
-  store_status: "In test chiuso — non ancora su Google Play per tutti; la scheda si aprirà al lancio."
   kingdoms_label: "I regni"
   kingdoms_title: "Quattro regni bramano il tuo tesoro"
   kaldor_name: "Kaldor"
@@ -465,7 +463,7 @@ burn:
     Regno Demoniaco, aggiunge un nuovo paese, altri livelli bonus, due boss e
     skin alternative per il drago — acquistato una volta su Google Play, niente da rinnovare.
   cost_body2: >
-    Dopo il test chiuso, perdere un livello offrirà un video con ricompensa facoltativo per continuare da dove
+    Quando perdi un livello, il gioco offre un video con ricompensa facoltativo per continuare da dove
     sei caduto, con un terzo della tua vita, fino a due volte per tentativo. Non sei mai obbligato a guardarne uno. Nessun
     account, nessun accesso: i tuoi progressi restano sul tuo dispositivo.
 

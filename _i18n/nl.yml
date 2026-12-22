@@ -225,7 +225,6 @@ citytransport:
   shot3_alt: "Rome — een dicht centrum dat via drie overstapknooppunten wordt bediend."
   shot4_alt: "De campagnelijst — zeven steden voltooid, de volgende open, de rest nog vergrendeld."
   shot5_alt: "Kaartenpakketten — Brazilië en Italië vanaf het begin gratis, de rest één tik van ontgrendeling verwijderd."
-  store_status: "In gesloten test — de Play-vermelding gaat voor iedereen open zodra de beoordeling is afgerond."
 citytransport_privacy:
   label: "Juridisch"
   title: "Privacybeleid"
@@ -409,7 +408,6 @@ burn:
     Je bestuurt een rode draak vanuit zijn hol op Gloeieiland. Duik voor snelheid, spuw vuur en sla toe
     met je klauwen: elke rooftocht verbrandt een vloot, een stad of een leger, en elke overwinning laat een schat groeien
     die nooit krimpt.
-  store_status: "In gesloten test — nog niet voor iedereen op Google Play; de vermelding gaat open bij de lancering."
   kingdoms_label: "De koninkrijken"
   kingdoms_title: "Vier koninkrijken azen op je schat"
   kaldor_name: "Kaldor"
@@ -465,7 +463,7 @@ burn:
     aankoop, Demonenrijk, voegt een nieuw land, meer bonuslevels, twee eindbazen en
     alternatieve drakenskins toe — eenmaal gekocht via Google Play, niets te verlengen.
   cost_body2: >
-    Na de gesloten test biedt het verliezen van een level een optionele beloningsadvertentie aan om verder te gaan waar je
+    Als je een level verliest, biedt het spel een optionele beloningsadvertentie aan om verder te gaan waar je
     viel, met een derde van je leven, tot twee keer per poging. Je hoeft er nooit een te bekijken. Geen
     account, geen aanmelding: je voortgang blijft op je apparaat.
 

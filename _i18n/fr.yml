@@ -233,7 +233,6 @@ citytransport:
   shot3_alt: "Rome — un centre dense traité par trois pôles de correspondance."
   shot4_alt: "La liste de campagne — sept villes terminées, la suivante ouverte, les autres encore verrouillées."
   shot5_alt: "Les packs Maps — le Brésil et l'Italie gratuits d'emblée, les autres à un geste du déblocage."
-  store_status: "En test fermé — la fiche Play s'ouvrira à tous une fois la revue passée."
 citytransport_privacy:
   label: "Mentions légales"
   title: "Politique de confidentialité"
@@ -422,7 +421,6 @@ burn:
     Vous pilotez un dragon rouge depuis son antre sur l'Île-Brasier. Piquez pour prendre de la
     vitesse, crachez le feu et frappez des griffes : chaque raid brûle une flotte, une ville ou une
     armée, et chaque victoire grossit un trésor qui ne diminue jamais.
-  store_status: "En test fermé — pas encore sur Google Play pour tous ; la fiche s'ouvrira à la sortie."
   kingdoms_label: "Les royaumes"
   kingdoms_title: "Quatre royaumes convoitent votre trésor"
   kaldor_name: "Kaldor"
@@ -478,7 +476,7 @@ burn:
     unique, Le Royaume des démons, ajoute un nouveau pays, d'autres niveaux bonus, deux boss et
     d'autres apparences de dragon — acheté une fois via Google Play, rien à renouveler.
   cost_body2: >
-    Après le test fermé, perdre un niveau proposera une publicité récompensée facultative pour
+    Quand vous perdez un niveau, le jeu propose une publicité récompensée facultative pour
     reprendre là où vous êtes tombé, avec un tiers de votre vie, jusqu'à deux fois par tentative.
     Vous n'êtes jamais obligé d'en regarder. Pas de compte, pas de connexion : votre progression
     reste sur votre appareil.

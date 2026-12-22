@@ -20,14 +20,14 @@ p, li { text-wrap: pretty; overflow-wrap: break-word; }
 
 #lang-switch summary { list-style: none; transition: border-color .15s ease, background-color .15s ease; }
 #lang-switch summary::-webkit-details-marker { display: none; }
-#lang-switch summary:hover, #lang-switch[open] summary { border-color: #D4A947; background: rgba(212,169,71,.08); }
+#lang-switch summary:hover, #lang-switch[open] summary { border-color: #FDC130; background: rgba(253,193,48,.08); }
 #lang-switch .chev { transition: transform .2s ease; }
 #lang-switch[open] .chev { transform: rotate(180deg); }
 #lang-switch[open] > ul { animation: studio-pop .16s ease-out; }
 #lang-switch > ul { scrollbar-width: thin; scrollbar-color: #3D2A5A transparent; }
 #lang-switch a { transition: color .12s ease, background-color .12s ease; }
-#lang-switch a[aria-current] { color: #E6CB85; background: rgba(212,169,71,.10); box-shadow: inset 2px 0 0 #D4A947; }
-[dir="rtl"] #lang-switch a[aria-current] { box-shadow: inset -2px 0 0 #D4A947; }
+#lang-switch a[aria-current] { color: #E6CB85; background: rgba(253,193,48,.10); box-shadow: inset 2px 0 0 #FDC130; }
+[dir="rtl"] #lang-switch a[aria-current] { box-shadow: inset -2px 0 0 #FDC130; }
 #lang-switch a:focus-visible { outline-offset: -2px; }
 @keyframes studio-pop { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
 
@@ -44,15 +44,67 @@ p, li { text-wrap: pretty; overflow-wrap: break-word; }
 .shots > img { flex: none; height: clamp(360px, 62vh, 480px); width: auto; max-width: none; scroll-snap-align: start; }
 .shots:focus-visible { outline-offset: 6px; }
 
-/* ---- Home: game cards and the Beta badge ---- */
-.game-card { transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease, background-color .2s ease; }
-.game-card:hover, .game-card:focus-visible { border-color: #C9A24B; transform: translateY(-2px);
-                                             box-shadow: 0 10px 28px rgba(0,0,0,.35); background-color: #101738; }
-.game-card:active { transform: none; }
-.game-card .cta { color: #D4A947; transition: color .15s ease; }
-.game-card:hover .cta, .game-card:focus-visible .cta { color: #fff; }
-.gold-eyebrow { color: #D4A947; }
-.beta-badge { border: 1px solid rgba(212,169,71,.5); color: #D4A947; }
+/* ---- Key art: a game's visual on its own ground (_includes/game_art.html) ---- */
+.game-art { position: absolute; inset: 0; overflow: hidden; background: #0D1330; }
+.game-art-citytransport { background: linear-gradient(120deg, #24505c 0%, #3f7f86 55%, #a9cfc6 100%); }
+.game-art-solitaire { background: radial-gradient(90% 120% at 72% 45%, #1f6b50 0%, #0d3528 60%, #071f18 100%); }
+.game-art-enko { background: radial-gradient(70% 90% at 74% 45%, #4b2a86 0%, #1a1440 48%, #070d22 100%); }
+.art-full { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.art-phone, .art-icon { position: absolute; height: auto; }
+.art-phone { width: clamp(150px, 21vw, 340px); border-radius: clamp(14px, 1.8vw, 28px); border: 5px solid #0b1020;
+             box-shadow: 0 30px 60px rgba(0,0,0,.45); }
+.art-phone-a { right: 20%; top: 13%; transform: rotate(-6deg); }
+.art-phone-b { right: 4%; top: 20%; transform: rotate(7deg); }
+.art-icon { width: clamp(190px, 30vw, 460px); right: 12%; top: 50%; transform: translateY(-54%); border-radius: 22%;
+            box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+[dir="rtl"] .showcase .game-art:not(.game-art-burn) { transform: scaleX(-1); } /* art opposite the text… */
+[dir="rtl"] .showcase .art-phone, [dir="rtl"] .showcase .art-icon { scale: -1 1; } /* …but never mirrored itself */
+.page-banner { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 1024 / 500; margin-bottom: 2rem;
+               border-radius: 16px; overflow: hidden; box-shadow: 0 14px 36px rgba(0,0,0,.35); }
+.page-banner .art-phone { width: 27%; }
+.page-banner .art-phone-a { right: 51%; top: 9%; }
+.page-banner .art-phone-b { right: 22%; top: 15%; }
+
+/* ---- Home: one game on the whole first screen, the others in the tab row ---- */
+.showcase { position: relative; min-height: max(600px, 100vh); min-height: max(600px, 100svh); overflow: hidden; background: #050D1F; --focus: #fff; }
+.slide { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity .45s ease, visibility 0s .45s; }
+.slide.is-on { opacity: 1; visibility: visible; transition: opacity .45s ease; }
+.slide::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+                background: linear-gradient(0deg, rgba(5,13,31,.94) 0%, rgba(5,13,31,.62) 34%, rgba(5,13,31,0) 66%); }
+.slide-text { position: absolute; z-index: 1; inset-inline: 0; bottom: 9.5rem; max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; color: #fff; }
+.slide-text h2 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.05; margin-bottom: .5rem; }
+.slide-text p { max-width: 34rem; font-size: clamp(1rem, 1.5vw, 1.2rem); line-height: 1.55; color: rgba(255,255,255,.9); margin: .5rem 0 1.25rem; }
+.slide-cta { background: #FDC130; color: #0D1330; font-weight: 700; padding: .7rem 1.6rem; border-radius: 10px; }
+.slide-cta:hover { background: #ffd467; }
+.tabs-row { position: absolute; z-index: 2; inset-inline: 0; bottom: 1.5rem; }
+.showcase:not(.js) .tabs-row { display: none; }
+.tabs { display: flex; gap: .75rem; max-width: 72rem; margin: 0 auto; padding: .5rem 1.5rem; overflow-x: auto; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs button { flex: 1 0 auto; display: flex; align-items: center; gap: .75rem; min-height: 64px; padding: .5rem 1rem .5rem .5rem; text-align: start;
+               color: #fff; background: rgba(13,19,48,.78); border: 2px solid rgba(255,255,255,.16); border-radius: 14px; transition: border-color .15s ease, background-color .15s ease; }
+.tabs button:hover { border-color: rgba(255,255,255,.5); }
+.tabs button[aria-pressed="true"] { border-color: #FDC130; background: #0D1330; }
+.tabs img { width: 48px; height: 48px; border-radius: 11px; }
+.tabs span { font-size: .95rem; font-weight: 600; white-space: nowrap; }
+.studio-band { display: flex; flex-direction: column; align-items: center; gap: 1.25rem; padding: 4.5rem 1.5rem; text-align: center; color: #c3c8d6; font-size: 1.15rem; }
+.studio-band-logo { width: min(22rem, 78vw); height: auto; }
+@media (max-width: 640px) {
+  .slide-text { bottom: 9rem; }
+  .art-full { object-position: 62% 30%; }
+  .art-phone { width: 44vw; } .art-phone-a { right: 44%; top: 12%; } .art-phone-b { right: 5%; top: 17%; }
+  .art-icon { width: 62vw; right: 19%; top: 33%; transform: translateY(-50%); }
+  .tabs button { flex-direction: column; gap: .3rem; min-width: 84px; padding: .5rem; text-align: center; }
+  .tabs span { font-size: .72rem; }
+}
+
+/* ---- Game pages: the studio's other games, above the footer ---- */
+.more-games { background: #050D1F; border-top: 1px solid #2D1A4A; padding: 3rem 1.5rem; --focus: #FDC130; }
+.more-games h2 { text-align: center; font-size: 1.15rem; font-weight: 700; margin-bottom: 1.5rem; }
+.more-games ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; }
+.more-games a { display: flex; flex-direction: column; align-items: center; gap: .6rem; width: 7rem; text-align: center; text-decoration: none; color: #d5d9e4; font-size: .9rem; }
+.more-games img { width: 72px; height: 72px; border-radius: 17px; transition: transform .15s ease; }
+.more-games a:hover { color: #fff; } .more-games a:hover img { transform: translateY(-3px); }
+.beta-badge { border: 1px solid rgba(253,193,48,.5); color: #FDC130; }
 
 /* ---- Privacy policies: long-form reading rhythm (colours come from the page) ---- */
 .policy h1 { font-size: clamp(1.625rem, 6vw, 1.875rem); line-height: 1.25; }

@@ -43,13 +43,13 @@ description_key: burn.meta_description
 
   <!-- HERO -->
   <section class="max-w-4xl mx-auto px-6 pt-10 sm:pt-16 pb-12 sm:pb-14">
+    <img class="page-banner" src="{{ '/assets/art/burn-banner.webp' | relative_url }}" alt="" width="1024" height="500" decoding="async"/>
     <div class="flex flex-col sm:flex-row sm:items-center gap-8">
       <img src="{{ '/assets/burn-icon.png' | relative_url }}" alt="Burn!" width="192" height="192"
            class="w-24 h-24 rounded-3xl flex-shrink-0" style="box-shadow:0 8px 24px rgba(0,0,0,.5)"/>
       <div>
         <div class="flex items-center gap-3 mb-3">
           <p class="brn-eyebrow text-[11px] uppercase">{% t burn.label %}</p>
-          <span class="brn-chip px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase">{% t global.beta %}</span>
         </div>
         <h1 class="brn-title text-3xl sm:text-4xl bone leading-tight mb-2">{% t burn.tagline1 %}</h1>
         <p class="brn-title text-lg sm:text-xl muted">{% t burn.tagline2 %}</p>
@@ -73,9 +73,6 @@ description_key: burn.meta_description
       </a>
     </div>
 
-    {% comment %}Pre-launch (closed test): the Play URL 404s for the public today, so the page
-       says so instead of sending visitors to a Google error page.{% endcomment %}
-    <p class="text-xs muted mt-4">{% t burn.store_status %}</p>
   </section>
 
   <!-- TRAILER -->

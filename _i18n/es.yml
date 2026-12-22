@@ -225,7 +225,6 @@ citytransport:
   shot3_alt: "Roma — un centro denso resuelto con tres nodos de transbordo."
   shot4_alt: "La lista de campaña — siete ciudades terminadas, la siguiente abierta y el resto aún bloqueadas."
   shot5_alt: "Packs de Mapas — Brasil e Italia gratis desde el principio, el resto a un toque de desbloquearse."
-  store_status: "En pruebas cerradas — la ficha de Play se abrirá para todos cuando se complete la revisión."
 citytransport_privacy:
   label: "Aviso legal"
   title: "Política de privacidad"
@@ -409,7 +408,6 @@ burn:
     Pilotas un dragón rojo desde su guarida en la Isla Ascua. Lánzate en picada para ganar velocidad, escupe fuego y ataca
     con tus garras: cada incursión quema una flota, una ciudad o un ejército, y cada victoria engrosa un tesoro
     que nunca disminuye.
-  store_status: "En prueba cerrada — aún no está en Google Play para todos; la ficha se abrirá en el lanzamiento."
   kingdoms_label: "Los reinos"
   kingdoms_title: "Cuatro reinos codician tu tesoro"
   kaldor_name: "Kaldor"
@@ -465,7 +463,7 @@ burn:
     Reino Demoníaco, añade un nuevo país, más niveles extra, dos jefes y
     aspectos alternativos de dragón — se compra una vez en Google Play, sin nada que renovar.
   cost_body2: >
-    Tras la prueba cerrada, al perder un nivel se te ofrecerá un anuncio con recompensa opcional para continuar donde
+    Al perder un nivel se te ofrece un anuncio con recompensa opcional para continuar donde
     caíste, con un tercio de tu vida, hasta dos veces por intento. Nunca tienes que ver uno. Sin
     cuenta, sin inicio de sesión: tu progreso se queda en tu dispositivo.
 

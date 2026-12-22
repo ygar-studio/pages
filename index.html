@@ -5,309 +5,82 @@ description_key: home.meta_description
 sitemap:
   priority: 1.0
 ---
-{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign enko_url = lp | append: "/enko/" %}{% assign igi_url = lp | append: "/igi/" %}{% assign citytransport_url = lp | append: "/citytransport/" %}{% assign solitaire_url = lp | append: "/solitaire/" %}{% assign burn_url = lp | append: "/burn/" %}{% assign basketball_url = lp | append: "/basketball/" %}{% assign titan_url = lp | append: "/titan/" %}
+{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}
+{% comment %}
+  "Vitrine" (owner 2026-12-22): one game fills the first screen, the others are one click away. Burn! leads.
+  Igi is NOT offered on this page (owner 2026-12-22); its own page and the other pages' footer keep it.
+  Basketball and Titan Defense join when public: add a slide and a tab, and their art in _includes/game_art.html.
+  The first slide shows without JavaScript. Styles: "Home" in assets/studio.css.
+{% endcomment %}
 
-<style>
-  @keyframes ygar-twinkle { 0%,100% { opacity:.15; } 50% { opacity:.9; } }
-  @keyframes ygar-drift   { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-8px); } }
-
-  .ygar-hero { --mx:50%; --my:50%; }
-  .ygar-cursor-glow {
-    position:absolute; top:0; left:0; width:100%; height:100%;
-    pointer-events:none; z-index:0;
-    background:
-      radial-gradient(circle 420px at var(--mx) var(--my), rgba(212,169,71,0.18) 0%, rgba(212,169,71,0.06) 40%, transparent 70%),
-      radial-gradient(circle 140px at var(--mx) var(--my), rgba(255,238,180,0.14) 0%, transparent 60%);
-    mix-blend-mode: screen;
-  }
-
-  .ygar-star { position:absolute; width:2px; height:2px; background:#D4A947; border-radius:50%; box-shadow:0 0 4px #D4A947; animation: ygar-twinkle 4s ease-in-out infinite; }
-  .ygar-glyph { position:absolute; color:rgba(212,169,71,0.25); font-family:'Noto Sans','Segoe UI Historic',sans-serif; animation: ygar-drift 8s ease-in-out infinite; pointer-events:none; user-select:none; }
-
-  .ygar-firefly {
-    position:absolute; border-radius:50%; pointer-events:none; z-index:1;
-    will-change: transform, opacity;
-  }
-</style>
-
-<!-- HERO -->
 <h1 class="sr-only">{{ site.title }}</h1>
-<header id="ygar-hero" class="ygar-hero relative flex flex-col items-center justify-center min-h-screen px-6 pt-16 overflow-hidden"
-        style="background: linear-gradient(180deg,#050D1F 0%,#0A1128 60%,#1A0D2E 100%)">
-
-  <div class="ygar-cursor-glow"></div>
-  <div class="ygar-cursor-dot"></div>
-
-  <div class="absolute top-20 left-6 w-20 h-20 border-t border-l border-muted/20 pointer-events-none"></div>
-  <div class="absolute bottom-8 right-6 w-20 h-20 border-b border-r border-muted/20 pointer-events-none"></div>
-
-  <div class="ygar-star" style="top:18%;left:12%;animation-delay:0s"></div>
-  <div class="ygar-star" style="top:26%;left:82%;animation-delay:0.8s"></div>
-  <div class="ygar-star" style="top:72%;left:8%;animation-delay:1.6s"></div>
-  <div class="ygar-star" style="top:80%;left:88%;animation-delay:2.4s"></div>
-  <div class="ygar-star" style="top:14%;left:54%;animation-delay:3.2s"></div>
-  <div class="ygar-star" style="top:88%;left:46%;animation-delay:0.4s"></div>
-  <div class="ygar-star" style="top:38%;left:6%;animation-delay:1.2s"></div>
-  <div class="ygar-star" style="top:58%;left:94%;animation-delay:2s"></div>
-
-  <div class="ygar-glyph text-2xl" style="top:22%;left:18%;animation-delay:0s">𒀭</div>
-  <div class="ygar-glyph text-xl" style="top:68%;left:84%;animation-delay:2s">𒆠</div>
-  <div class="ygar-glyph text-xl" style="top:78%;left:14%;animation-delay:4s">𒉌</div>
-  <div class="ygar-glyph text-2xl" style="top:28%;left:78%;animation-delay:6s">𒈨</div>
-
-  <div class="relative z-10 flex items-center justify-center gap-5 sm:gap-8 lg:gap-12 mb-8">
-    <img src="{{ '/assets/logo.svg' | relative_url }}" alt="Ygar Studio" width="80" height="90" class="h-24 sm:h-36 lg:h-48 w-auto flex-shrink-0"/>
-    <div class="text-left keep-font" dir="ltr">
-      <div class="font-script text-[3.75rem] sm:text-[6rem] lg:text-[8.25rem] leading-none" style="font-family:'Macondo Swash Caps',cursive;color:#D4A947;text-shadow:3px 3px 0 rgba(255,255,255,0.3)">Ygar</div>
-      <div class="font-serif text-sm sm:text-xl lg:text-[1.7rem] tracking-[0.4em] uppercase text-white mt-2 sm:mt-3 lg:mt-4">Studio</div>
-      <div class="text-muted/40 text-lg sm:text-xl lg:text-2xl tracking-widest mt-1 sm:mt-2" aria-hidden="true" style="font-family:'Noto Sans','Segoe UI Historic',sans-serif">𒅗 𒃻</div>
+<section id="showcase" class="showcase" aria-label="{% t home.games_label %}">
+  {% if site.listed_games contains "burn" %}{% capture url %}{{ lp }}/burn/{% endcapture %}
+  <article id="slide-burn" class="slide slide-burn is-on">
+    {% include game_art.html id="burn" eager=true %}
+    <div class="slide-text">
+      <h2 class="font-display"><bdi dir="ltr">Burn!</bdi></h2>
+      <p>{% t home.burn_short %}</p>
+      <a class="btn slide-cta" href="{{ url | relative_url }}">{% t home.burn_cta %}</a>
     </div>
-  </div>
+  </article>
+  {% endif %}
+  {% if site.listed_games contains "citytransport" %}{% capture url %}{{ lp }}/citytransport/{% endcapture %}
+  <article id="slide-citytransport" class="slide slide-citytransport">
+    {% include game_art.html id="citytransport" %}
+    <div class="slide-text">
+      <h2 class="font-display">City Transport</h2>
+      <p>{% t home.citytransport_short %}</p>
+      <a class="btn slide-cta" href="{{ url | relative_url }}">{% t home.citytransport_cta %}</a>
+    </div>
+  </article>
+  {% endif %}
+  {% if site.listed_games contains "enko" %}{% capture url %}{{ lp }}/enko/{% endcapture %}
+  <article id="slide-enko" class="slide slide-enko">
+    {% include game_art.html id="enko" %}
+    <div class="slide-text">
+      <h2 class="font-display">Enko Clues</h2>
+      <p>{% t home.enko_short %}</p>
+      <a class="btn slide-cta" href="{{ url | relative_url }}">{% t home.enko_cta %}</a>
+    </div>
+  </article>
+  {% endif %}
+  {% if site.listed_games contains "solitaire" %}{% capture url %}{{ lp }}/solitaire/{% endcapture %}
+  <article id="slide-solitaire" class="slide slide-solitaire">
+    {% include game_art.html id="solitaire" %}
+    <div class="slide-text">
+      <h2 class="font-display">Ygar Solitaire</h2>
+      <span class="beta-badge px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase font-sans">{% t global.beta %}</span>
+      <p>{% t home.solitaire_short %}</p>
+      <a class="btn slide-cta" href="{{ url | relative_url }}">{% t home.solitaire_cta %}</a>
+    </div>
+  </article>
+  {% endif %}
+  <div class="tabs-row"><div class="tabs">
+    {% if site.listed_games contains "burn" %}<button type="button" data-slide="slide-burn" aria-controls="slide-burn" aria-pressed="true"><img src="{{ '/assets/burn-icon.png' | relative_url }}" alt="" width="64" height="64"/><span><bdi dir="ltr">Burn!</bdi></span></button>{% endif %}
+    {% if site.listed_games contains "citytransport" %}<button type="button" data-slide="slide-citytransport" aria-controls="slide-citytransport" aria-pressed="false"><img src="{{ '/assets/citytransport-icon.svg' | relative_url }}" alt="" width="64" height="64"/><span>City Transport</span></button>{% endif %}
+    {% if site.listed_games contains "enko" %}<button type="button" data-slide="slide-enko" aria-controls="slide-enko" aria-pressed="false"><img src="{{ '/assets/enko-icon.svg' | relative_url }}" alt="" width="64" height="64"/><span>Enko Clues</span></button>{% endif %}
+    {% if site.listed_games contains "solitaire" %}<button type="button" data-slide="slide-solitaire" aria-controls="slide-solitaire" aria-pressed="false"><img src="{{ '/assets/solitaire-icon.svg' | relative_url }}" alt="" width="64" height="64"/><span>Ygar Solitaire</span></button>{% endif %}
+  </div></div>
+</section>
 
-  <div class="relative z-10 w-24 border-t border-muted/30 mb-8"></div>
-
-  <p class="relative z-10 font-serif italic text-muted text-lg tracking-wide text-center max-w-md">{% t home.tagline %}</p>
-
-</header>
+<section class="studio-band">
+  <img src="{{ '/assets/logo.svg' | relative_url }}" alt="Ygar Studio" class="studio-band-logo" loading="lazy"/>
+  <p class="font-serif italic">{% t home.tagline %}</p>
+</section>
 
 <script>
   (function () {
-    var hero = document.getElementById('ygar-hero');
-    if (!hero) return;
-    // Ambient motion only: none of it when the visitor asks for reduced motion.
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    // Idle while the hero is scrolled away or the tab is hidden.
-    function idle() { return document.hidden || window.scrollY > hero.offsetHeight; }
-
-    // --- Slow-following glow ---
-    var targetX = 50, targetY = 50, curX = 50, curY = 50;
-    function animateGlow() {
-      if (idle()) { requestAnimationFrame(animateGlow); return; }
-      curX += (targetX - curX) * 0.008;
-      curY += (targetY - curY) * 0.008;
-      hero.style.setProperty('--mx', curX + 'px');
-      hero.style.setProperty('--my', curY + 'px');
-      requestAnimationFrame(animateGlow);
+    var root = document.getElementById('showcase');
+    var tabs = Array.prototype.slice.call(root.querySelectorAll('[data-slide]'));
+    function show(tab) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-pressed', on ? 'true' : 'false');
+        document.getElementById(t.dataset.slide).classList.toggle('is-on', on);
+      });
     }
-    animateGlow();
-    hero.addEventListener('mousemove', function (e) {
-      var r = hero.getBoundingClientRect();
-      targetX = e.clientX - r.left;
-      targetY = e.clientY - r.top;
-      mouseX = targetX; mouseY = targetY;
-    });
-    hero.addEventListener('mouseenter', function () { hero.classList.add('is-hover'); });
-    hero.addEventListener('mouseleave', function () { hero.classList.remove('is-hover'); });
-
-    // --- Fireflies ---
-    var mouseX = -9999, mouseY = -9999;
-    var COLORS = [
-      'rgba(212,169,71,',   // gold
-      'rgba(255,210,100,',  // warm yellow
-      'rgba(180,230,180,',  // pale green
-      'rgba(140,220,255,',  // icy blue
-      'rgba(255,160,120,',  // ember orange
-      'rgba(200,160,255,',  // lavender
-      'rgba(255,255,200,',  // white-yellow
-    ];
-    var COUNT = 22;
-    var flies = [];
-
-    function rand(a, b) { return a + Math.random() * (b - a); }
-    function randInt(a, b) { return Math.floor(rand(a, b + 1)); }
-
-    function createFly() {
-      var el = document.createElement('div');
-      el.className = 'ygar-firefly';
-      var size = rand(3, 7);
-      var color = COLORS[randInt(0, COLORS.length - 1)];
-      el.style.cssText = 'width:' + size + 'px;height:' + size + 'px;';
-      hero.appendChild(el);
-
-      var hw = hero.offsetWidth, hh = hero.offsetHeight;
-      var x = rand(0.05, 0.95) * hw;
-      var y = rand(0.05, 0.95) * hh;
-
-      // Each fly has its own set of waypoints it drifts between
-      var waypoints = [];
-      var numWP = randInt(4, 8);
-      for (var i = 0; i < numWP; i++) {
-        waypoints.push({ x: rand(0.03, 0.97) * hw, y: rand(0.03, 0.97) * hh });
-      }
-      var wpIdx = 0;
-
-      var speed = rand(0.12, 0.45);    // much slower
-      var baseOpacity = rand(0.55, 1.0);
-      var blinkPhase = rand(0, Math.PI * 2);
-      var blinkSpeed = rand(0.008, 0.025);  // slower blink = longer apparent life
-      var glowSize = size * rand(3, 7);
-      var mousePull = rand(0.0005, 0.003); // attraction strength toward mouse
-
-      flies.push({ el, x, y, waypoints, wpIdx, speed, baseOpacity, blinkPhase, blinkSpeed, color, size, glowSize, mousePull });
-    }
-
-    for (var i = 0; i < COUNT; i++) createFly();
-
-    function tickFlies() {
-      if (idle()) { requestAnimationFrame(tickFlies); return; }
-      var hw = hero.offsetWidth, hh = hero.offsetHeight;
-      for (var i = 0; i < flies.length; i++) {
-        var f = flies[i];
-        var wp = f.waypoints[f.wpIdx];
-
-        // Blend waypoint direction with mouse attraction
-        var wdx = wp.x - f.x, wdy = wp.y - f.y;
-        var wdist = Math.sqrt(wdx * wdx + wdy * wdy);
-        var mdx = mouseX - f.x, mdy = mouseY - f.y;
-        var mdist = Math.sqrt(mdx * mdx + mdy * mdy);
-        var pull = (mdist < 300 && mouseX > 0) ? f.mousePull * (1 - mdist / 300) * 80 : 0;
-        var nx = (wdist > 0 ? wdx / wdist : 0) + (mdist > 0 ? (mdx / mdist) * pull : 0);
-        var ny = (wdist > 0 ? wdy / wdist : 0) + (mdist > 0 ? (mdy / mdist) * pull : 0);
-        var nl = Math.sqrt(nx * nx + ny * ny) || 1;
-
-        if (wdist < f.speed + 1) {
-          f.wpIdx = (f.wpIdx + 1) % f.waypoints.length;
-          if (Math.random() < 0.15) {
-            f.waypoints[f.wpIdx] = { x: rand(0.03, 0.97) * hw, y: rand(0.03, 0.97) * hh };
-          }
-        } else {
-          f.x += (nx / nl) * f.speed;
-          f.y += (ny / nl) * f.speed;
-        }
-        f.blinkPhase += f.blinkSpeed;
-        var opacity = f.baseOpacity * (0.5 + 0.5 * Math.sin(f.blinkPhase));
-        f.el.style.transform = 'translate(' + (f.x - f.size / 2) + 'px,' + (f.y - f.size / 2) + 'px)';
-        f.el.style.opacity = opacity;
-        f.el.style.background = f.color + opacity + ')';
-        f.el.style.boxShadow = '0 0 ' + f.glowSize + 'px ' + (f.glowSize / 2) + 'px ' + f.color + (opacity * 0.7) + ')';
-      }
-      requestAnimationFrame(tickFlies);
-    }
-    tickFlies();
+    tabs.forEach(function (t) { t.addEventListener('click', function () { show(t); }); });
+    root.classList.add('js');
   })();
 </script>
-
-<!-- APPS -->
-<section class="max-w-4xl mx-auto px-6 py-16 sm:py-20 border-t border-border">
-
-  <p class="gold-eyebrow text-[11px] tracking-[0.22em] uppercase mb-3">{% t home.games_label %}</p>
-  <h2 class="font-display text-2xl sm:text-3xl tracking-wide mb-8 sm:mb-10">{% t home.games_title %}</h2>
-
-  <div class="grid gap-4 sm:gap-5 sm:grid-cols-2">
-
-    {% if site.listed_games contains "enko" %}
-    <a href="{{ enko_url | relative_url }}"
-       class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/enko-icon.svg' | relative_url }}" alt="Enko Clues" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0" loading="lazy" decoding="async" />
-      <div class="flex-1 min-w-0">
-        <h3 class="font-display text-xl tracking-wide text-white mb-1">Enko Clues</h3>
-        <p class="font-serif text-sm text-muted leading-relaxed">{% t home.enko_short %}</p>
-        <div class="cta mt-3 text-xs tracking-widest uppercase">
-          {% t home.enko_cta %}
-        </div>
-      </div>
-    </a>
-    {% endif %}
-
-    {% if site.listed_games contains "igi" %}
-    <a href="{{ igi_url | relative_url }}"
-       class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/igi-icon.svg' | relative_url }}" alt="Igi" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0" loading="lazy" decoding="async" />
-      <div class="flex-1 min-w-0">
-        <h3 class="font-display text-xl tracking-wide text-white mb-1">Igi</h3>
-        <p class="font-serif text-sm text-muted leading-relaxed">{% t home.igi_short %}</p>
-        <div class="cta mt-3 text-xs tracking-widest uppercase">
-          {% t home.igi_cta %}
-        </div>
-      </div>
-    </a>
-    {% endif %}
-
-    {% if site.listed_games contains "citytransport" %}
-    <a href="{{ citytransport_url | relative_url }}"
-       class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/citytransport-icon.svg' | relative_url }}" alt="City Transport" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0" loading="lazy" decoding="async" />
-      <div class="flex-1 min-w-0">
-        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mb-1">
-          <h3 class="font-display text-xl tracking-wide text-white">City Transport</h3>
-          <span class="beta-badge px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase font-sans flex-shrink-0">{% t global.beta %}</span>
-        </div>
-        <p class="font-serif text-sm text-muted leading-relaxed">{% t home.citytransport_short %}</p>
-        <div class="cta mt-3 text-xs tracking-widest uppercase">
-          {% t home.citytransport_cta %}
-        </div>
-      </div>
-    </a>
-    {% endif %}
-
-    {% if site.listed_games contains "solitaire" %}
-    <a href="{{ solitaire_url | relative_url }}"
-       class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/solitaire-icon.svg' | relative_url }}" alt="Ygar Solitaire" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0" loading="lazy" decoding="async" />
-      <div class="flex-1 min-w-0">
-        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mb-1">
-          <h3 class="font-display text-xl tracking-wide text-white">Ygar Solitaire</h3>
-          <span class="beta-badge px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase font-sans flex-shrink-0">{% t global.beta %}</span>
-        </div>
-        <p class="font-serif text-sm text-muted leading-relaxed">{% t home.solitaire_short %}</p>
-        <div class="cta mt-3 text-xs tracking-widest uppercase">
-          {% t home.solitaire_cta %}
-        </div>
-      </div>
-    </a>
-    {% endif %}
-
-    {% if site.listed_games contains "burn" %}
-    <a href="{{ burn_url | relative_url }}"
-       class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/burn-icon.png' | relative_url }}" alt="Burn!" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0" loading="lazy" decoding="async" />
-      <div class="flex-1 min-w-0">
-        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mb-1">
-          <h3 class="font-display text-xl tracking-wide text-white">Burn!</h3>
-          <span class="beta-badge px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase font-sans flex-shrink-0">{% t global.beta %}</span>
-        </div>
-        <p class="font-serif text-sm text-muted leading-relaxed">{% t home.burn_short %}</p>
-        <div class="cta mt-3 text-xs tracking-widest uppercase">
-          {% t home.burn_cta %}
-        </div>
-      </div>
-    </a>
-    {% endif %}
-
-    {% if site.listed_games contains "basketball" %}
-    <a href="{{ basketball_url | relative_url }}"
-       class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/basketball-icon.png' | relative_url }}" alt="Basketball" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0" loading="lazy" decoding="async" />
-      <div class="flex-1 min-w-0">
-        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mb-1">
-          <h3 class="font-display text-xl tracking-wide text-white">Basketball</h3>
-          <span class="beta-badge px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase font-sans flex-shrink-0">{% t global.beta %}</span>
-        </div>
-        <p class="font-serif text-sm text-muted leading-relaxed">{% t home.basketball_short %}</p>
-        <div class="cta mt-3 text-xs tracking-widest uppercase">
-          {% t home.basketball_cta %}
-        </div>
-      </div>
-    </a>
-    {% endif %}
-
-    {% if site.listed_games contains "titan" %}
-    <a href="{{ titan_url | relative_url }}"
-       class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/titan-icon.png' | relative_url }}" alt="Titan Defense" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0" loading="lazy" decoding="async" />
-      <div class="flex-1 min-w-0">
-        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mb-1">
-          <h3 class="font-display text-xl tracking-wide text-white">Titan Defense</h3>
-          <span class="beta-badge px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase font-sans flex-shrink-0">{% t global.beta %}</span>
-        </div>
-        <p class="font-serif text-sm text-muted leading-relaxed">{% t home.titan_short %}</p>
-        <div class="cta mt-3 text-xs tracking-widest uppercase">
-          {% t home.titan_cta %}
-        </div>
-      </div>
-    </a>
-    {% endif %}
-
-  </div>
-
-</section>

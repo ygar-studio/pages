@@ -5,8 +5,8 @@ Static GitHub Pages site for **Ygar Studio**, an independent Android game studio
 ## Conventions
 
 - Each app gets its own subfolder (`enko/`, `igi/`, future apps follow the same pattern). Every app has `index.html` + `privacy-policy.html`, an `<app>:` i18n namespace (+ a `<app>_privacy:` one), an icon SVG in `assets/`, a screenshot carousel fed from
-  `assets/<app>/screenshots/`, a card in the home "Our Games" grid, and a link in the shared
-  footer (`_layouts/default.html`). Card and link are both gated by `listed_games` in `_config.yml`.
+  `assets/<app>/screenshots/`, a slide and a tab on the home showcase, and a link in the shared
+  footer (`_layouts/default.html`). Slide, tab and link are gated by `listed_games` in `_config.yml`.
 - **Only public games are linked** (owner ruling 2026-12-04): a game in closed test or not yet
   public gets NO link from the site (home grid, footer, cross-links). Its pages still build and
   answer at their direct URL. `listed_games: [enko, igi]` today; re-list a game by adding its id.
@@ -39,7 +39,11 @@ Static GitHub Pages site for **Ygar Studio**, an independent Android game studio
   Defense (owner 2026-12-14: Burn!, City Transport and Ygar Solitaire are indexed and listed). Remove it (and set `published: true`) at public launch.
   One `<h1>` per page, `<main>` comes from the layout, every `<img>` has `alt`, `width`, `height`.
   New game: add it to `_data/apps.yml` with a square PNG share image (`assets/og/`, 512 px).
-- The **studio shell is shared and constant**: `_layouts/default.html` nav + footer use the dark-lapis studio chrome and the gold Macondo "Ygar" wordmark on every page.
+- The **studio shell is shared and constant**: `_layouts/default.html` nav + footer use the dark-lapis studio chrome and the studio logo on every page.
+- **Studio logo** (owner 2026-12-22): gold `#FDC130` lion-dragon medallion + "YGAR STUDIO". `assets/logo.svg` (horizontal), `assets/emblem.svg`, `assets/favicon.svg`, `assets/og/studio.png` (512 px); masters in ygar-gnext `engine/brand/`. The cuneiform tablet and the Macondo wordmark are retired.
+- **Home = "Vitrine"** (owner 2026-12-22): one game fills the first screen, the others are one click away in the tab row; Burn! leads. **Igi is never offered on the home page** (slide, tab, footer link); it stays on the other pages. Art: `_includes/game_art.html`.
+- Game pages open on a wide banner (`.page-banner`; `assets/art/<app>-banner.webp` or the game's screenshots) and end with `_includes/more_games.html`, added by the layout.
+- Better home art for Enko, City Transport and Solitaire is queued in `_prompts/key_art.json` (skill `chatgpt-web-gen`).
 
 ### Shared polish layer (`assets/studio.css`)
 
@@ -79,13 +83,13 @@ small text).
 
 ## Pre-launch apps
 
-City Transport, Ygar Solitaire and Burn! are not on Play yet, so
-`play.google.com/store/apps/details?id=...` **404s** for them. Their pages keep the link (it becomes
+Ygar Solitaire, Basketball and Titan Defense are not on Play yet (Burn! and City Transport are public, checked
+2026-12-22), so `play.google.com/store/apps/details?id=...` **404s** for them. Their pages keep the link (it becomes
 correct on publish) and carry a `<app>.store_status` line under the CTA saying where the app
 actually is. Drop that line when the listing goes public.
 
 They are off `listed_games` (no home card, no footer link) until they are public. They also carry a
-**Beta** badge (`global.beta`) — on their home card (when listed), in studio gold, and on
+**Beta** badge (`global.beta`) — on their home slide (when listed), in studio gold, and on
 their own page beside the eyebrow, drawn in that page's own chip colours. Remove the badge
 and the status line together when a game reaches production.
 
@@ -177,7 +181,7 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
 
 **Burn!**
 - **Package**: `com.ygar.app.burn`
-- **Play Store**: **closed test** (2026-10-22), no public listing — pre-launch pattern above.
+- **Play Store**: public (2026-12-22).
 - **Icon**: `assets/burn-icon.png` — the app's own `app/src/main/res/mipmap-xxxhdpi/ic_launcher.png`
   copied as is (192 px), never redrawn.
 - **Monetization** (app `docs/spec/monetization.md`): one paid extension, *The Demon Kingdom*

@@ -184,7 +184,6 @@ citytransport:
   shot3_alt: "Rome — khu trung tâm dày đặc được phục vụ qua ba đầu mối chuyển tuyến."
   shot4_alt: "Danh sách chiến dịch — bảy thành phố đã hoàn thành, thành phố tiếp theo đang mở, số còn lại vẫn khóa."
   shot5_alt: "Các gói Bản đồ — Brazil và Ý miễn phí ngay từ đầu, số còn lại chỉ cách mở khóa một lần chạm."
-  store_status: "Đang thử nghiệm kín — trang Google Play sẽ mở cho mọi người sau khi đợt xét duyệt hoàn tất."
 citytransport_privacy:
   label: "Pháp lý"
   title: "Chính sách quyền riêng tư"
@@ -312,7 +311,6 @@ burn:
   tagline2: "Hạm đội, thị trấn và quân đội, từng cuộc tập kích một."
   cta: "Tải trên Google Play"
   hero_note: "Bạn bay trên một con rồng đỏ từ hang ổ của nó trên Đảo Than Hồng. Bổ nhào để lấy tốc độ, phun lửa và tấn công bằng móng vuốt: mỗi cuộc tập kích thiêu rụi một hạm đội, một thị trấn hoặc một đội quân, và mỗi chiến thắng làm đống kho báu đầy thêm mà không bao giờ vơi đi."
-  store_status: "Đang thử nghiệm kín — chưa có trên Google Play cho mọi người; trang sẽ mở khi ra mắt."
   kingdoms_label: "Các vương quốc"
   kingdoms_title: "Bốn vương quốc thèm khát kho báu của bạn"
   kaldor_name: "Kaldor"
@@ -351,7 +349,7 @@ burn:
   cost_label: "Chi phí"
   cost_title: "Bay miễn phí, một bản mở rộng tùy chọn"
   cost_body1: "Chiến dịch, các màn thưởng và các chế độ đặc biệt đều miễn phí. Một giao dịch mua một lần tùy chọn, Vương quốc Quỷ, bổ sung một quốc gia mới, thêm các màn thưởng, hai trùm và các trang phục rồng thay thế — mua một lần qua Google Play, không phải gia hạn."
-  cost_body2: "Sau đợt thử nghiệm kín, khi thua một màn, trò chơi sẽ đề nghị một quảng cáo có thưởng tùy chọn để tiếp tục tại chỗ bạn ngã, với một phần ba máu, tối đa hai lần mỗi lượt chơi. Bạn không bao giờ buộc phải xem. Không tài khoản, không đăng nhập: tiến trình của bạn nằm trên thiết bị của bạn."
+  cost_body2: "Khi thua một màn, trò chơi đề nghị một quảng cáo có thưởng tùy chọn để tiếp tục tại chỗ bạn ngã, với một phần ba máu, tối đa hai lần mỗi lượt chơi. Bạn không bao giờ buộc phải xem. Không tài khoản, không đăng nhập: tiến trình của bạn nằm trên thiết bị của bạn."
 
 burn_privacy:
   label: "Pháp lý"

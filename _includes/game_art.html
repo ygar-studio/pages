@@ -1,0 +1,13 @@
+{% comment %}A game's key art. Params: id (game key), eager (first screen). Painted art when the game has some, else its own
+screenshots or icon on the game's ground colour. The box and its colours: .game-art in assets/studio.css.{% endcomment %}
+{% assign ga_load = "lazy" %}{% if include.eager %}{% assign ga_load = "eager" %}{% endif %}
+<div class="game-art game-art-{{ include.id }}" aria-hidden="true">
+  {% case include.id %}
+  {% when "burn" %}<img class="art-full" src="{{ '/assets/art/burn-hero.webp' | relative_url }}" alt="" width="1536" height="1024" loading="{{ ga_load }}" decoding="async"/>
+  {% when "citytransport", "solitaire" %}
+  {% capture ga_a %}/assets/art/{{ include.id }}-1.webp{% endcapture %}{% capture ga_b %}/assets/art/{{ include.id }}-2.webp{% endcapture %}
+  <img class="art-phone art-phone-b" src="{{ ga_b | relative_url }}" alt="" width="720" height="1280" loading="{{ ga_load }}" decoding="async"/>
+  <img class="art-phone art-phone-a" src="{{ ga_a | relative_url }}" alt="" width="720" height="1280" loading="{{ ga_load }}" decoding="async"/>
+  {% when "enko" %}<img class="art-icon" src="{{ '/assets/enko-icon.svg' | relative_url }}" alt="" width="512" height="512" loading="{{ ga_load }}" decoding="async"/>
+  {% endcase %}
+</div>

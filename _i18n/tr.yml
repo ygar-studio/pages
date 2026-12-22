@@ -184,7 +184,6 @@ citytransport:
   shot3_alt: "Roma — üç aktarma merkeziyle işlenmiş yoğun bir merkez."
   shot4_alt: "Macera listesi — yedi şehir bitti, sıradaki açık, kalanlar hâlâ kilitli."
   shot5_alt: "Maps paketleri — Brezilya ve İtalya baştan ücretsiz, diğerleri tek dokunuşla açılmaya hazır."
-  store_status: "Kapalı testte — inceleme tamamlandığında Play sayfası herkese açılacak."
 citytransport_privacy:
   label: "Yasal"
   title: "Gizlilik Politikası"
@@ -312,7 +311,6 @@ burn:
   tagline2: "Filolar, kasabalar ve ordular, her seferinde bir baskın."
   cta: "Google Play'den edinin"
   hero_note: "Kızıl bir ejderhayı, Kor Adası'ndaki ininden uçurursunuz. Hız için dalış yapın, ateş püskürtün ve pençelerinizle vurun: her baskın bir filoyu, bir kasabayı ya da bir orduyu yakar ve her zafer asla küçülmeyen bir hazineyi büyütür."
-  store_status: "Kapalı testte — henüz herkes için Google Play'de değil; sayfa lansmanda açılacak."
   kingdoms_label: "Krallıklar"
   kingdoms_title: "Dört krallık hazinenize göz dikiyor"
   kaldor_name: "Kaldor"
@@ -351,7 +349,7 @@ burn:
   cost_label: "Maliyeti"
   cost_title: "Uçmak ücretsiz, tek bir isteğe bağlı genişleme"
   cost_body1: "Macera, bonus seviyeler ve özel modlar ücretsizdir. İsteğe bağlı tek seferlik bir satın alma olan İblis Krallığı; yeni bir ülke, daha fazla bonus seviye, iki boss ve alternatif ejderha görünümleri ekler — Google Play üzerinden bir kez alınır, yenilenecek bir şey yoktur."
-  cost_body2: "Kapalı testten sonra, bir seviyeyi kaybettiğinizde düştüğünüz yerden devam etmek için can barınızın üçte biriyle, deneme başına en fazla iki kez, isteğe bağlı ödüllü bir reklam sunulacak. Birini izlemek zorunda değilsiniz. Hesap yok, oturum açma yok: ilerlemeniz cihazınızda kalır."
+  cost_body2: "Bir seviyeyi kaybettiğinizde düştüğünüz yerden devam etmek için can barınızın üçte biriyle, deneme başına en fazla iki kez, isteğe bağlı ödüllü bir reklam sunulur. Birini izlemek zorunda değilsiniz. Hesap yok, oturum açma yok: ilerlemeniz cihazınızda kalır."
 
 burn_privacy:
   label: "Yasal"

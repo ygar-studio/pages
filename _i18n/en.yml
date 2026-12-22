@@ -225,7 +225,6 @@ citytransport:
   shot3_alt: "Rome — a dense centre worked through three interchange hubs."
   shot4_alt: "The campaign list — seven cities finished, the next one open, the rest still locked."
   shot5_alt: "Maps packs — Brazil and Italy free from the start, the rest one tap from unlocking."
-  store_status: "In closed testing — the Play listing opens to everyone once the review clears."
 citytransport_privacy:
   label: "Legal"
   title: "Privacy Policy"
@@ -409,7 +408,6 @@ burn:
     You fly a red dragon from its lair on Ember Isle. Dive for speed, breathe fire and strike
     with your claws: every raid burns a fleet, a town or an army, and every win swells a treasure
     that never shrinks.
-  store_status: "In closed test — not on Google Play for everyone yet; the listing opens at launch."
   kingdoms_label: "The kingdoms"
   kingdoms_title: "Four kingdoms covet your hoard"
   kaldor_name: "Kaldor"
@@ -465,7 +463,7 @@ burn:
     purchase, The Demon Kingdom, adds a new country, more bonus levels, two bosses and
     alternative dragon skins — bought once through Google Play, nothing to renew.
   cost_body2: >
-    After the closed test, losing a level will offer an optional rewarded ad to continue where you
+    Losing a level offers an optional rewarded ad to continue where you
     fell, with a third of your life, up to twice per attempt. You never have to watch one. No
     account, no sign-in: your progress stays on your device.
 
