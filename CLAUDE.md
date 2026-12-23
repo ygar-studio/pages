@@ -83,8 +83,7 @@ small text).
 
 ## Pre-launch apps
 
-Basketball and Titan Defense are not on Play yet. Ygar Solitaire 1.0.0 went to production review 2026-12-23: its badge and status
-line were removed that day on the owner's order, so its link 404s until Google approves it. For the others `play.google.com/store/apps/details?id=...` **404s** for them. Their pages keep the link (it becomes
+Basketball and Titan Defense are not on Play yet (Ygar Solitaire is public since 2026-12-23). For them `play.google.com/store/apps/details?id=...` **404s** for them. Their pages keep the link (it becomes
 correct on publish) and carry a `<app>.store_status` line under the CTA saying where the app
 actually is. Drop that line when the listing goes public.
 
