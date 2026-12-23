@@ -9,7 +9,7 @@ Static GitHub Pages site for **Ygar Studio**, an independent Android game studio
   footer (`_layouts/default.html`). Slide, tab and link are gated by `listed_games` in `_config.yml`.
 - **Only public games are linked** (owner ruling 2026-12-04): a game in closed test or not yet
   public gets NO link from the site (home grid, footer, cross-links). Its pages still build and
-  answer at their direct URL. `listed_games: [enko, igi]` today; re-list a game by adding its id.
+  answer at their direct URL. `listed_games: [enko, citytransport, solitaire, burn]` today; re-list a game by adding its id.
 - All pages use **Tailwind CSS CDN** with a shared custom config (colors + font families).
 - **Site languages = Burn app languages; every page in every language** (owner ruling 2026-10-22).
   The list is Burn's `SUPPORTED` in `D:\dev\burn\game\scripts\autoload\i18n.gd` (19 today);
@@ -41,7 +41,7 @@ Static GitHub Pages site for **Ygar Studio**, an independent Android game studio
   New game: add it to `_data/apps.yml` with a square PNG share image (`assets/og/`, 512 px).
 - The **studio shell is shared and constant**: `_layouts/default.html` nav + footer use the dark-lapis studio chrome and the studio logo on every page.
 - **Studio logo** (owner 2026-12-22): gold `#FDC130` lion-dragon medallion + "YGAR STUDIO". `assets/logo.svg` (horizontal), `assets/emblem.svg`, `assets/favicon.svg`, `assets/og/studio.png` (512 px); masters in ygar-gnext `engine/brand/`. The cuneiform tablet and the Macondo wordmark are retired.
-- **Home = "Vitrine"** (owner 2026-12-22): one game fills the first screen, the others are one click away in the tab row; Burn! leads. **Igi is never offered on the home page** (slide, tab, footer link); it stays on the other pages. Art: `_includes/game_art.html`.
+- **Home = "Vitrine"** (owner 2026-12-22): one game fills the first screen, the others are one click away in the tab row; Burn! leads. **Igi is hidden from the whole site** (owner 2026-12-23): off `listed_games`, `hidden: true` on both its pages. Keep the pages: its Play listing uses the privacy URL. Art: `_includes/game_art.html`.
 - Game pages open on a wide banner (`.page-banner`; `assets/art/<app>-banner.webp`, 1024 x 500) and end with `_includes/more_games.html`, added by the layout.
 - Home art: `assets/art/<app>-hero.webp`, 1536 x 1024, subject on the right; prompts in `_prompts/key_art.json` (skill `chatgpt-web-gen`).
 
