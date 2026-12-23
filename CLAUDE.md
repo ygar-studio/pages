@@ -42,8 +42,8 @@ Static GitHub Pages site for **Ygar Studio**, an independent Android game studio
 - The **studio shell is shared and constant**: `_layouts/default.html` nav + footer use the dark-lapis studio chrome and the studio logo on every page.
 - **Studio logo** (owner 2026-12-22): gold `#FDC130` lion-dragon medallion + "YGAR STUDIO". `assets/logo.svg` (horizontal), `assets/emblem.svg`, `assets/favicon.svg`, `assets/og/studio.png` (512 px); masters in ygar-gnext `engine/brand/`. The cuneiform tablet and the Macondo wordmark are retired.
 - **Home = "Vitrine"** (owner 2026-12-22): one game fills the first screen, the others are one click away in the tab row; Burn! leads. **Igi is never offered on the home page** (slide, tab, footer link); it stays on the other pages. Art: `_includes/game_art.html`.
-- Game pages open on a wide banner (`.page-banner`; `assets/art/<app>-banner.webp` or the game's screenshots) and end with `_includes/more_games.html`, added by the layout.
-- Better home art for Enko, City Transport and Solitaire is queued in `_prompts/key_art.json` (skill `chatgpt-web-gen`).
+- Game pages open on a wide banner (`.page-banner`; `assets/art/<app>-banner.webp`, 1024 x 500) and end with `_includes/more_games.html`, added by the layout.
+- Home art: `assets/art/<app>-hero.webp`, 1536 x 1024, subject on the right; prompts in `_prompts/key_art.json` (skill `chatgpt-web-gen`).
 
 ### Shared polish layer (`assets/studio.css`)
 
