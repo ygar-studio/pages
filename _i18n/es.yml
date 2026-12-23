@@ -23,7 +23,7 @@ home:
   igi_cta: "Descubrir →"
   citytransport_short: "Traza las líneas, mejora la más concurrida a Exprés y mantén la ciudad en movimiento."
   citytransport_cta: "Descubrir →"
-  solitaire_short: "Cuatro solitarios clásicos, deshacer ilimitado, una pista justa — sin anuncios, nunca."
+  solitaire_short: "Cinco solitarios clásicos, deshacer ilimitado, una pista justa — sin anuncios, nunca."
   solitaire_cta: "Descubrir →"
   burn_short: "Monta un dragón rojo y quema flotas, ciudades y ejércitos de cuatro reinos."
   burn_cta: "Descubrir →"
@@ -276,19 +276,19 @@ citytransport_privacy:
   s9_title: "9. Contacto"
 
 solitaire:
-  meta_title: "Ygar Solitaire — Cuatro solitarios clásicos, sin anuncios"
-  meta_description: "Cuatro solitarios clásicos en una mesa tranquila: Klondike, Spider, FreeCell y Pirámide. Deshacer ilimitado, una pista siempre justa, sin anuncios."
+  meta_title: "Ygar Solitaire — Cinco solitarios clásicos, sin anuncios"
+  meta_description: "Cinco solitarios clásicos en una mesa tranquila: Klondike, Spider, FreeCell, Pirámide y TriPeaks. Deshacer ilimitado, una pista siempre justa, sin anuncios."
   page_title: "Ygar Solitaire"
   label: "Juego de cartas · Android"
-  tagline1: "Cuatro solitarios clásicos, una mesa tranquila."
+  tagline1: "Cinco solitarios clásicos, una mesa tranquila."
   tagline2: "Deshacer ilimitado. Una pista justa. Sin anuncios, nunca."
   cta: "Disponible en Google Play"
   hero_note: >
     Toca una carta para enviarla a su mejor sitio, o arrástrala exactamente donde quieras. Deshacer es
     ilimitado, una pista está siempre a un toque, y cualquier mano puede reiniciarse o repetirse exactamente
     como se repartió.
-  variants_label: "Las cuatro variantes"
-  variants_title: "Un motor, cuatro juegos clásicos"
+  variants_label: "Las cinco variantes"
+  variants_title: "Un motor, cinco juegos clásicos"
   klondike_name: "Klondike"
   klondike_tagline: "El clásico entre los clásicos"
   klondike_body: >
@@ -313,6 +313,9 @@ solitaire:
     Despeja la pirámide de 28 cartas emparejando cartas expuestas que sumen trece — un Rey se retira
     solo.
   pyramid_options: "2, 1 o 0 repartos"
+  tripeaks_name: "TriPeaks"
+  tripeaks_tagline: "Tres picos, una racha larga"
+  tripeaks_body: "Despeja tres picos tomando cartas de un valor más o uno menos que la del descarte, sea cual sea el palo. Las rachas largas dan más puntos."
   fair_label: "Repartos justos"
   fair_title: "Sin barajados trucados, sin manos ocultas"
   fair_body1: >
@@ -349,9 +352,9 @@ solitaire:
   shot2_alt: "Spider — dos barajas repartidas en diez columnas."
   shot3_alt: "FreeCell — todas las cartas boca arriba desde el reparto, cuatro celdas libres arriba."
   shot4_alt: "Pirámide — despeja la pirámide emparejando cartas expuestas que sumen trece."
-  shot5_alt: "El menú — las cuatro variantes y la guía de cómo jugar."
+  shot_tripeaks_alt: "TriPeaks — tres picos, una racha larga."
+  shot5_alt: "El menú — las cinco variantes y la guía de cómo jugar."
   shot6_alt: "Ajustes — tema de mesa, baraja de cuatro colores, movimiento reducido y modo para zurdos."
-  store_status: "Aún no está en Google Play — la ficha se publicará en el lanzamiento."
   act_new: "Nueva partida"
   act_replay: "Repetir última partida"
   act_restart: "Reiniciar partida"

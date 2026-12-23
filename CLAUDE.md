@@ -79,12 +79,12 @@ small text).
 |---|---|
 | **Enko Clues** | `enko/store/Screenshot_*.jpg`, device captures. **Stale**: taken April 2026, so they predate the June visual refresh and the new launcher icon (`c6edd37`, `fd46e42`). Re-capture on a device when convenient. |
 | **City Transport** | Committed in the app repo at `docs/ship/screenshots/` (its README explains the harness). Copied here; the three map boards recompressed to JPEG. |
-| **Ygar Solitaire** | Generated from the game's own harness: `SHOT_SCENE` / `SHOT_VARIANT` / `SHOT_MOVES` / `SHOT_THEME` / `SHOT_SIZE` on `res://tests/shot.tscn`. Always `SHOT_THEME=emerald`, because the page's palette IS the emerald table. Capture from a **detached worktree at HEAD**, never the working tree — an in-flight refactor was caught mid-way and drew button icons on top of their labels. |
+| **Ygar Solitaire** | 01 to 06: the store set (`docs/store/screenshots/phone/`, resized to 720 x 1280, 2026-12-23); 07-settings is older. Generated from the game's own harness: `SHOT_SCENE` / `SHOT_VARIANT` / `SHOT_MOVES` / `SHOT_THEME` / `SHOT_SIZE` on `res://tests/shot.tscn`. Always `SHOT_THEME=emerald`, because the page's palette IS the emerald table. Capture from a **detached worktree at HEAD**, never the working tree — an in-flight refactor was caught mid-way and drew button icons on top of their labels. |
 
 ## Pre-launch apps
 
-Ygar Solitaire, Basketball and Titan Defense are not on Play yet (Burn! and City Transport are public, checked
-2026-12-22), so `play.google.com/store/apps/details?id=...` **404s** for them. Their pages keep the link (it becomes
+Basketball and Titan Defense are not on Play yet. Ygar Solitaire 1.0.0 went to production review 2026-12-23: its badge and status
+line were removed that day on the owner's order, so its link 404s until Google approves it. For the others `play.google.com/store/apps/details?id=...` **404s** for them. Their pages keep the link (it becomes
 correct on publish) and carry a `<app>.store_status` line under the CTA saying where the app
 actually is. Drop that line when the listing goes public.
 

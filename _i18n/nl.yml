@@ -23,7 +23,7 @@ home:
   igi_cta: "Ontdek →"
   citytransport_short: "Teken de lijnen, upgrade de drukste naar Express en houd de stad in beweging."
   citytransport_cta: "Ontdek →"
-  solitaire_short: "Vier klassieke patiences, onbeperkt ongedaan maken, een eerlijke hint — nooit advertenties."
+  solitaire_short: "Vijf klassieke patiences, onbeperkt ongedaan maken, een eerlijke hint — nooit advertenties."
   solitaire_cta: "Ontdek →"
   burn_short: "Rijd op een rode draak en verbrand vloten, steden en legers in vier koninkrijken."
   burn_cta: "Ontdek →"
@@ -276,19 +276,19 @@ citytransport_privacy:
   s9_title: "9. Contact"
 
 solitaire:
-  meta_title: "Ygar Solitaire — Vier klassieke patiences, zonder reclame"
-  meta_description: "Vier klassieke patiences aan één rustige tafel: Klondike, Spider, FreeCell en Piramide. Onbeperkt ongedaan maken, een hint die altijd eerlijk is, geen advertenties."
+  meta_title: "Ygar Solitaire — Vijf klassieke patiences, zonder reclame"
+  meta_description: "Vijf klassieke patiences aan één rustige tafel: Klondike, Spider, FreeCell, Piramide en TriPeaks. Onbeperkt ongedaan maken, een hint die altijd eerlijk is, geen advertenties."
   page_title: "Ygar Solitaire"
   label: "Kaartspel · Android"
-  tagline1: "Vier klassieke patiences, één rustige tafel."
+  tagline1: "Vijf klassieke patiences, één rustige tafel."
   tagline2: "Onbeperkt ongedaan maken. Een eerlijke hint. Nooit advertenties."
   cta: "Download via Google Play"
   hero_note: >
     Tik op een kaart om hem naar zijn beste plek te sturen, of sleep hem precies waar je wilt. Ongedaan maken is
     onbeperkt, een hint is altijd één tik weg, en elke hand kan opnieuw worden gestart of precies zo worden
     overgespeeld als hij gedeeld is.
-  variants_label: "De vier varianten"
-  variants_title: "Eén engine, vier klassieke spellen"
+  variants_label: "De vijf varianten"
+  variants_title: "Eén engine, vijf klassieke spellen"
   klondike_name: "Klondike"
   klondike_tagline: "De klassieker der klassiekers"
   klondike_body: >
@@ -313,6 +313,9 @@ solitaire:
     Ruim de piramide van 28 kaarten op door blootliggende kaarten te paren waarvan de som dertien is — een heer wordt
     alleen verwijderd.
   pyramid_options: "2, 1 of 0 keer opnieuw delen"
+  tripeaks_name: "TriPeaks"
+  tripeaks_tagline: "Drie pieken, één lange reeks"
+  tripeaks_body: "Ruim drie pieken op door kaarten te pakken die één waarde hoger of lager zijn dan de aflegkaart, ongeacht de kleur. Lange reeksen leveren het meeste op."
   fair_label: "Eerlijke deals"
   fair_title: "Geen gemanipuleerde schuddingen, geen verborgen handen"
   fair_body1: >
@@ -349,9 +352,9 @@ solitaire:
   shot2_alt: "Spider — twee spellen kaarten verdeeld over tien kolommen."
   shot3_alt: "FreeCell — alle kaarten open vanaf de deal, vier vrije cellen erboven."
   shot4_alt: "Piramide — ruim de piramide op door blootliggende kaarten te paren waarvan de som dertien is."
-  shot5_alt: "Het menu — de vier varianten en de spelhandleiding."
+  shot_tripeaks_alt: "TriPeaks — drie pieken, één lange reeks."
+  shot5_alt: "Het menu — de vijf varianten en de spelhandleiding."
   shot6_alt: "Instellingen — tafelthema, vierkleurig kaartspel, minder beweging en linkshandige modus."
-  store_status: "Nog niet op Google Play — de vermelding gaat live bij de lancering."
   act_new: "Nieuw spel"
   act_replay: "Laatste spel opnieuw spelen"
   act_restart: "Spel opnieuw starten"

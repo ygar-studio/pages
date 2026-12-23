@@ -23,7 +23,7 @@ home:
   igi_cta: "Entdecken →"
   citytransport_short: "Zeichne die Linien, mach die meistbefahrene zur Express-Linie und halte die Stadt in Bewegung."
   citytransport_cta: "Entdecken →"
-  solitaire_short: "Vier klassische Solitaires, unbegrenztes Rückgängigmachen, ein fairer Tipp — nie mit Werbung."
+  solitaire_short: "Fünf klassische Solitaires, unbegrenztes Rückgängigmachen, ein fairer Tipp — nie mit Werbung."
   solitaire_cta: "Entdecken →"
   burn_short: "Reite einen roten Drachen und brenne Flotten, Städte und Heere in vier Königreichen nieder."
   burn_cta: "Entdecken →"
@@ -276,19 +276,19 @@ citytransport_privacy:
   s9_title: "9. Kontakt"
 
 solitaire:
-  meta_title: "Ygar Solitaire — Vier klassische Solitaires, ohne Werbung"
-  meta_description: "Vier klassische Solitaires an einem ruhigen Tisch: Klondike, Spider, FreeCell und Pyramide. Unbegrenztes Rückgängigmachen, ein stets fairer Tipp, keine Werbung."
+  meta_title: "Ygar Solitaire — Fünf klassische Solitaires, ohne Werbung"
+  meta_description: "Fünf klassische Solitaires an einem ruhigen Tisch: Klondike, Spider, FreeCell, Pyramide und TriPeaks. Unbegrenztes Rückgängigmachen, ein stets fairer Tipp, keine Werbung."
   page_title: "Ygar Solitaire"
   label: "Kartenspiel · Android"
-  tagline1: "Vier klassische Solitaires, ein ruhiger Tisch."
+  tagline1: "Fünf klassische Solitaires, ein ruhiger Tisch."
   tagline2: "Unbegrenztes Rückgängigmachen. Ein fairer Tipp. Nie Werbung."
   cta: "Jetzt bei Google Play"
   hero_note: >
     Tippe auf eine Karte, um sie an ihren besten Platz zu schicken, oder zieh sie genau dorthin, wo du sie haben willst. Rückgängigmachen ist
     unbegrenzt, ein Tipp ist immer nur einen Fingertipp entfernt, und jedes Blatt lässt sich neu starten oder genau
     so wiederholen, wie es ausgeteilt wurde.
-  variants_label: "Die vier Varianten"
-  variants_title: "Eine Engine, vier klassische Spiele"
+  variants_label: "Die fünf Varianten"
+  variants_title: "Eine Engine, fünf klassische Spiele"
   klondike_name: "Klondike"
   klondike_tagline: "Der Klassiker unter den Klassikern"
   klondike_body: >
@@ -313,6 +313,9 @@ solitaire:
     Räume die Pyramide aus 28 Karten ab, indem du freiliegende Karten paarst, deren Summe dreizehn ergibt — ein König wird
     einzeln entfernt.
   pyramid_options: "2, 1 oder 0 Neuausteilungen"
+  tripeaks_name: "TriPeaks"
+  tripeaks_tagline: "Drei Gipfel, eine lange Serie"
+  tripeaks_body: "Räume drei Gipfel ab, indem du Karten nimmst, die einen Rang über oder unter der Ablage liegen, egal welche Farbe. Lange Serien bringen die meisten Punkte."
   fair_label: "Faire Blätter"
   fair_title: "Keine manipulierten Mischungen, keine versteckten Blätter"
   fair_body1: >
@@ -349,9 +352,9 @@ solitaire:
   shot2_alt: "Spider — zwei Decks, verteilt auf zehn Spalten."
   shot3_alt: "FreeCell — alle Karten von Anfang an offen, vier freie Zellen darüber."
   shot4_alt: "Pyramide — räume die Pyramide ab, indem du freiliegende Karten paarst, deren Summe dreizehn ergibt."
-  shot5_alt: "Das Menü — die vier Varianten und die Spielanleitung."
+  shot_tripeaks_alt: "TriPeaks — drei Gipfel, eine lange Serie."
+  shot5_alt: "Das Menü — die fünf Varianten und die Spielanleitung."
   shot6_alt: "Einstellungen — Tischthema, Vierfarben-Deck, reduzierte Animationen und Linkshändermodus."
-  store_status: "Noch nicht bei Google Play — der Eintrag geht zum Start live."
   act_new: "Neues Spiel"
   act_replay: "Letztes Spiel wiederholen"
   act_restart: "Spiel neu starten"

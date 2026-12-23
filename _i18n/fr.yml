@@ -23,7 +23,7 @@ home:
   igi_cta: "Découvrir →"
   citytransport_short: "Tracez les lignes, passez la plus chargée en Express, et faites circuler la ville."
   citytransport_cta: "Découvrir →"
-  solitaire_short: "Quatre solitaires classiques, annulation illimitée, un indice loyal — sans pub, jamais."
+  solitaire_short: "Cinq solitaires classiques, annulation illimitée, un indice loyal — sans pub, jamais."
   solitaire_cta: "Découvrir →"
   burn_short: "Chevauchez un dragon rouge et brûlez flottes, villes et armées de quatre royaumes."
   burn_cta: "Découvrir →"
@@ -287,19 +287,19 @@ citytransport_privacy:
   s9_title: "9. Contact"
 
 solitaire:
-  meta_title: "Ygar Solitaire — Quatre solitaires classiques, sans pub"
-  meta_description: "Quatre solitaires classiques sur une table paisible : Klondike, Spider, FreeCell et Pyramide. Annulations illimitées, un indice toujours honnête, aucune pub."
+  meta_title: "Ygar Solitaire — Cinq solitaires classiques, sans pub"
+  meta_description: "Cinq solitaires classiques sur une table paisible : Klondike, Spider, FreeCell, Pyramide et TriPeaks. Annulations illimitées, un indice toujours honnête, aucune pub."
   page_title: "Ygar Solitaire"
   label: "Jeu de cartes · Android"
-  tagline1: "Quatre solitaires classiques, une table paisible."
+  tagline1: "Cinq solitaires classiques, une table paisible."
   tagline2: "Annulation illimitée. Un indice loyal. Sans pub, jamais."
   cta: "Disponible sur Google Play"
   hero_note: >
     Touchez une carte pour l'envoyer à sa meilleure place, ou faites-la glisser exactement où
     vous voulez. L'annulation est illimitée, un indice est toujours à portée de doigt, et
     toute main peut être recommencée ou rejouée telle qu'elle a été distribuée.
-  variants_label: "Les quatre variantes"
-  variants_title: "Un seul moteur, quatre jeux classiques"
+  variants_label: "Les cinq variantes"
+  variants_title: "Un seul moteur, cinq jeux classiques"
   klondike_name: "Klondike"
   klondike_tagline: "Le classique des classiques"
   klondike_body: >
@@ -324,6 +324,9 @@ solitaire:
     Videz la pyramide de 28 cartes en associant des cartes exposées dont la somme fait treize —
     un Roi se retire seul.
   pyramid_options: "2, 1 ou 0 redonnes"
+  tripeaks_name: "TriPeaks"
+  tripeaks_tagline: "Trois pics, une longue série"
+  tripeaks_body: "Videz trois pics en prenant des cartes d'un rang au-dessus ou en dessous de la défausse, quelle que soit la couleur. Les longues séries rapportent le plus."
   fair_label: "Des donnes honnêtes"
   fair_title: "Aucun battage truqué, aucune main cachée"
   fair_body1: >
@@ -360,9 +363,9 @@ solitaire:
   shot2_alt: "Spider — deux jeux distribués sur dix colonnes."
   shot3_alt: "FreeCell — toutes les cartes face visible dès la donne, quatre cellules libres au-dessus."
   shot4_alt: "Pyramid — videz la pyramide en appariant les cartes visibles dont la somme fait treize."
-  shot5_alt: "Le menu — les quatre variantes et le guide."
+  shot_tripeaks_alt: "TriPeaks — trois pics, une longue série."
+  shot5_alt: "Le menu — les cinq variantes et le guide."
   shot6_alt: "Réglages — thème de tapis, jeu à quatre couleurs, animations réduites et mode gaucher."
-  store_status: "Pas encore sur Google Play — la fiche s'ouvrira à la sortie."
   act_new: "Nouvelle partie"
   act_replay: "Rejouer la dernière partie"
   act_restart: "Recommencer"

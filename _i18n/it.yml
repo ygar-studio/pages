@@ -23,7 +23,7 @@ home:
   igi_cta: "Scopri →"
   citytransport_short: "Traccia le linee, potenzia la più trafficata a Express e tieni la città in movimento."
   citytransport_cta: "Scopri →"
-  solitaire_short: "Quattro solitari classici, annullamento illimitato, un suggerimento onesto — mai pubblicità."
+  solitaire_short: "Cinque solitari classici, annullamento illimitato, un suggerimento onesto — mai pubblicità."
   solitaire_cta: "Scopri →"
   burn_short: "Cavalca un drago rosso e incendia flotte, città ed eserciti di quattro regni."
   burn_cta: "Scopri →"
@@ -276,19 +276,19 @@ citytransport_privacy:
   s9_title: "9. Contatti"
 
 solitaire:
-  meta_title: "Ygar Solitaire — Quattro solitari classici, senza pubblicità"
-  meta_description: "Quattro solitari classici su un tavolo tranquillo: Klondike, Spider, FreeCell e Piramide. Annullamento illimitato, un suggerimento sempre onesto, nessuna pubblicità."
+  meta_title: "Ygar Solitaire — Cinque solitari classici, senza pubblicità"
+  meta_description: "Cinque solitari classici su un tavolo tranquillo: Klondike, Spider, FreeCell, Piramide e TriPeaks. Annullamento illimitato, un suggerimento sempre onesto, nessuna pubblicità."
   page_title: "Ygar Solitaire"
   label: "Gioco di carte · Android"
-  tagline1: "Quattro solitari classici, un tavolo tranquillo."
+  tagline1: "Cinque solitari classici, un tavolo tranquillo."
   tagline2: "Annullamento illimitato. Un suggerimento onesto. Mai pubblicità."
   cta: "Scaricalo su Google Play"
   hero_note: >
     Tocca una carta per mandarla al suo posto migliore, oppure trascinala esattamente dove vuoi. L'annullamento è
     illimitato, un suggerimento è sempre a un tocco di distanza, e qualsiasi mano può essere ricominciata o rigiocata esattamente
     come è stata distribuita.
-  variants_label: "Le quattro varianti"
-  variants_title: "Un solo motore, quattro giochi classici"
+  variants_label: "Le cinque varianti"
+  variants_title: "Un solo motore, cinque giochi classici"
   klondike_name: "Klondike"
   klondike_tagline: "Il classico dei classici"
   klondike_body: >
@@ -313,6 +313,9 @@ solitaire:
     Svuota la piramide di 28 carte accoppiando carte scoperte la cui somma fa tredici — un Re si rimuove
     da solo.
   pyramid_options: "2, 1 o 0 ridistribuzioni"
+  tripeaks_name: "TriPeaks"
+  tripeaks_tagline: "Tre cime, una lunga serie"
+  tripeaks_body: "Elimina tre cime prendendo carte di un valore sopra o sotto quella degli scarti, qualunque sia il seme. Le serie lunghe danno più punti."
   fair_label: "Mani oneste"
   fair_title: "Nessun mescolamento truccato, nessuna mano nascosta"
   fair_body1: >
@@ -349,9 +352,9 @@ solitaire:
   shot2_alt: "Spider — due mazzi distribuiti su dieci colonne."
   shot3_alt: "FreeCell — tutte le carte scoperte fin dalla distribuzione, quattro celle libere in alto."
   shot4_alt: "Piramide — svuota la piramide accoppiando carte scoperte la cui somma fa tredici."
-  shot5_alt: "Il menu — le quattro varianti e la guida su come giocare."
+  shot_tripeaks_alt: "TriPeaks — tre cime, una lunga serie."
+  shot5_alt: "Il menu — le cinque varianti e la guida su come giocare."
   shot6_alt: "Impostazioni — tema del tavolo, mazzo a quattro colori, movimento ridotto e modalità mancini."
-  store_status: "Non ancora su Google Play — la scheda sarà online al lancio."
   act_new: "Nuova partita"
   act_replay: "Rigioca l'ultima partita"
   act_restart: "Ricomincia partita"
