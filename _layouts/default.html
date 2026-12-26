@@ -171,7 +171,7 @@ sitemap.xml) get no canonical/hreflang/JSON-LD; hidden pages keep their share ta
 <body class="text-white font-sans min-h-screen">
   {% comment %}Shared polish layer (focus ring, motion, buttons, screenshot strips, policy rhythm). Linked from the
   body, after the Tailwind CDN's injected style, so it wins at equal specificity.{% endcomment %}
-  <link rel="stylesheet" href="{{ '/assets/studio.css' | relative_url }}"/>
+  <link rel="stylesheet" href="{{ '/assets/studio.css' | relative_url }}?v={{ site.time | date: '%s' }}"/>
 
   {% assign home_url = lp | append: "/" %}
   {% assign enko_url = lp | append: "/enko/" %}
