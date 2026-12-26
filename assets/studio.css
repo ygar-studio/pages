@@ -77,9 +77,19 @@ p, li { text-wrap: pretty; overflow-wrap: break-word; }
 .tabs button[aria-pressed="true"] { border-color: #FDC130; background: #0D1330; }
 .tabs img { width: 48px; height: 48px; border-radius: 11px; }
 .tabs span { font-size: .95rem; font-weight: 600; white-space: nowrap; }
-.studio-band { display: flex; flex-direction: column; align-items: center; gap: 1.25rem; padding: 4.5rem 1.5rem; text-align: center; color: #c3c8d6; font-size: 1.15rem; }
-.studio-band-logo { width: min(22rem, 78vw); height: auto; }
+.studio-band { display: flex; align-items: center; justify-content: center; gap: 2.5rem; max-width: 60rem; margin: 0 auto; padding: 4.5rem 1.5rem; color: #c3c8d6; font-size: 1.1rem; line-height: 1.6; }
+.studio-band > div { max-width: 30rem; }
+.studio-band-emblem { width: 132px; height: 132px; flex: none; }
+.studio-band h2 { margin: 0 0 .5rem; color: #fff; font-size: 2.4rem; line-height: 1.1; }
+.social-band { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; padding: 2rem 1.5rem; background: #0D1330; }
+.social-band a { display: inline-flex; align-items: center; gap: .6rem; padding: .7rem 1.2rem; border: 1px solid rgba(255,255,255,.16); border-radius: 10px; color: #fff; font-weight: 600; font-size: .95rem; transition: border-color .15s ease, color .15s ease; }
+.social-band a:hover, .social-band a:focus-visible { border-color: #FDC130; color: #FDC130; }
+.social-band svg { width: 20px; height: 20px; fill: currentColor; }
 @media (max-width: 640px) {
+  .studio-band { flex-direction: column; gap: 1.25rem; padding: 3.5rem 1.5rem; text-align: center; }
+  .studio-band-emblem { width: 96px; height: 96px; }
+  .social-band { display: grid; grid-template-columns: 1fr 1fr; }
+  .social-band a { justify-content: center; }
   .slide-text { bottom: 9rem; }
   .art-full { object-position: 62% 30%; }
   .showcase .game-art:not(.game-art-burn)::after { background: linear-gradient(0deg, rgba(5,13,31,.8) 40%, rgba(5,13,31,0) 62%); }
