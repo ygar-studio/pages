@@ -1,0 +1,50 @@
+---
+layout: default
+title_key: nav.privacy
+title_suffix: "BlocSolv"
+app: blocsolv
+hidden: true
+privacy: true
+sticky_nav: true
+permalink: /blocsolv/privacy-policy.html
+sitemap:
+  priority: 0.5
+---
+
+{% comment %}
+  BlocSolv identity: paper #F7F2E7, ink #2C3542, clay #A94D32. No app page yet, so no back link.
+  Text mirrors docs/play/privacy-policy.md in the app repo (D:/dev/climb-solve, EN and FR word for
+  word): change one, change the other.
+{% endcomment %}
+<style>
+  .bsv { background:#F7F2E7; color:#2C3542; min-height:100vh; --focus:#A94D32; }
+  .bsv-title { font-family:'Noto Sans',system-ui,sans-serif; font-weight:800; }
+  .bsv a.lnk { color:#A94D32; text-decoration:underline; }
+  .bsv .eyebrow { color:#A94D32; }
+  .bsv .rule { border-bottom:1px solid rgba(169,77,50,.35); }
+  .bsv .note { border-inline-start:3px solid #A94D32; background:rgba(169,77,50,.07); }
+  .bsv strong { font-weight:700; }
+</style>
+
+{% assign pn = site.punctuation[site.lang] %}{% if pn.nospace %}{% assign sp = "" %}{% else %}{% assign sp = " " %}{% endif %}{% assign comma = pn.comma | default: ", " %}{% assign period = pn.period | default: "." %}
+
+<div class="bsv">
+  <div class="policy max-w-2xl mx-auto px-6 py-10 sm:py-12 pb-20">
+
+    <div class="mb-10 pb-8 rule">
+      <p class="eyebrow text-[12px] tracking-[0.22em] uppercase mb-3">{% t blocsolv_privacy.label %}</p>
+      <h1 class="bsv-title text-3xl mb-3">{% t blocsolv_privacy.title %}</h1>
+      <p class="text-sm">Ygar Studio{{ comma }}<a href="mailto:{{ site.email }}" class="lnk">{{ site.email }}</a>{{ period }}{{ sp }}{% t blocsolv_privacy.updated %}{{ period }}</p>
+    </div>
+
+    <div class="note py-3 px-4 mb-8 rounded-e-lg">
+      <p class="text-sm leading-relaxed">{% t blocsolv_privacy.intro %}</p>
+    </div>
+
+    {% assign sections = "kept,films,taken,camera,location,map,actions,play,delete" | split: "," %}
+    {% for s in sections %}{% capture title_id %}blocsolv_privacy.{{ s }}_title{% endcapture %}{% capture body_id %}blocsolv_privacy.{{ s }}_body{% endcapture %}
+    <p class="text-sm leading-relaxed mb-5"><strong>{% t title_id %}</strong>{{ sp }}{% t body_id %}</p>
+    {% endfor %}
+
+  </div>
+</div>

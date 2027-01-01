@@ -210,6 +210,8 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
   `titan/privacy-policy.html` (`titan_privacy:`). Those two are served at `.../privacy-policy.html`
   (`permalink`), the URL in their Play forms; fully offline, no permission, no save, so their shared
   text reuses `solitaire_privacy` with their own s3/s5/s6.
+- **BlocSolv** (`blocsolv_privacy:`, `/blocsolv/privacy-policy.html`, `hidden`): privacy page only, no app page yet. EN and FR
+  mirror `docs/play/privacy-policy.md` in `D:/dev/climb-solve`: change one, change the other.
 - Enko covers optional Google Play Games cloud save and **AdMob rewarded ads** (UMP consent in
   EEA/UK/CH, Settings > Privacy choices; AD_ID permission; no purchases since Play Billing was
   removed, Oct 2026); Igi is fully offline

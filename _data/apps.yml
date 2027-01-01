@@ -68,3 +68,11 @@ titan:
   image: /assets/titan-icon.png
   image_size: 192
   currency: EUR
+
+blocsolv:
+  name: "BlocSolv"
+  package: com.ygar.app.climbsolve
+  published: false
+  image: /assets/blocsolv-icon.png
+  image_size: 192
+  currency: EUR
