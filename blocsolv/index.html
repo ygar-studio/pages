@@ -10,7 +10,7 @@ description_key: blocsolv.meta_description
 ---
 {% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign privacy_url = lp | append: "/blocsolv/privacy-policy.html" %}{% assign home_url = lp | append: "/" %}
 {% assign pn = site.punctuation[site.lang] %}{% if pn.nospace %}{% assign sp = "" %}{% else %}{% assign sp = " " %}{% endif %}
-{% if site.lang == "fr" %}{% assign shots = "/assets/blocsolv/screenshots/fr/" %}{% else %}{% assign shots = "/assets/blocsolv/screenshots/en/" %}{% endif %}
+{% if site.lang == "fr" %}{% assign shots = "/assets/blocsolv/shots-fr/" %}{% else %}{% assign shots = "/assets/blocsolv/shots-en/" %}{% endif %}
 
 {% comment %}
   BlocSolv identity: the app's "training panel" look (docs/mockups/LOOK.md in D:/dev/climb-solve): flat birch
