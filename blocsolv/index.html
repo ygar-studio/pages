@@ -89,7 +89,7 @@ description_key: blocsolv.meta_description
       <p class="bsv-status">{% t blocsolv.status %}</p>
       <p class="soft">{% t blocsolv.scope %}</p>
     </div>
-    <img class="bsv-shot" src="{{ shots | append: '01.webp' | relative_url }}" alt="{% t blocsolv.shot_home %}" width="720" height="1560" decoding="async"/>
+    <img class="bsv-shot" src="{{ site.baseurl_root }}{{ shots }}01.webp" alt="{% t blocsolv.shot_home %}" width="720" height="1560" decoding="async"/>
   </section>
 
   <section class="bsv-part">
@@ -98,17 +98,17 @@ description_key: blocsolv.meta_description
       <div>
         <h3>{% t blocsolv.choose_title %}</h3>
         <p>{% t blocsolv.choose_body %}</p>
-        <img class="bsv-shot" src="{{ shots | append: '02.webp' | relative_url }}" alt="{% t blocsolv.shot_choose %}" width="720" height="1560" loading="lazy" decoding="async"/>
+        <img class="bsv-shot" src="{{ site.baseurl_root }}{{ shots }}02.webp" alt="{% t blocsolv.shot_choose %}" width="720" height="1560" loading="lazy" decoding="async"/>
       </div>
       <div>
         <h3>{% t blocsolv.method_title %}</h3>
         <p>{% t blocsolv.method_body %}</p>
-        <img class="bsv-shot" src="{{ shots | append: '03.webp' | relative_url }}" alt="{% t blocsolv.shot_method %}" width="720" height="1560" loading="lazy" decoding="async"/>
+        <img class="bsv-shot" src="{{ site.baseurl_root }}{{ shots }}03.webp" alt="{% t blocsolv.shot_method %}" width="720" height="1560" loading="lazy" decoding="async"/>
       </div>
       <div>
         <h3>{% t blocsolv.kind_title %}</h3>
         <p>{% t blocsolv.kind_body %}</p>
-        <img class="bsv-shot" src="{{ shots | append: '04.webp' | relative_url }}" alt="{% t blocsolv.shot_kind %}" width="720" height="1560" loading="lazy" decoding="async"/>
+        <img class="bsv-shot" src="{{ site.baseurl_root }}{{ shots }}04.webp" alt="{% t blocsolv.shot_kind %}" width="720" height="1560" loading="lazy" decoding="async"/>
       </div>
     </div>
   </section>
@@ -129,7 +129,7 @@ description_key: blocsolv.meta_description
       <h2>{% t blocsolv.sessions_title %}</h2>
       <p>{% t blocsolv.sessions_body %}</p>
     </section>
-    <img class="bsv-shot" src="{{ shots | append: '05.webp' | relative_url }}" alt="{% t blocsolv.shot_sessions %}" width="720" height="1560" loading="lazy" decoding="async"/>
+    <img class="bsv-shot" src="{{ site.baseurl_root }}{{ shots }}05.webp" alt="{% t blocsolv.shot_sessions %}" width="720" height="1560" loading="lazy" decoding="async"/>
     <section>
       <h2>{% t blocsolv.size_title %}</h2>
       <p>{% t blocsolv.size_body %}</p>
