@@ -1,0 +1,153 @@
+---
+layout: default
+title_key: blocsolv.meta_title
+app: blocsolv
+hidden: true
+sticky_nav: true
+sitemap:
+  priority: 0.9
+description_key: blocsolv.meta_description
+---
+{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign privacy_url = lp | append: "/blocsolv/privacy-policy.html" %}{% assign home_url = lp | append: "/" %}
+{% assign pn = site.punctuation[site.lang] %}{% if pn.nospace %}{% assign sp = "" %}{% else %}{% assign sp = " " %}{% endif %}
+{% if site.lang == "fr" %}{% assign shots = "/assets/blocsolv/screenshots/fr/" %}{% else %}{% assign shots = "/assets/blocsolv/screenshots/en/" %}{% endif %}
+
+{% comment %}
+  BlocSolv identity: the app's "training panel" look (docs/mockups/LOOK.md in D:/dev/climb-solve): flat birch
+  #FBF1E1, graphite #20272B, soft words #535C60, one forest green #2F5D38, square corners, thin rules, and the
+  T-nut grid of a training wall (74 px step, 3.4 px radius; half scale on phones). Titles Saira Semi
+  Condensed Bold, text Barlow. No store link and no link TO this page until the release.
+{% endcomment %}
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Saira+Semi+Condensed:wght@700&display=swap" rel="stylesheet"/>
+<style>
+  .bsv { --focus:#2F5D38; --step:37px; --rule:1px solid #20272B;
+         --nut:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 74 74'%3E%3Ccircle cx='37' cy='37' r='3.4' fill='%2320272B'/%3E%3C/svg%3E");
+         background:var(--nut) left -9px top 0 / var(--step) var(--step) repeat-y, var(--nut) right -9px top 0 / var(--step) var(--step) repeat-y, #FBF1E1;
+         color:#20272B; font:400 17px/1.55 'Barlow',system-ui,sans-serif; }
+  .bsv :focus-visible { border-radius:0; }
+  .bsv-sheet { padding:0 24px 56px; }
+  .bsv h1, .bsv h2, .bsv h3, .bsv-name { font-family:'Saira Semi Condensed','Barlow',sans-serif; font-weight:700; }
+  .bsv-head { display:flex; align-items:center; gap:14px; height:74px; border-bottom:var(--rule); }
+  .bsv-name { font-size:27px; line-height:1; }
+  .bsv-row { flex:1; height:var(--step); margin-inline-end:calc(var(--step) / -2); background:var(--nut) right center / var(--step) var(--step) repeat-x; }
+  .bsv h1 { font-size:clamp(33px,5.2vw,60px); line-height:1.08; }
+  .bsv h1 span { display:block; text-wrap:balance; }
+  .bsv:lang(ja) { word-break:auto-phrase; }
+  .bsv:lang(ko) { word-break:keep-all; }
+  .bsv h2 { background:#2F5D38; color:#FFF; font-size:25px; line-height:1.25; padding:7px 14px 8px; margin-bottom:18px; }
+  .bsv h3 { font-size:22px; line-height:1.25; margin-bottom:6px; }
+  .bsv .soft { color:#535C60; }
+  .bsv-lead { font-size:clamp(18px,1.7vw,21px); max-width:34em; margin-top:20px; }
+  .bsv-status { font-weight:600; font-size:19px; color:#2F5D38; margin-top:28px; }
+  .bsv a { color:#2F5D38; font-weight:600; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px; }
+  .bsv a:hover { text-decoration-thickness:2px; }
+  .bsv-shot { display:block; width:100%; max-width:360px; height:auto; border:var(--rule); }
+  .bsv-hero, .bsv-three, .bsv-two, .bsv-log { display:grid; gap:36px; }
+  .bsv-hero { padding:30px 0 44px; }
+  .bsv-part { margin-bottom:44px; }
+  .bsv-three .bsv-shot { margin-top:16px; }
+  .bsv-know li { padding:12px 0; border-bottom:var(--rule); }
+  .bsv-know li:first-child { padding-top:0; }
+  .bsv-know li:last-child { border-bottom:0; padding-bottom:0; }
+  .bsv-back { display:inline-block; padding:10px 0; }
+  @media (min-width:760px) {
+    .bsv-hero { grid-template-columns:1fr 300px; gap:56px; padding:44px 0 60px; }
+    .bsv-three { grid-template-columns:repeat(3,1fr); grid-template-rows:auto auto auto; row-gap:0; }
+    .bsv-three > div { display:grid; grid-row:1 / span 3; grid-template-rows:subgrid; }
+    .bsv-two { grid-template-columns:1fr 1fr; }
+    .bsv-three .bsv-shot { max-width:none; }
+    .bsv-log { grid-template-columns:300px 1fr; grid-template-rows:auto auto 1fr; gap:40px 56px; }
+    .bsv-log > section { grid-column:2; }
+    .bsv-log .bsv-shot { grid-area:1 / 1 / 4 / 2; }
+    .bsv-part { margin-bottom:60px; }
+  }
+  /* Wide screens: the whole margins are panel. The sheet is 15 steps wide, so its edges fall between two rows. */
+  @media (min-width:1200px) {
+    .bsv { --step:74px; background:var(--nut) center top / 74px 74px #FBF1E1; }
+    .bsv-sheet { width:1110px; margin:0 auto; padding:0 37px 74px; background:#FBF1E1; }
+    .bsv-name { font-size:34px; }
+    /* under the headline, bare panel: same grid as the margins */
+    .bsv-hero { position:relative; }
+    .bsv-hero::before { content:""; position:absolute; inset:74px 37px 60px; background:var(--nut) 0 0 / 74px 74px; }
+    .bsv-hero > * { position:relative; align-self:start; background:#FBF1E1; }
+    .bsv-hero > div { padding-bottom:24px; }
+  }
+</style>
+
+<div class="bsv">
+<div class="bsv-sheet">
+
+  <div class="bsv-head">
+    <p class="bsv-name keep-font" dir="ltr">BlocSolv</p>
+    <div class="bsv-row" aria-hidden="true"></div>
+  </div>
+
+  <section class="bsv-hero">
+    <div>
+      <h1><span>{% t blocsolv.title1 %}</span> <span>{% t blocsolv.title2 %}</span></h1>
+      <p class="bsv-lead">{% t blocsolv.lead %}</p>
+      <p class="bsv-status">{% t blocsolv.status %}</p>
+      <p class="soft">{% t blocsolv.scope %}</p>
+    </div>
+    <img class="bsv-shot" src="{{ shots | append: '01.webp' | relative_url }}" alt="{% t blocsolv.shot_home %}" width="720" height="1560" decoding="async"/>
+  </section>
+
+  <section class="bsv-part">
+    <h2>{% t blocsolv.photo_title %}</h2>
+    <div class="bsv-three">
+      <div>
+        <h3>{% t blocsolv.choose_title %}</h3>
+        <p>{% t blocsolv.choose_body %}</p>
+        <img class="bsv-shot" src="{{ shots | append: '02.webp' | relative_url }}" alt="{% t blocsolv.shot_choose %}" width="720" height="1560" loading="lazy" decoding="async"/>
+      </div>
+      <div>
+        <h3>{% t blocsolv.method_title %}</h3>
+        <p>{% t blocsolv.method_body %}</p>
+        <img class="bsv-shot" src="{{ shots | append: '03.webp' | relative_url }}" alt="{% t blocsolv.shot_method %}" width="720" height="1560" loading="lazy" decoding="async"/>
+      </div>
+      <div>
+        <h3>{% t blocsolv.kind_title %}</h3>
+        <p>{% t blocsolv.kind_body %}</p>
+        <img class="bsv-shot" src="{{ shots | append: '04.webp' | relative_url }}" alt="{% t blocsolv.shot_kind %}" width="720" height="1560" loading="lazy" decoding="async"/>
+      </div>
+    </div>
+  </section>
+
+  <div class="bsv-two bsv-part">
+    <section>
+      <h2>{% t blocsolv.live_title %}</h2>
+      <p>{% t blocsolv.live_body %}</p>
+    </section>
+    <section>
+      <h2>{% t blocsolv.film_title %}</h2>
+      <p>{% t blocsolv.film_body %}</p>
+    </section>
+  </div>
+
+  <div class="bsv-log bsv-part">
+    <section>
+      <h2>{% t blocsolv.sessions_title %}</h2>
+      <p>{% t blocsolv.sessions_body %}</p>
+    </section>
+    <img class="bsv-shot" src="{{ shots | append: '05.webp' | relative_url }}" alt="{% t blocsolv.shot_sessions %}" width="720" height="1560" loading="lazy" decoding="async"/>
+    <section>
+      <h2>{% t blocsolv.size_title %}</h2>
+      <p>{% t blocsolv.size_body %}</p>
+    </section>
+    <section>
+      <h2>{% t blocsolv.know_title %}</h2>
+      <ul class="bsv-know">
+        <li>{% t blocsolv.know_method %}</li>
+        <li>{% t blocsolv.know_indoor %}</li>
+        <li>{% t blocsolv.know_free %}</li>
+        <li>{% t blocsolv.know_data %}{{ sp }}<a href="{{ privacy_url | relative_url }}">{% t nav.privacy %}</a></li>
+        <li>{% t blocsolv.know_languages %}</li>
+        <li>{% t blocsolv.know_safety %}</li>
+      </ul>
+    </section>
+  </div>
+
+  <p><a class="bsv-back" href="{{ home_url | relative_url }}">{% t global.back_home %}</a></p>
+
+</div>
+</div>

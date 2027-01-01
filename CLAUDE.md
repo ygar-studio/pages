@@ -35,7 +35,7 @@ Static GitHub Pages site for **Ygar Studio**, an independent Android game studio
   alternates, `lastmod` from git via `_plugins/seo.rb`); `sitemap: false` = noindex (404).
   **`hidden: true`** (owner ruling 2026-12-04: a game in closed test or not public must not be
   discoverable) goes on the app page AND its privacy page: `noindex,nofollow`, out of the sitemap,
-  no canonical/hreflang/JSON-LD, share tags kept, URL unchanged. Today: Basketball and Titan
+  no canonical/hreflang/JSON-LD, share tags kept, URL unchanged. Today: Basketball, BlocSolv and Titan
   Defense (owner 2026-12-14: Burn!, City Transport and Ygar Solitaire are indexed and listed). Remove it (and set `published: true`) at public launch.
   One `<h1>` per page, `<main>` comes from the layout, every `<img>` has `alt`, `width`, `height`.
   New game: add it to `_data/apps.yml` with a square PNG share image (`assets/og/`, 512 px).
@@ -67,6 +67,7 @@ Each app page must reflect **its own app's** look so it reads as that product, n
 | **City Transport** | **Printed transit plan**: warm paper page (`#f4f1e9`), dark-ink text (`#2c3542`/`#1f2733`), water-blue rules (`#a7cbe8`), teal-slate eyebrows (`#315963`), white map tiles with `#dcd6c8` borders, green signal CTA (`#1fa45b`). Line hues (metro blue `#2569cd`, green, amber) are **accents only** — in the game a hue means a line, so they must never become page furniture. Titles **Noto Sans** with wide tracking, not Metamorphous: a decorative face fights a schematic map. | `C:\Users\Sesa725153\AndroidStudioProjects\CityTransport` |
 | **Ygar Solitaire** | **The card table**: deep green ground (`#0C2B25`→`#0F3D33`), paper card faces (`#F6F1E6`), ink text (`#1E2126`), the studio gold (`#D4A832`) used only as a rule/accent, red (`#B93F36`) for the red suits and hint teal (`#3E8E7E`) for links. Noto Sans throughout — the app reserves Macondo Swash Caps for its splash wordmark, so the studio's Metamorphous title face is deliberately unused here. | `C:\Users\Sesa725153\AndroidStudioProjects\solitaire` |
 | **Burn!** | **Forged lair**: wine-black page (`#12080a`→`#1d0a0e`), forged-wine sheets (`#3b151c`→`#1d0a0e`) in an iron band (`#1e1415`), raised surfaces `#241719`, bone ink (`#f4ead6`), dragon-red plaques (`#a3241f`/`#c0352a`), ember eyebrows (`#e2562b`), ember gold (`#e8b23a`) only for rims, links and the one CTA — the 70/20/10 of the app's `game/scripts/ui/ui_kit.gd`. Titles **Kurale** (the game's UI face, loaded by the page itself), body Noto Sans. | `D:\dev\burn` |
+| **BlocSolv** | **Training panel**: flat birch page (`#FBF1E1`), graphite (`#20272B`) text and 1 px rules, soft text `#535C60`, one forest green (`#2F5D38`: title bars with white words, links), square corners, T-nut dots in the margins (74 px step, 3.4 px radius; half on phones). No card, shadow, gradient or icon. Titles **Saira Semi Condensed Bold**, text **Barlow**. Source: `docs/mockups/LOOK.md`. | `D:\dev\climb-solve` |
 | **Igi** | **Cream parchment** page (`#F5EBD6`→`#E8D9B8`→`#C9B084`), **ink-sepia** text (`#4A3A2E`/`#2A1F18`), **slate/gold** chrome cards (`#1A2237`/`#222C44` + `#C9A24B`), **gold stone-seal** CTA, joker-hat mascot, harlequin-diamond dividers, jewel accents. Titles **Metamorphous**, body **Noto Sans** — **Noto Serif is banned** (mirrors the app's font rule). | `C:\Users\Sesa725153\AndroidStudioProjects\igi` |
 
 ## Screenshots
@@ -80,6 +81,7 @@ small text).
 | **Enko Clues** | `enko/store/Screenshot_*.jpg`, device captures. **Stale**: taken April 2026, so they predate the June visual refresh and the new launcher icon (`c6edd37`, `fd46e42`). Re-capture on a device when convenient. |
 | **City Transport** | Committed in the app repo at `docs/ship/screenshots/` (its README explains the harness). Copied here; the three map boards recompressed to JPEG. |
 | **Ygar Solitaire** | 01 to 06: the store set (`docs/store/screenshots/phone/`, resized to 720 x 1280, 2026-12-23); 07-settings is older. Generated from the game's own harness: `SHOT_SCENE` / `SHOT_VARIANT` / `SHOT_MOVES` / `SHOT_THEME` / `SHOT_SIZE` on `res://tests/shot.tscn`. Always `SHOT_THEME=emerald`, because the page's palette IS the emerald table. Capture from a **detached worktree at HEAD**, never the working tree — an in-flight refactor was caught mid-way and drew button icons on top of their labels. |
+| **BlocSolv** | The app's own captures, 720 x 1560 WebP: `assets/blocsolv/screenshots/{fr,en}/01..05.webp` (fr for French, en for every other language; **en holds the French set until the English captures exist**). Refresh: `python -c "import glob;from PIL import Image;[Image.open(glob.glob(f'D:/dev/tmp/gen/pan_en/*[0-9]_{s}.png')[0]).convert('RGB').resize((720,1560)).save(f'assets/blocsolv/screenshots/en/{n:02}.webp',quality=82,method=6) for n,s in enumerate('home choose_1 method method_kind log_week'.split(),1)]"` (French: `pan_light` and `fr`). Never one that shows a gym chain's logo. |
 
 ## Pre-launch apps
 
@@ -193,6 +195,13 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
 - **Play Store**: pre-launch (closed test), pattern above. Icons `assets/basketball-icon.png` /
   `assets/titan-icon.png`: the launcher art downscaled to 192 px. No carousel yet.
 
+**BlocSolv**
+- **Package**: `com.ygar.app.climbsolve`. Indoor bouldering only; the app is in English and French.
+- **Play Store**: not released. `/blocsolv/` is hidden and nothing links to it (not even its privacy page); it says "coming soon on Android" with no store link. Facts come from `docs/play/listing.md`.
+- **At release**: recapture the screens, re-read the Live, film and gym map texts against what ships, add the store link, drop `blocsolv.status`, then follow "Add a game to Google" below.
+- **Icon**: `assets/blocsolv-icon.png`.
+- **Source assets**: `D:\dev\climb-solve`
+
 **Igi**
 - **Package**: `com.ygar.app.igi`
 - **Play Store**: `https://play.google.com/store/apps/details?id=com.ygar.app.igi`
@@ -210,7 +219,7 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
   `titan/privacy-policy.html` (`titan_privacy:`). Those two are served at `.../privacy-policy.html`
   (`permalink`), the URL in their Play forms; fully offline, no permission, no save, so their shared
   text reuses `solitaire_privacy` with their own s3/s5/s6.
-- **BlocSolv** (`blocsolv_privacy:`, `/blocsolv/privacy-policy.html`, `hidden`): privacy page only, no app page yet. EN and FR
+- **BlocSolv** (`blocsolv_privacy:`, `/blocsolv/privacy-policy.html`, `hidden`): EN and FR
   mirror `docs/play/privacy-policy.md` in `D:/dev/climb-solve`: change one, change the other.
 - Enko covers optional Google Play Games cloud save and **AdMob rewarded ads** (UMP consent in
   EEA/UK/CH, Settings > Privacy choices; AD_ID permission; no purchases since Play Billing was
