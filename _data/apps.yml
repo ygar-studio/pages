@@ -71,7 +71,7 @@ titan:
 
 blocsolv:
   name: "BlocSolv"
-  package: com.ygar.app.climbsolve
+  package: com.ygar.app.blocsolv
   published: false
   image: /assets/blocsolv-icon.png
   image_size: 192

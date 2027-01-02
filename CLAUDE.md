@@ -196,7 +196,7 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
   `assets/titan-icon.png`: the launcher art downscaled to 192 px. No carousel yet.
 
 **BlocSolv**
-- **Package**: `com.ygar.app.climbsolve`. Indoor bouldering only; the app is in English and French.
+- **Package**: `com.ygar.app.blocsolv`. Indoor bouldering only; the app is in English and French.
 - **Play Store**: not released. `/blocsolv/` is hidden and nothing links to it (not even its privacy page); it says "coming soon on Android" with no store link. Facts come from `docs/play/listing.md`.
 - **At release**: recapture the screens, re-read the Live, film and gym map texts against what ships, add the store link, drop `blocsolv.status`, then follow "Add a game to Google" below.
 - **Icon**: `assets/blocsolv-icon.png`.
